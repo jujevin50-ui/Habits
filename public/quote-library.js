@@ -1,4 +1,4 @@
-// 1,000 attributed quotations, including Stoic and ancient philosophy.
+// 1,000 attributed quotations for growth, kindness and discovery.
 // Primary-source provenance and pinned editions: /quote-sources/editions.json.
 export const quotes = [
   {
@@ -22,12 +22,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La générosité n'est que la pitié des âmes nobles.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 27",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12227",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "On oublie trop que le premier devoir de quiconque exerce le pouvoir c'est l'humilité.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3483",
+    "excerpt": true
   },
   {
     "text": "Il voit faire son lit: quelle main assez adroite ou assez heureuse pourrait le faire dormir comme il veut dormir?",
@@ -39,13 +40,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Plus un diamant est beau, plus il faut que la monture soit légère.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 20, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11036",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Un appel au bon sens n'est pas un appel à la pensée terre à terre, à un positivisme étroit qui nie tout ce qu'il ne peut ni voir ni toucher.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L758",
+    "excerpt": true
   },
   {
     "text": "C’est donc ainsi que la tendance à s’élever toujours vers le mieux peut créer entre les êtres les plus disparates une sorte de sympathie.",
@@ -58,13 +59,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On a déjà trop dit de son secret à celui à qui l'on croit devoir en dérober une circonstance.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 80, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5639",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Réparatrice, consolatrice, douce au malheureux, au méchant même, la bonté dégage la lumière sous ses pas.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L965",
+    "excerpt": true
   },
   {
     "text": "Dans tout ce que tu fais, n’agis jamais sans réflexion, ni autrement que ne le ferait la justice même.",
@@ -95,12 +96,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Il y a des gens qui n'auraient jamais été amoureux s'ils n'avaient jamais entendu parler de l'amour.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 136",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L909",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "L'effort accompli vient à notre secours, comme l'effort négligé se tourne contre nous.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1454",
+    "excerpt": true
   },
   {
     "text": "La vanité des gens du monde se sert habilement de la vanité des gens de lettres.",
@@ -139,12 +141,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Les violences qu'on se fait pour s'empêcher d'aimer sont souvent plus cruelles que les rigueurs de ce qu'on aime.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 369",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2219",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le devoir simple c'est encore le devoir prochain.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1498",
+    "excerpt": true
   },
   {
     "text": "Qui pourrait comparer le calme qui suit le sacrifice, et le regret des espérances trompées?",
@@ -165,13 +168,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Il faut se placer au-dessus de soi pour se dominer, au-dessus des autres pour n'en rien attendre.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre ii., paragraphe 2, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4628",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Lorsque l'arbre verdit et donne son fruit c'est qu'il puise dans le sol les forces vitales, et reçoit du soleil la lumière et la chaleur.",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1592",
+    "excerpt": true
   },
   {
     "text": "On se demande si la vanité est une passion.",
@@ -211,20 +214,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le commencement et le déclin de l'amour se font sentir par l'embarras où l'on est de se trouver seuls.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 33",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4395",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Mon but le voici: rendre attentif au bien ignoré, et surtout le faire aimer, le faire pratiquer.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2807",
+    "excerpt": true
   },
   {
-    "text": "Il est doux de voir ses amis par goût et par estime; il est pénible de les cultiver par intérêt; c'est solliciter.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 57",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4548",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Si la simplicité du coeur est une condition essentielle du respect, la simplicité de vie en est la meilleure école.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3922",
+    "excerpt": true
   },
   {
     "text": "Des paroles dures et une attitude méprisante rendent odieuse jusqu’à la bonté et font regretter d’avoir obtenu ce qu’on demandait.",
@@ -300,13 +305,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un seul, toujours bon et magnanime, ouvre ses bras à une famille malheureuse.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 118, phrase 6 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L12459",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Pour réformer sa vie dans le sens de la simplicité il faut veiller sur sa parole et sur sa plume.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1032",
+    "excerpt": true
   },
   {
     "text": "Dans l’organisation de l’être raisonnable, je ne vois pas de vertu qui puisse supplanter la justice; mais j’en aperçois une qui peut supplanter le plaisir, c’est la tempérance.",
@@ -319,12 +324,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La cause la plus immédiate de la ruine et de la déroute des personnes des deux conditions, de la robe et de l'épée, est que l'état seul, et non le bien, règle la dépense.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des biens de fortune, remarque 81",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L6504",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Il faut du talent ou du génie pour peindre, et pour s'amuser il faut avoir la faculté d'être heureux.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1925",
+    "excerpt": true
   },
   {
     "text": "Un jour heureux, un être distingué rattachent à ces illusions, et vingt fois on revient à cette espérance après l'avoir vingt fois perdue.",
@@ -336,13 +342,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Les principes ressortent avec éclat des attaques de leurs antagonistes; les individus succombent sous les attaques de leurs adversaires.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre vii., paragraphe 38, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3408",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Il faut avoir le courage de rester ce qu'on est, en face de n'importe qui.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2938",
+    "excerpt": true
   },
   {
     "text": "La reconnaissance de la plupart des hommes n'est qu'une secrète envie de recevoir de plus grands bienfaits.",
@@ -353,13 +359,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Plus ils étaient nés avec des facultés sensibles, plus l'irritation qu'ils éprouvent est horrible.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre viii., paragraphe 10, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3579",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Quiconque est libre et ferme est aussi franc du collier.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L4026",
+    "excerpt": true
   },
   {
     "text": "Il reste donc uniquement à te souvenir que tu peux toujours faire retraite dans cet humble domaine qui n’appartient qu’à toi.",
@@ -419,13 +425,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "On doit faire choix d'amis si sûrs et d'une si exacte probité, que venant à cesser de l'être, ils se veuillent pas abuser de notre confiance, ni se faire craindre comme ennemis.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 56, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4540",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La liberté est une atmosphère de vie supérieure qu'on devient capable de respirer par une lente et patiente transformation intérieure.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L455",
+    "excerpt": true
   },
   {
     "text": "Il est une foule d’embarras gratuits que tu peux aisément t’épargner, puisqu’ils n’ont rien de réel que dans l’idée que tu t’en formes.",
@@ -447,21 +453,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "C'est après l'âge des passions que les grands hommes ont produit leurs chef-d'œuvres: comme c'est après les éruptions des volcans que la terre est plus fertile.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 40",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12916",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Qu'il s'agisse de la nourriture, du vêtement, de l'habitation, la simplicité du goût est en outre une source d'indépendance et de sécurité.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1849",
+    "excerpt": true
   },
   {
-    "text": "Il y a des momens où le monde paraît s'apprécier lui-même ce qu'il vaut.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 24, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11505",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Trop d'excès de toute nature ont faussé nos sens et altéré notre faculté d'être heureux.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1925",
+    "excerpt": true
   },
   {
     "text": "Un médecin, un pilote n’ont pas à se choquer de ce que le malade a la fièvre, ou de ce que le vent est contraire.",
@@ -495,12 +502,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La différence d'un homme qui se revêt d'un caractère étranger à lui-même, quand il rentre dans le sien, est celle d'un masque à un visage.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 140",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10969",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Nous marchons constamment à côté d'êtres chargés de fardeaux que nous pourrions prendre sur nous ne fût-ce que pour un peu de temps.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2128",
+    "excerpt": true
   },
   {
     "text": "Dès que l’on dépasse la juste mesure, il n’y a plus de limite.",
@@ -551,12 +559,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Celui qui sollicite son juge ne lui fait pas honneur; car ou il se défie de ses lumières et même de sa probité, ou il cherche à le prévenir, ou il lui demande une injustice.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De quelques usages, remarque 44",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L13717",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Le plaisir, comme toutes les choses vraiment précieuses en ce monde, ne peut ni se vendre ni s'acheter.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2193",
+    "excerpt": true
   },
   {
     "text": "Le mien, quel qu'il soit, ne me paraît qu'un délateur, né pour troubler mon repos.",
@@ -568,12 +577,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Une froideur ou une incivilité qui vient de ceux qui sont au-dessus de nous nous les fait haïr, mais un salut ou un sourire nous les réconcilie.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des grands, remarque 16",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L8216",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Recevez simplement, réunissez-vous simplement.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2193",
+    "excerpt": true
   },
   {
     "text": "En effet, le calme n'existant qu'autour de lui contraste avec son agitation intérieure, et en accroît la douleur.",
@@ -593,12 +603,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Rien ne devrait plus humilier les hommes qui ont mérité de grandes louanges, que le soin qu'ils prennent encore de se faire valoir par de petites choses.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 272",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1710",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le travail d'un homme n'est pas une marchandise au même titre qu'un sac de blé ou un quintal de charbon.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2234",
+    "excerpt": true
   },
   {
     "text": "On est donc tenu de pousser tous ensemble, si ce n’est de penser tous de la même façon.",
@@ -630,13 +641,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Nous nous persuadons souvent d'aimer les gens plus puissants que nous; et néanmoins c'est l'intérêt seul qui produit notre amitié.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 85, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L639",
-    "excerpt": true,
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Plus le travail humain touche à des objets de nature élevée, plus l'esprit mercenaire, s'il intervient, le stérilise et le corrompt.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2279",
+    "excerpt": true
   },
   {
     "text": "De tous les moyens de faire sa fortune, le plus court et le meilleur est de mettre les gens à voir clairement leurs intérêts à vous faire du bien.",
@@ -657,13 +668,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'on sait moins de gré à un homme de ce qu'il fait pour vous que pour votre cause.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre vii., paragraphe 15, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3132",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Il n'est pas donné à chacun de posséder, de comprendre ou de créer de belles choses.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3282",
+    "excerpt": true
   },
   {
     "text": "Les hommes comptent presque pour rien toutes les vertus du coeur, et idolâtrent les talents du corps et de l'esprit.",
@@ -675,12 +686,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "La société, les cercles, les salons, ce qu'on appelle le monde, est une pièce misérable, un mauvais opéra, sans intérêt, qui se soutient un peu par les machines et les décorations.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 81",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11881",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "C'est un art que de savoir posséder, un des moins faciles à apprendre.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3393",
+    "excerpt": true
   },
   {
     "text": "Un honnête homme qui dit oui et non mérite d'être cru: son caractère jure pour lui, donne créance à ses paroles, et lui attire toute sorte de confiance.",
@@ -712,12 +724,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On se décrie beaucoup plus auprès de nous par les moindres infidélités qu'on nous fait, que par les plus grandes qu'on fait aux autres.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 360",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2170",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Est-il de bon aloi, le respect qui ne s'étend qu'à ce qui nous touche ou nous appartient?",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3906",
+    "excerpt": true
   },
   {
     "text": "À quelques-uns l'arrogance tient lieu de grandeur, l'inhumanité de fermeté, et la fourberie d'esprit.",
@@ -729,13 +742,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Ce serait, au contraire, cette réflexion même qui devrait conduire à penser qu'il faut éloigner de toutes les affections de l'âme jusqu'à l'égoïsme du sentiment.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 2, chapitre ii., paragraphe 11, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3977",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "La vie factice engendre la pensée factice et la parole mal assurée.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L4026",
+    "excerpt": true
   },
   {
     "text": "Il y a plus de défauts dans l'humeur que dans l'esprit.",
@@ -763,12 +776,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "La pauvreté met le crime au rabais.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 21",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12203",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Il faut dégager, libérer, remettre en honneur la vraie vie, placer toute chose à son rang et se souvenir que le centre du progrès humain est dans la culture morale.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L510",
+    "excerpt": true
   },
   {
     "text": "La concorde est une amitié sociale : elle porte sur ce qui est utile et sur les affaires de la vie.",
@@ -782,12 +796,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Celui qui est d'une éminence au-dessus des autres qui le met à couvert de la repartie, ne doit jamais faire une raillerie piquante.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 54",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5369",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Le nerf du bien n'est-il pas dans la capacité de l'homme d'aimer quelque chose en dehors de lui-même?",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L395",
+    "excerpt": true
   },
   {
     "text": "Le temps, qui fortifie les amitiés, affaiblit l'amour.",
@@ -833,13 +848,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La véritable valeur reste, mais l'amour est plus épris de ce qu'il donne que de ce qu'il trouve.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iii., paragraphe 14, phrase 9 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L1915",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "La simplicité est un état d'esprit.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L543",
+    "excerpt": true
   },
   {
     "text": "Toute excellence met en bon état ce dont elle est l’excellence et lui permet de bien accomplir sa fonction.",
@@ -881,12 +896,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Ne faire sa cour à personne, ni attendre de quelqu'un qu'il vous fasse la sienne, douce situation, âge d'or, état de l'homme le plus naturel!",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 109",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L12382",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "L'esprit de simplicité n'est pas un bien dont on hérite, mais le résultat d'une conquête laborieuse.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L615",
+    "excerpt": true
   },
   {
     "text": "Tout être qui a quelque chose de commun avec un autre être se porte invinciblement vers son semblable.",
@@ -966,12 +982,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les maximes générales sont, dans la conduite de la vie, ce que les routines sont dans les arts.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 62",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11230",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Chacun sait que la science consiste à faire sortir de la somme touffue des cas divers quelques règles générales.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L615",
+    "excerpt": true
   },
   {
     "text": "Il y en a de tels, que s'ils pouvaient connaître leurs subalternes et se connaître eux-mêmes, ils auraient honte de primer.",
@@ -982,12 +999,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "C'est une espèce de coquetterie de faire remarquer qu'on n'en fait jamais.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 107",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L762",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "L'essentiel commande, l'accessoire obéit, et l'ordre naît de la simplicité.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L649",
+    "excerpt": true
   },
   {
     "text": "Toutes les passions, sans doute, ont des caractères communs, mais aucune ne laisse après elle autant de douleurs que les revers de la gloire.",
@@ -1009,29 +1027,31 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les finesses et les trahisons ne viennent que de manque d'habileté.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 126",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L861",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le bon sens est le capital lentement et péniblement accumulé par le labeur des siècles.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L730",
+    "excerpt": true
   },
   {
-    "text": "Notre sagesse n'est pas moins à la merci de la fortune que nos biens.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 323",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1987",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "À plus forte raison faut-il prendre soin de sa pensée.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L730",
+    "excerpt": true
   },
   {
-    "text": "Ce qui conduirait surtout à penser que la vie est un voyage, c'est que rien n'y semble ordonné comme un séjour.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre ii., paragraphe 4, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4659",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Que l'homme obéisse ou commande, enseigne ou apprenne, tienne une plume ou un marteau, il lui en coûte également de bien discerner la vérité.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L758",
+    "excerpt": true
   },
   {
     "text": "La fortune se sert quelquefois de nos défauts pour nous élever, et il y a des gens incommodes dont le mérite serait mal récompensé si on ne voulait acheter leur absence.",
@@ -1107,13 +1127,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Qui est-ce qui ne voit pas quelqu'un dont il demande pardon à ses amis?",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 47, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11681",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La parole est le grand organe révélateur de l'esprit, la première forme visible qu'il se donne.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1032",
+    "excerpt": true
   },
   {
     "text": "N'a-t-elle plus après ce grand ouvrage qu'à retenir son haleine, qu'à prendre de l'opium ou de la ciguë?",
@@ -1125,13 +1145,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Il faut leur laisser tout à suppléer, et n'écrire que pour eux seuls.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des ouvrages de l'esprit, remarque 29, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L2278",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "On voit à quel point il est urgent que chacun se surveille, garde sa langue, châtie sa plume et aspire à la simplicité.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1144",
+    "excerpt": true
   },
   {
     "text": "Le premier est haut, calme, fier, tranquille, inébranlable; la seconde est vile, incertaine, mobile, inquiète et chancelante.",
@@ -1143,12 +1163,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Il n'y a pas si loin de la haine à l'amitié que de l'antipathie.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 24",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4334",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Une heure de sincérité fait plus pour le salut du monde que des années de roueries.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1144",
+    "excerpt": true
   },
   {
     "text": "Il faut cultiver notre jardin.",
@@ -1175,12 +1196,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Il est souvent plus court et plus utile de cadrer aux autres que de faire que les autres s'ajustent à nous.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 48",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5321",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Rien n'est fort, rien n'est persuasif comme la simplicité.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1153",
+    "excerpt": true
   },
   {
     "text": "On n'imagine pas combien il faut d'esprit pour n'être pas ridicule.",
@@ -1229,13 +1251,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'imagination peut créer, embellir par ses chimères un objet inconnu; mais celui que tout le monde a jugé ne reçoit plus rien d'elle.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iii., paragraphe 14, phrase 8 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L1915",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Une machine qui dépense toute sa vapeur à siffler n'en a plus pour faire marcher les roues.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1187",
+    "excerpt": true
   },
   {
     "text": "On s'est trompé lorsqu'on a cru que l'esprit et le jugement étaient deux choses différentes.",
@@ -1324,21 +1346,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a parler bien, parler aisément, parler juste, parler à propos.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 23, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5069",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Entre gens qui exagèrent on cesse de se comprendre.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1241",
+    "excerpt": true
   },
   {
-    "text": "Il y a des siècles où l'opinion publique est la plus mauvaise des opinions.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 4",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10938",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La somme de nos prétextes pour nous soustraire au devoir est égale à la somme des sables de la mer ou des étoiles des cieux.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1358",
+    "excerpt": true
   },
   {
     "text": "Dans tes rapports avec les hommes que la raison éclaire, conduis-toi comme faisant partie avec eux d’une société commune.",
@@ -1389,13 +1412,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Souvent aussi les autres ont sur vous trop d'avantages conventionnels, et alors il faut renoncer à la partie.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 57, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11739",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La base d'opération de chacun est le champ de son devoir immédiat.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1508",
+    "excerpt": true
   },
   {
     "text": "Mets de côté l’idée que tu te fais des choses, et te voilà sauvé.",
@@ -1464,45 +1487,49 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La fortune ne paraît jamais si aveugle qu'à ceux à qui elle ne fait pas de bien.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 391",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2325",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Il serait pourtant si simple que chacun s'occupât de ce qui le regarde.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1508",
+    "excerpt": true
   },
   {
-    "text": "Il y a un goût dans la pure amitié où ne peuvent atteindre ceux qui sont nés médiocres.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 1",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4204",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Il est insensé celui qui cherche le bonheur dans le seul bien-être.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1763",
+    "excerpt": true
   },
   {
-    "text": "Le plus riche des hommes, c'est l'économe: le plus pauvre, c'est l'avare.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 77",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11282",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Plus vous vivez simplement, plus vous sauvegardez votre avenir.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1849",
+    "excerpt": true
   },
   {
-    "text": "C'est ce qu'il a fait: il a comparé, et il a gémi.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 42, phrase 5 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11632",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Ayant des besoins simples, il vous est moins pénible de vous accommoder aux chances de la fortune.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L1849",
+    "excerpt": true
   },
   {
-    "text": "La plus véritable marque d'être né avec de grandes qualités, c'est d'être né sans envie.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 433",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2550",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le monde est plein d'êtres sacrifiés qui n'ont jamais de repos ni de plaisir et auxquels la moindre liberté, le plus modeste répit fait un bien immense.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2128",
+    "excerpt": true
   },
   {
     "text": "On est toujours excusable de rechercher son bien personnel, tel qu’on l’entend.",
@@ -1515,12 +1542,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le plus grand miracle de l'amour, c'est de guérir de la coquetterie.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 349",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2111",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Relevons les sentinelles perdues du devoir, procurons une heure à Sisyphe pour souffler.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2128",
+    "excerpt": true
   },
   {
     "text": "Les défauts de l'âme sont comme les blessures du corps: quelque soin qu'on prenne de les guérir, la cicatrice paraît toujours, et elles sont à tout moment en danger de se rouvrir.",
@@ -1531,13 +1559,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Propos, conseil, enseignement, Rien ne change un tempérament.",
-    "author": "Jean de La Fontaine",
-    "source": "L'Horoscope (Fables VIII.16) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L8850",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Le plaisir et la simplicité sont deux vieilles connaissances.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2193",
+    "excerpt": true
   },
   {
     "text": "Des têtes fortes regardent les travaux de la pensée, les services rendus au genre humain, comme seuls dignes de l'estime des hommes.",
@@ -1559,22 +1587,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Qui règle les hommes dans leur manière de vivre et d'user des aliments?",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De quelques usages, remarque 73, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L14112",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Ayez bien travaillé d'abord; soyez aussi aimable, aussi loyal que possible pour vos compagnons et ne dites pas de mal des absents: le succès sera certain.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2193",
+    "excerpt": true
   },
   {
-    "text": "La solitude, au contraire, est le premier des biens pour le philosophe.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre ii., paragraphe 14, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4799",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "On a voulu donner une valeur vénale à des choses qui n'en peuvent ni doivent en avoir aucune.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2234",
+    "excerpt": true
   },
   {
     "text": "Tout ce qui est mérite se sent, se discerne, se devine réciproquement: si l'on voulait être estimé, il faudrait vivre avec des personnes estimables.",
@@ -1585,13 +1613,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Le plus énergique d'entre ces monstres finit par devenir avide de la haine, comme on l'est de l'estime.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre viii., paragraphe 12, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3596",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Presque tout le monde est d'accord pour trouver honteux qu'on trafique de ses sentiments, de son honneur, de sa robe, de sa plume, de son mandat.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2262",
+    "excerpt": true
   },
   {
     "text": "L'esprit ne saurait jouer longtemps le personnage du coeur.",
@@ -1677,12 +1705,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Les enfants peut-être seraient plus chers à leurs pères, et réciproquement les pères à leurs enfants, sans le titre d'héritiers.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des biens de fortune, remarque 67",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L6332",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Posons le pied au seuil de ce monde infini qu'habite le bien ignoré, le labeur silencieux.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2564",
+    "excerpt": true
   },
   {
     "text": "Rien pour ainsi dire n’est stable; et cet infini qui est si près de toi est un abîme insondable, où tout s’engloutit, soit dans le passé, soit dans l’avenir.",
@@ -1719,13 +1748,13 @@ export const quotes = [
     "source": "Candide"
   },
   {
-    "text": "La vie est courte et ennuyeuse: elle se passe toute à désirer.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 19, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L9737",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La nature met une sorte de coquetterie à masquer son labeur.",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2570",
+    "excerpt": true
   },
   {
     "text": "Ce que l’on appelle improprement des bienfaits n’est que le moyen par lequel se manifeste une intention bienveillante.",
@@ -1768,12 +1797,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il faut être juste avant d'être généreux, comme on a des chemises avant d'avoir des dentelles.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 72",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11264",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Ceux que vous avez vus faire tant de scandale dans les rues sont nombreux, mais ceux qui travaillent sont légion.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2781",
+    "excerpt": true
   },
   {
     "text": "Ne te consume pas à désirer ce qui n’est pas encore là ; attends que cela vienne à toi.",
@@ -1841,13 +1871,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Ce sentiment s'est trouvé dans le cœur des hommes les plus indigens et de la dernière classe du peuple.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 58, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11206",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Mieux eût valu avoir, dès l'abord, le courage de votre opinion et défendre votre intérieur.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2964",
+    "excerpt": true
   },
   {
     "text": "Ce juge même si infaillible et si ferme dans ses jugements, le public, a varié sur son sujet: ou il se trompe, ou il s'est trompé.",
@@ -1950,13 +1980,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La promptitude à croire le mal sans l'avoir assez examiné est un effet de l'orgueil et de la paresse.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 267, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1680",
-    "excerpt": true,
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Par une illusion trop commune, on considère la simplicité et la beauté comme deux rivales.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3123",
+    "excerpt": true
   },
   {
     "text": "Apprends à faire par l’habitude les choses mêmes qui te répugnent.",
@@ -1969,21 +1999,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il n'y a qu'à jeter les yeux sur le préjugé de la noblesse héréditaire.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 15, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10516",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La beauté et la poésie de l'existence tiennent au sens que nous lui donnons.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3157",
+    "excerpt": true
   },
   {
-    "text": "Ce qui nous empêche d'ordinaire de faire voir le fond de notre coeur à nos amis, n'est pas tant la défiance que nous avons d'eux, que celle que nous avons de nous-mêmes.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 315",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1946",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "On n'a pas besoin d'être riche pour donner de la grâce et du charme à son habitation et à ses costumes.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3157",
+    "excerpt": true
   },
   {
     "text": "Avant même que tu aies parlé, ce que tu vas dire doit se lire sur ta figure.",
@@ -1996,30 +2027,31 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il est plus ordinaire de voir un amour extrême qu'une parfaite amitié.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 6",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4239",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Comme l'esthétique gagnerait à plus de simplicité!",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3241",
+    "excerpt": true
   },
   {
-    "text": "Ne demandez pas de quelle complexion il est, mais quelles sont ses complexions; ni de quelle humeur, mais combien il a de sortes d'humeurs.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 6, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L9425",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Être soi-même, réaliser dans son milieu naturel le genre de beauté qu'il comporte: voilà l'idéal.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3303",
+    "excerpt": true
   },
   {
-    "text": "Il y a des endroits où il faut se faire voir: un galon d'or plus large ou plus étroit vous fait entrer ou refuser.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 71, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10211",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "On ne saurait se méprendre d'une façon plus naïve sur la valeur réciproque de l'enveloppe et du contenu.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3379",
+    "excerpt": true
   },
   {
     "text": "Recevoir les choses sans vain orgueil; et les perdre sans y faire aucune difficulté.",
@@ -2050,12 +2082,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le désir de paraître habile empêche souvent de le devenir.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 199",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1260",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le secret de l'ascendant moral appartient à ceux qui commandent avec simplicité.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3492",
+    "excerpt": true
   },
   {
     "text": "Il y a, sans mentir, de certains mérites qui ne sont point faits pour être ensemble, de certaines vertus incompatibles.",
@@ -2078,12 +2111,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'ambition prend aux petites âmes plus facilement qu'aux grandes, comme le feu prend plus aisément à la paille, aux chaumières qu'aux palais.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 67",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10829",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Quand le savoir se transforme en instrument d'ambition, il se détruit lui-même.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3557",
+    "excerpt": true
   },
   {
     "text": "Les passions se disputaient son existence; il représentait à lui seul toutes les idées contre lesquelles on était armé.",
@@ -2095,13 +2129,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Il y a des fautes de conduite que, de nos jours, on ne fait plus guère, ou qu'on fait beaucoup moins.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 35, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11577",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "L'homme qui s'efforce d'être meilleur devient plus humble, plus abordable, plus familier même avec ceux qui lui doivent le respect.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3637",
+    "excerpt": true
   },
   {
     "text": "Si tu veux la reconnaissance de ceux que tu obliges, ne te contente pas de leur accorder des bienfaits : aime-les aussi.",
@@ -2115,12 +2149,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a peu de vices qui empêchent un homme d'avoir beaucoup d'amis, autant que peuvent le faire de trop grandes qualités.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 22",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11046",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Vous exigez bien le respect, mais vous ne le pratiquez point.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3867",
+    "excerpt": true
   },
   {
     "text": "La marque d'un mérite extraordinaire est de voir que ceux qui l'envient le plus sont contraints de le louer.",
@@ -2154,13 +2189,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Peu de gens se souviennent d'avoir été jeunes, et combien il leur était difficile d'être chastes et tempérants.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 112, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10631",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "L'éducation doit former des hommes libres.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3981",
+    "excerpt": true
   },
   {
     "text": "C'est d'une telle supposition que les anciens ont tiré les plus terribles effets de leurs tragédies: ils attribuent à la fatalité les actions coupables d'une âme vertueuse.",
@@ -2172,13 +2207,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Peu d'hommes vous mettent dans le cas de faire exception à cette règle.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 52, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11171",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Soyons sobres dans nos moyens de réjouir et de divertir la jeunesse et surtout ne créons pas à la légère des besoins factices.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L3981",
+    "excerpt": true
   },
   {
     "text": "L'esprit observateur et assez fort pour se juger découvre dans lui-même la source de toutes les erreurs.",
@@ -2190,12 +2225,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La libéralité consiste moins à donner beaucoup qu'à donner à propos.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 47",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4484",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Des habitudes saines, des impressions fortes, le contact ordinaire avec la réalité amènent naturellement la parole franche.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L4026",
+    "excerpt": true
   },
   {
     "text": "Sur une question donnée, qu’y a-t-il de mieux à faire ou à dire, dans la mesure du possible?",
@@ -2208,13 +2244,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un homme vain trouve son compte à dire du bien ou du mal de soi: un homme modeste ne parle point de soi.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 66, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10137",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "L'esprit de simplicité est un bien grand magicien.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L4185",
+    "excerpt": true
   },
   {
     "text": "Ceux qui s'aiment d'abord avec la plus violente passion contribuent bientôt chacun de leur part à s'aimer moins, et ensuite à ne s'aimer plus.",
@@ -2226,13 +2262,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Toute la nature semble se prêter aux sentiments qu'ils éprouvent alors.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre ii., paragraphe 14, phrase 5 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4799",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "À aucune époque, les conditions extérieures qu'il avait réalisées par son industrie ou son savoir, n'ont pu dispenser l'homme de se soucier de l'état de sa vie intérieure.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L521",
+    "excerpt": true
   },
   {
     "text": "Après tout, tu ne te réduis ni à tes possessions ni à ton éloquence.",
@@ -2246,30 +2282,31 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un homme sans élévation ne saurait avoir de bonté; il ne peut avoir que de la bonhomie.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 31",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11088",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Pour ma part je pense qu'aucune peine n'est trop grande pour acquérir et garder le bon sens, pour maintenir ses yeux clairvoyants, son jugement droit.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L730",
+    "excerpt": true
   },
   {
-    "text": "Un homme a-t-il été mis au carcan? n'y a-t-il pas été mis? voilà l'état de la question.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 12, phrase 5 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10980",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Avons-nous le périlleux honneur d'être en vue et de marcher au premier rang; entretenons dans notre vie avec d'autant plus de soin le sanctuaire intérieur du bien ignoré.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "La Vie simple (extrait)",
+    "sourceId": "wagner-simple",
+    "sourceUrl": "https://github.com/GITenberg/La-vie-simple_44323/blob/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt#L2807",
+    "excerpt": true
   },
   {
-    "text": "Il y a une prudence supérieure à celle qu'on qualifie ordinairement de ce nom: l'une est la prudence de l'aigle, et l'autre celle des taupes.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 38, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10680",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "En résumé, pour conserver la faculté d’être heureux, il faut rechercher le travail et la simplicité, respecter la vie et en observer les lois.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5899",
+    "excerpt": true
   },
   {
     "text": "L'amour-propre est le plus grand de tous les flatteurs.",
@@ -2290,12 +2327,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La meilleure philosophie, relativement au monde, est d'allier, à son égard, le sarcasme de la gaîté avec l'indulgence du mépris.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 31",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10619",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "L’activité comprend le mouvement, l’effort, le travail, tout déploiement d’énergie, toute manifestation de notre volonté.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4443",
+    "excerpt": true
   },
   {
     "text": "Ne te lasse donc pas de te faire du bien à toi-même en en faisant à autrui.",
@@ -2328,13 +2366,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "En tout, lorsque l'on brise le joug de l'opinion, c'est rarement pour s'élever au-dessus, mais presque toujours pour descendre au-dessous.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 34, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11570",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Il ne suffit pas de savoir travailler, il faut savoir se distraire.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5533",
+    "excerpt": true
   },
   {
     "text": "Il n’est pas facile de déterminer comment, envers qui, pour quelles raisons et combien de temps il convient de se mettre en colère.",
@@ -2375,13 +2413,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Il est l'oracle d'une maison, celui dont on attend, que dis-je? dont on prévient, dont on devine les décisions.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 13, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4951",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Pour sortir des milieux accoutumés, il faut du courage.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2264",
+    "excerpt": true
   },
   {
     "text": "Il y a des affaires et des maladies que les remèdes aigrissent en certains temps; et la grande habileté consiste à connaître quand il est dangereux d'en user.",
@@ -2414,12 +2452,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Tout est également vain dans les hommes, leurs joies et leurs chagrins; mais il vaut mieux que la boule de savon soit d'or ou d'azur, que noire ou grisâtre.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 18",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12192",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Il faut nous sortir à tout prix des ornières et reconquérir la joie.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5647",
+    "excerpt": true
   },
   {
     "text": "Quand on veut plaire dans le monde, il faut se résoudre à se laisser apprendre beaucoup de choses qu'on sait, par des gens qui les ignorent.",
@@ -2439,21 +2478,22 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Nous nous vantons souvent de ne nous point ennuyer; et nous sommes si glorieux que nous ne voulons pas nous trouver de mauvaise compagnie.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 141",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L942",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Il faut fraterniser avec la jeunesse populaire, pour son bien et pour le nôtre.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2946",
+    "excerpt": true
   },
   {
-    "text": "En toute chose il faut considérer la fin.",
-    "author": "Jean de La Fontaine",
-    "source": "Le Renard et le Bouc (Fables III.5) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L3253",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Il faut rechercher la terre, se retremper à son sein robuste.",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4900",
+    "excerpt": true
   },
   {
     "text": "La fortune et le costume qui l'entourent, font de la vie une représentation au milieu de laquelle il faut qu'à la longue l'homme le plus honnête devienne comédien malgré lui.",
@@ -2483,13 +2523,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il suit, de ces deux observations, que ceux qui mettent un grand prix à ces vanités, à ces sottises humaines, sont de la dernière classe de notre espèce.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 19, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10543",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "A côté de toute grande activité extérieure, il faut une vie intérieure intense.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5234",
+    "excerpt": true
   },
   {
     "text": "Le changement de modes est l'impôt que l'industrie du pauvre met sur la vanité du riche.",
@@ -2509,12 +2549,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "On convie, on invite, on offre sa maison, sa table, son bien et ses services: rien ne coûte qu'à tenir parole.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 52",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4517",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "C’est du côté du cœur une disposition bienveillante décidée à ne mépriser personne, à ne frustrer personne, à respecter surtout le faible et à avoir pitié de tout ce qui souffre.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L653",
+    "excerpt": true
   },
   {
     "text": "Ne vouloir être ni conseillé ni corrigé sur son ouvrage est un pédantisme.",
@@ -2526,13 +2567,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "L'activité de l'âme survit aux moyens de l'exercer; les désirs, à la perte des biens dont ils inspirent le besoin.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre ii., paragraphe 5, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4671",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Que représenterait dans l’immensité des espaces et des mondes la proportion de terre que l’homme a remuée avec la pelle ou la charrue?",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4124",
+    "excerpt": true
   },
   {
     "text": "Serait-ce par hasard la vaine opinion des hommes qui t’agite et te déchire?",
@@ -2555,12 +2596,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On ne prime point avec les grands, ils se défendent par leur grandeur; ni avec les petits, ils vous repoussent par le qui vive.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 52",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5358",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Nous jouissons d’une sorte de choix limité par notre nature même et qui constitue la base de notre liberté et de notre responsabilité.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4208",
+    "excerpt": true
   },
   {
     "text": "Que personne ne puisse jamais se permettre de dire de toi avec vérité que tu n’es pas simple ou que tu n’es pas bon; qu’à ton égard un tel soupçon soit toujours une calomnie.",
@@ -2573,12 +2615,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a des reproches qui louent, et des louanges qui médisent.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 148",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L984",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Que la culture de l’énergie personnelle, de l’action, de la force physique et morale devienne un but particulier, ardemment poursuivi.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4475",
+    "excerpt": true
   },
   {
     "text": "Quel usage ton âme fait-elle d’elle-même?",
@@ -2615,21 +2658,22 @@ export const quotes = [
     "source": "Discours de la méthode"
   },
   {
-    "text": "C'est une grande folie de vouloir être sage tout seul.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 231",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1455",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le travail qui paraît être l’action par excellence peut, lui aussi, avoir un caractère passif qui lui enlève presque toute sa valeur morale.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4706",
+    "excerpt": true
   },
   {
-    "text": "On ne tarde pas à s'en apercevoir, et le chagrin que cause une telle découverte augmente encore le mal qu'on voudrait réparer.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iii., paragraphe 17, phrase 5 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2014",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Le travail est la forme calme et continue de l’action.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4791",
+    "excerpt": true
   },
   {
     "text": "Exerce-toi donc à ce qui dépend de toi.",
@@ -2651,13 +2695,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Il y a des hommes qui ont le besoin de primer, de s'élever au-dessus des autres, à quelque prix que ce puisse être.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 64, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10815",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "L’activité musculaire tonifie, repose des efforts d’attention et de raisonnement et amène une certaine pondération dans l’être surmené.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4874",
+    "excerpt": true
   },
   {
     "text": "Il n'y a point de vice qui n'ait une fausse ressemblance avec quelque vertu, et qui ne s'en aide.",
@@ -2679,12 +2723,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "C'est être véritablement honnête homme que de vouloir être toujours exposé à la vue des honnêtes gens.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 206",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1294",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "La source de l’action calme et sûre est dans le recueillement.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5220",
+    "excerpt": true
   },
   {
     "text": "L’homme bon, simple, bienveillant, porte ces qualités dans ses regards, et personne ne s’y trompe.",
@@ -2697,13 +2742,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Sans doute, l'impression de la douleur est absolue pour celui qui l'éprouve, et chacun la ressent d'après soi seul.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre iii., paragraphe 7, phrase 6 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4894",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "En quoi consiste l’énergie d’une volonté, la fermeté d’une conscience et sa sûreté?",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5225",
+    "excerpt": true
   },
   {
     "text": "Le compte des bienfaits est simple : tout est dépense. Ce qui revient est un gain ; ce qui ne revient pas n’est pas perdu : j’ai donné pour donner.",
@@ -2727,13 +2772,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Ne la trouvant pas, ils abandonnent cette recherche, et n'y pensent plus.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 24, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10577",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Il ne faut pas que l’action extérieure devance l’action intérieure.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5239",
+    "excerpt": true
   },
   {
     "text": "Le coeur tend à l'égalité, et quand la reconnaissance se change en véritable tendresse, elle perd son caractère de soumission et de déférence.",
@@ -2807,20 +2852,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La violence qu'on se fait pour demeurer fidèle à ce qu'on aime ne vaut guère mieux qu'une infidélité.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 381",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2277",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Celui qui ne sait pas s’arrêter ne sait ni marcher ni profiter de ses marches.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5370",
+    "excerpt": true
   },
   {
-    "text": "Avec un langage si pur, une si grande recherche dans nos habits, des moeurs si cultivées, de si belles lois et un visage blanc, nous sommes barbares pour quelques peuples.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 23",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L11474",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Des années de fainéantise données à ce qu’il est convenu d’appeler le plaisir, ne valent pas une heure de repos des vrais travailleurs.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5411",
+    "excerpt": true
   },
   {
     "text": "L'orgueil a ses bizarreries, comme les autres passions; on a honte d'avouer que l'on ait de la jalousie, et on se fait honneur d'en avoir eu, et d'être capable d'en avoir.",
@@ -2831,13 +2878,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "La ruse la mieux ourdie Peut nuire à son inventeur; Et souvent la perfidie Retourne sur son auteur.",
-    "author": "Jean de La Fontaine",
-    "source": "La Grenouille et le Rat (Fables IV.11) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L4386",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "La forêt avec ses senteurs capiteuses, ses voix, sa sève; la montagne avec son haleine et ses vastes horizons; la mer avec sa puissance et sa poésie sont sœurs de la jeunesse.",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5647",
+    "excerpt": true
   },
   {
     "text": "L'art de savoir bien mettre en oeuvre de médiocres qualités dérobe l'estime et donne souvent plus de réputation que le véritable mérite.",
@@ -2894,12 +2941,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Le sage quelquefois évite le monde, de peur d'être ennuyé.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 83",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5688",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "J’estime en effet que la connaissance de la joie pure est un grand bonheur au seuil de la vie.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5903",
+    "excerpt": true
   },
   {
     "text": "Le bien qu'il vient de faire est un peu moins su, à la vérité; mais il a fait ce bien: que voudrait-il davantage?",
@@ -2968,20 +3016,22 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "L'art de la parenthèse est un des grands secrets de l'éloquence dans la société.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 67",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11788",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Un éclair de bonté et de tendresse, un éclair de douleur ou de pitié vous a révélé un monde que vous ne connaissiez pas.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5979",
+    "excerpt": true
   },
   {
-    "text": "On s'ennuie presque toujours avec les gens avec qui il n'est pas permis de s'ennuyer.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 352",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2125",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Soyez bons et sévères, aimés et respectés.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6018",
+    "excerpt": true
   },
   {
     "text": "Il double ainsi et renforce les liens qui l'attachent à la vie, et il veut employer ce qui lui en reste à en rendre la perte plus douloureuse.",
@@ -2993,13 +3043,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "C'est ainsi que, dans des degrés différents, l'amour bouleverse le sort des coeurs sensibles qui l'éprouvent.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iv., paragraphe 12, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2485",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Fraternisons! c’est la grande devise de la solidarité générale.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6190",
+    "excerpt": true
   },
   {
     "text": "Ce serait une liste ennuyeuse que celle des défauts, des torts et des travers qui plaisent.",
@@ -3032,12 +3082,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a peu de choses impossibles d'elles-mêmes; et l'application pour les faire réussir nous manque plus que les moyens.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 243",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1548",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Encore faut-il que notre nature tout entière, dans ses instincts nobles et ses besoins supérieurs, soit respectée.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6320",
+    "excerpt": true
   },
   {
     "text": "Si c’est une nécessité insurmontable, à quoi bon luttes-tu contre elle?",
@@ -3059,13 +3110,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "L'homme qui se rend aimable pour une société, parce qu'il s'y plaît, est le seul qui joue le rôle d'un honnête homme.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 7, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12743",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Jamais labeur plus beau n’attendit des ouvriers de bonne volonté!",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7106",
+    "excerpt": true
   },
   {
     "text": "C’est en accomplissant les actes vertueux que nous formons les vertus ; sans ces actes, nul ne devient bon.",
@@ -3079,38 +3130,40 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'orgueil est égal dans tous les hommes, et il n'y a de différence qu'aux moyens et à la manière de le mettre au jour.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 35",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L359",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le but de la discipline est de rendre un homme maître de lui-même.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7627",
+    "excerpt": true
   },
   {
-    "text": "Il y a de certaines larmes qui nous trompent souvent nous-mêmes après avoir trompé les autres.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 373",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2239",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Sur les frontières des patries doit régner la bienveillance.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L317",
+    "excerpt": true
   },
   {
-    "text": "Il y a peu d'hommes à grand caractère qui n'aient quelque chose de romanesque dans la tête ou dans le cœur.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 19, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11029",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Chacun de nous s’agite dans sa sphère, le total ne dépend pas de sa volonté.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L407",
+    "excerpt": true
   },
   {
-    "text": "L'homme du monde, l'ami de la fortune, même l'amant de la gloire, tracent tous devant eux une ligne directe qui les conduit à un terme inconnu.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 16, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12041",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Cependant il est toujours utile de constater un fait et d’essayer de se rendre compte d’une situation, afin d’en tirer des leçons pour l’avenir.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L407",
+    "excerpt": true
   },
   {
     "text": "Il est vrai que les manières polies donnent cours au mérite, et le rendent agréable; et qu'il faut avoir de bien éminentes qualités pour se soutenir sans la politesse.",
@@ -3122,13 +3175,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "C'est une source de plaisir et de philosophie, de faire l'analyse des idées qui entrent dans les divers jugemens que portent tel ou tel homme, telle ou telle société.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 5, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10448",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Nous sommes tous à l’école ou à l’université à un certain âge, et ce ne sont pas toujours les meilleures leçons qui sont les plus écoutées.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L861",
+    "excerpt": true
   },
   {
     "text": "Le cœur a ses raisons que la raison ne connaît point.",
@@ -3214,12 +3267,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les trois-quarts des folies ne sont que des sottises.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 57",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10790",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Bon gré, mal gré, chacun se fait une philosophie.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L1088",
+    "excerpt": true
   },
   {
     "text": "Que sais-je ?",
@@ -3228,30 +3282,31 @@ export const quotes = [
     "source": "Devise personnelle"
   },
   {
-    "text": "À mesure que la faveur et les grands biens se retirent d'un homme, ils laissent voir en lui le ridicule qu'ils couvraient, et qui y était sans que personne s'en aperçût.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des biens de fortune, remarque 4",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5717",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Le cœur est plein de surprises qui déroutent les calculs.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L1632",
+    "excerpt": true
   },
   {
-    "text": "La fidélité qui paraît en la plupart des hommes n'est qu'une invention de l'amour-propre pour attirer la confiance.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 247, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1567",
-    "excerpt": true,
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Respecter l’argent, et même quand on en a beaucoup, ne jamais le dépenser mal à propos, n’est pas une qualité ordinaire.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L1812",
+    "excerpt": true
   },
   {
-    "text": "Il faut seulement les observer, afin de n'être pas dupe de la charlatanerie des moralistes.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 2, phrase 5 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12105",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Le moindre être qui répare ses pertes et ranime son courage est intéressant.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2069",
+    "excerpt": true
   },
   {
     "text": "Ne cesse jamais d’étudier le caractère des gens dont tu ambitionnes le témoignage, et de scruter les principes qui les dirigent.",
@@ -3275,21 +3330,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Ce n'est pas assez d'avoir de grandes qualités; il en faut avoir l'économie.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 159",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1038",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Remarquez-le bien, c’est presque une hérésie de n’être pas comme tout le monde.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2212",
+    "excerpt": true
   },
   {
-    "text": "Il y a une autre philosophie qui nous soumet et nous assujettit à toutes ces choses en faveur de nos proches ou de nos amis: c'est la meilleure.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 69, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L11996",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Il est rare que celui qui a suivi, vers la vérité, l’humble chemin de l’expérience personnelle, cesse de pratiquer ce chemin.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2321",
+    "excerpt": true
   },
   {
     "text": "La raison du plus fort est toujours la meilleure;",
@@ -3309,12 +3365,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Il me semble que l'on dit les choses encore plus finement qu'on ne peut les écrire.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 78",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5629",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Une portion d’hommes toujours plus nombreuse a consommé le divorce le plus funeste qui puisse s’accomplir jamais, le divorce de l’homme avec la nature, avec la terre.",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2417",
+    "excerpt": true
   },
   {
     "text": "Un bienfait ne se touche ni ne se manie : il existe dans l’esprit.",
@@ -3346,12 +3403,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Quiconque n'a pas de caractère, n'est pas un homme: c'est une chose.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 18",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12052",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "A mon avis, la santé et la joie sont aussi nécessaires à cultiver dans la vie que n’importe quelle connaissance et quelle qualité.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2507",
+    "excerpt": true
   },
   {
     "text": "On garde longtemps son premier amant, quand on n'en prend point de second.",
@@ -3430,12 +3488,13 @@ export const quotes = [
     "source": "Inscription du temple de Delphes"
   },
   {
-    "text": "On est quelquefois aussi différent de soi-même que des autres.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 135",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L905",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le respect qu’un être est capable de ressentir, grandit ou diminue avec l’idée qu’il se fait de sa dignité.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2746",
+    "excerpt": true
   },
   {
     "text": "Apprenez que tout flatteur Vit aux dépens de celui qui l'écoute: Cette leçon vaut bien un fromage, sans doute.",
@@ -3483,29 +3542,31 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "On n'est jamais si ridicule par les qualités que l'on a que par celles que l'on affecte d'avoir.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 134",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L900",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Lorsque le respect s’en va, la confiance disparaît aussi.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2815",
+    "excerpt": true
   },
   {
-    "text": "Ce n'est pas un grand malheur d'obliger des ingrats, mais c'en est un insupportable d'être obligé à un malhonnête homme.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 317",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1956",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "On peut réparer les désastres extérieurs, on peut même réparer les ruines dans le monde des idées.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L2885",
+    "excerpt": true
   },
   {
-    "text": "Notre surprise est la satire de la société, et notre plaisir est un hommage à la nature.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 9, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10476",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "On manque de respect ensuite à la vérité, en ne reconnaissant pas le bien qu’ont fait les autres.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L3127",
+    "excerpt": true
   },
   {
     "text": "Celui donc qui trompe sciemment fait acte d’impiété; car c’est un délit de mentir.",
@@ -3527,13 +3588,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Les fléaux physiques et les calamités de la nature humaine ont rendu la société nécessaire.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 69, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10836",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Ayons-en le cœur net, et renseignons-nous à fond!",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L3906",
+    "excerpt": true
   },
   {
     "text": "S’il n’y avait pas de gens malhonnêtes, quelle gloire y aurait-il à faire du bien à beaucoup de personnes ?",
@@ -3662,21 +3723,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'on n'est pas plus maître de toujours aimer qu'on l'a été de ne pas aimer.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 31",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4386",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Nous vivons avant de le savoir, de le constater.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4184",
+    "excerpt": true
   },
   {
-    "text": "L'on n'écrit que pour être entendu; mais il faut du moins en écrivant faire entendre de belles choses.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des ouvrages de l'esprit, remarque 57, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L2705",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La vie est un résultat précédé d’une quantité incommensurable d’efforts.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4208",
+    "excerpt": true
   },
   {
     "text": "Quelle cruauté de ne pas laisser les hommes prendre les moyens qu’ils jugent les plus convenables pour servir leur intérêt, tel qu’ils l’entendent!",
@@ -3698,22 +3760,22 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Le rôle de l'homme prévoyant est assez triste; il afflige ses amis, en leur annonçant les malheurs auxquels les expose leur imprudence.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 81, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11314",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Les raisons que l’homme se donne de la vie sont toujours insuffisantes.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4272",
+    "excerpt": true
   },
   {
-    "text": "L'honnête homme joue son rôle le mieux qu'il peut, sans songer à la galerie.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 53, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11176",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "L’idéal d’un être humain doit être modestement limité à la nature humaine.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4399",
+    "excerpt": true
   },
   {
     "text": "Que l’affectation ne soit jamais la parure de ta pensée; ne dis jamais beaucoup de mots; n’aie jamais beaucoup d’affaires.",
@@ -3736,13 +3798,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a des hommes nés inaccessibles, et ce sont précisément ceux de qui les autres ont besoin, de qui ils dépendent.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des grands, remarque 32, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L8396",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Le manque d’équilibre est le grand mal individuel et social.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4426",
+    "excerpt": true
   },
   {
     "text": "Quand une chose est belle réellement, de quoi peut-elle avoir encore besoin?",
@@ -3755,12 +3817,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il n'y a guère qu'une naissance honnête, ou qu'une bonne éducation, qui rendent les hommes capables de secret.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 79",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5634",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Rechercher l’équilibre en nous et hors de nous doit être, par conséquent, comme le mot d’ordre d’orientation générale.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4426",
+    "excerpt": true
   },
   {
     "text": "D'un magistrat ignorant C'est la robe qu'on salue.",
@@ -3782,21 +3845,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les corps (parlemens, académies, assemblées) ont beau se dégrader, ils se soutiennent par leur masse, et on ne peut rien contre eux.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 52, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11711",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "A quoi servent l’esprit, l’intelligence, quand ce régulateur qu’on appelle la volonté est absent?",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4475",
+    "excerpt": true
   },
   {
-    "text": "Une grande âme est au-dessus de l'injure, de l'injustice, de la douleur, de la moquerie; et elle serait invulnérable si elle ne souffrait par la compassion.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 81",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10302",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La discipline, dans le bon sens de ce mot, a toujours été nécessaire et salutaire.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4633",
+    "excerpt": true
   },
   {
     "text": "Les prétentions sont une source de peines, et l'époque du bonheur de la vie commence au moment où elles finissent.",
@@ -3837,13 +3901,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "S'assure-t-on sur l'alliance Qu'a faite la nécessité?",
-    "author": "Jean de La Fontaine",
-    "source": "Le Chat et le Rat (Fables VIII.22) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L9293",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Un être qui se possède lui-même est comme un phare dans le monde moral.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4659",
+    "excerpt": true
   },
   {
     "text": "Il est certain d'abord qu'on soutient difficilement l'idée de savoir heureux l'objet qui vous a plongé dans le désespoir.",
@@ -3888,12 +3952,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Des qualités trop supérieures rendent souvent un homme moins propre à la société. On ne va pas au marché avec des lingots; on y va avec de l'argent ou de la petite monnaie.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 80",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11877",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La vraie félicité est dans l’action, la lutte.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4773",
+    "excerpt": true
   },
   {
     "text": "La modération des personnes heureuses vient du calme que la bonne fortune donne à leur humeur.",
@@ -3944,21 +4009,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un homme de bien ne saurait empêcher par toute sa modestie qu'on ne dise de lui ce qu'un malhonnête homme sait dire de soi.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 21, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5054",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "On voit les résultats, mais non l’effort.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4828",
+    "excerpt": true
   },
   {
-    "text": "L'approbation que l'on donne à ceux qui entrent dans le monde vient souvent de l'envie secrète que l'on porte à ceux qui y sont établis.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 280",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1758",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Ne pas savoir la peine que les choses ont coûtée!",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4828",
+    "excerpt": true
   },
   {
     "text": "Si les gens te critiquent, s’ils te détestent, s’ils t’accablent de leurs clameurs et de leurs outrages, va droit à leurs âmes, pénètres-y et regarde ce qu’ils sont.",
@@ -4126,29 +4192,31 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le philosophe, se portant pour un être qui ne donne aux hommes que leur valeur véritable, il est fort simple que cette manière de juger ne plaise à personne.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 15",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12037",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Montrons le travail; c’est une nécessité sociale, un hommage à la vérité.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4828",
+    "excerpt": true
   },
   {
-    "text": "On ne juge pas d'une ville par ses égoûts, et d'une maison par ses latrines.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 69, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11794",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Serions-nous de ceux qui méprisent le travail?",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4858",
+    "excerpt": true
   },
   {
-    "text": "Le trop grand empressement qu'on a de s'acquitter d'une obligation est une espèce d'ingratitude.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 226",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1428",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Heureux celui qui, alors, peut s’enfuir aux champs, et qui possède un coin de terre familier ou quelque parent et ami auquel il peut demander de l’initier au secret rural!",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4900",
+    "excerpt": true
   },
   {
     "text": "Nous avons plus de force que de volonté; et c'est souvent pour nous excuser à nous-mêmes que nous nous imaginons que les choses sont impossibles.",
@@ -4159,13 +4227,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Combien de fois n'a-t-il pas refusé tout ce qui pouvait ressembler à une modification?",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre vii., paragraphe 14, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3117",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Le travail est le grand libérateur, le pacificateur, le consolateur par excellence.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5016",
+    "excerpt": true
   },
   {
     "text": "Les traits découvrent la complexion et les moeurs; mais la mine désigne les biens de fortune: le plus ou le moins de mille livres de rente se trouve écrit sur les visages.",
@@ -4230,13 +4298,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Le premier produit l'amour du jeu, et le second l'avarice.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre v., paragraphe 4, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2691",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "On se rappelle plus volontiers les jours où l’on a mangé maigre et couché sur la dure, voire même à la belle étoile.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5111",
+    "excerpt": true
   },
   {
     "text": "La nature veut que tout change, que tout se transforme, que tout périsse, pour que d’autres êtres puissent à leur tour succéder à ce qui est.",
@@ -4275,12 +4343,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Le mal que nous faisons ne nous attire pas tant de persécution et de haine que nos bonnes qualités.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 29",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L328",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Ceux qui méditent de sortir des chemins battus ont besoin de se constituer une forte vie intérieure.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5151",
+    "excerpt": true
   },
   {
     "text": "Toute nature est pleinement satisfaite de suivre son droit chemin.",
@@ -4293,13 +4362,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Qui pourrait écouter ces sortes de conversations et les écrire, ferait voir quelquefois de bonnes choses qui n'ont nulle suite.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 67, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5467",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La solitude que nous fuyons est bonne, et le recueillement est salutaire.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5216",
+    "excerpt": true
   },
   {
     "text": "Si quelqu’un se conduit mal à ton égard, demande-toi quelle idée il a dû se faire du bien et du mal pour s’être oublié ainsi envers toi.",
@@ -4401,12 +4470,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Peu de gens sont assez sages pour préférer le blâme qui leur est utile à la louange qui les trahit.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 147",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L979",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Se recueillir n’est pas fuir le monde et s’amollir dans un isolement maladif ou dans la stérile contemplation du moi.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5225",
+    "excerpt": true
   },
   {
     "text": "Il est plus sûr que le vice rend malheureux, qu'il ne l'est que la vertu donne le bonheur.",
@@ -4458,21 +4528,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le tact, c'est le bon goût appliqué au maintien et à la conduite; le bon ton, c'est le bon goût appliqué aux discours et à la conversation.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 11, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12764",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Quand on se presse trop, on ne travaille plus, on fabrique.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5239",
+    "excerpt": true
   },
   {
-    "text": "On dit communément qu'on s'attache par ses bienfaits. C'est une bonté de la nature. Il est juste que la récompense de bien faire soit d'aimer.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 10",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12152",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "J’engagerai toujours un jeune homme respectueux de son individualité à produire sans hâte.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5239",
+    "excerpt": true
   },
   {
     "text": "D'abord l'esprit de parti ne peut jamais obtenir ce qu'il désire; les extrêmes sont dans la tête des hommes, mais point dans la nature des choses.",
@@ -4484,28 +4555,31 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La bienséance est la moindre de toutes les lois, et la plus suivie.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 447",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2619",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Mieux vaut laisser son encrier se sécher et sa plume se rouiller, que de s’en servir pour mettre au monde des pensées non mûres.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5239",
+    "excerpt": true
   },
   {
-    "text": "Il est plus facile de légaliser certaines choses que les légitimer.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 46",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11151",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Trop travailler, hélas! ne profite pas.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5357",
+    "excerpt": true
   },
   {
-    "text": "Les pensées d'un solitaire, homme de sens, et fût-il d'ailleurs médiocre, seraient bien peu de chose, si elles ne valaient pas ce qui se dit et se fait dans le monde.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 5",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11973",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Se reposer n’est pas perdre du temps, c’est en gagner.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5364",
+    "excerpt": true
   },
   {
     "text": "Des moralistes sévères craignent les égarements d'une telle passion.",
@@ -4517,12 +4591,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Rien ne ressemble mieux à une vive amitié, que ces liaisons que l'intérêt de notre amour nous fait cultiver.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 10",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4257",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La démoralisation s’empare facilement de celui qu’un effort démesuré a épuisé.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5387",
+    "excerpt": true
   },
   {
     "text": "Notre orgueil s'augmente souvent de ce que nous retranchons de nos autres défauts.",
@@ -4533,13 +4608,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "De combien de grands hommes dans les différents exercices de la paix et de la guerre aurait-on dû se passer!",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 11, phrase 6 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L11254",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "L’origine des distractions est à chercher dans un besoin très réel et très légitime, le besoin de diversion.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5497",
+    "excerpt": true
   },
   {
     "text": "Quoi qu’on me dise, quoi qu’on me fasse, c’est mon devoir d’être toujours homme de bien.",
@@ -4578,12 +4653,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il n'y a rien de plus bas, et qui convienne mieux au peuple, que de parler en des termes magnifiques de ceux mêmes dont l'on pensait très modestement avant leur élévation.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 5",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L11199",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La question de l’emploi de nos loisirs et de la nature de nos plaisirs est une question capitale.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5520",
+    "excerpt": true
   },
   {
     "text": "L'amour naît brusquement, sans autre réflexion, par tempérament ou par faiblesse: un trait de beauté nous fixe, nous détermine.",
@@ -4595,12 +4671,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "La plus perdue de toutes les journées est celle où l'on n'a pas ri.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 80",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10883",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Dans une certaine mesure le fruit de l’activité entière dépend de l’emploi qu’on fait de ses loisirs.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5520",
+    "excerpt": true
   },
   {
     "text": "On ne connaît pas du tout l'homme qu'on ne connaît pas très-bien; mais peu d'hommes méritent qu'on les étudie.",
@@ -4612,13 +4689,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Il importe, cependant bien plus de détourner de l'ambition que de l'amour de la gloire.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre ii., paragraphe 5, phrase 8 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L1321",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "C’est la course, la gymnastique, la natation, la lutte, les jeux au grand air, tout ce qui dégourdit et assouplit le corps, tout ce qui active la joie de vivre.",
+    "author": "Charles Wagner",
+    "category": "Découverte du monde",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5533",
+    "excerpt": true
   },
   {
     "text": "Les esprits médiocres condamnent d'ordinaire tout ce qui passe leur portée.",
@@ -4690,12 +4767,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Il y a à parier que toute idée publique, toute convention reçue est une sottise; car elle a convenu au plus grand nombre.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 42",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11138",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Que sont la vie et la jeunesse sans la joie?",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5560",
+    "excerpt": true
   },
   {
     "text": "Un homme sage, en même temps qu'honnête, se doit à lui-même de joindre à la pureté qui satisfait sa conscience, la prudence qui devine et prévient la calomnie.",
@@ -4842,12 +4920,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Il faut qu'un honnête homme ait l'estime publique sans y avoir pensé, et, pour ainsi dire, malgré lui. Celui qui l'a cherchée, donne sa mesure.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 25",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10585",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Il n’est pas bon que pour nos plaisirs nous soyons toujours séparés les uns des autres.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5753",
+    "excerpt": true
   },
   {
     "text": "Il y a des personnes à qui les défauts siéent bien, et d'autres qui sont disgraciées avec leurs bonnes qualités.",
@@ -4858,21 +4937,22 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Le récit de ses fautes est pénible; on veut les couvrir et en charger quelque autre: c'est ce qui donne le pas au directeur sur le confesseur.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 61",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10104",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Si le pessimisme avait raison, les fleurs cesseraient d’éclore et les astres s’éteindraient, la source de vie se tarirait.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5848",
+    "excerpt": true
   },
   {
-    "text": "Les gens du monde et de la cour donnent aux hommes et aux choses une valeur conventionnelle, dont ils s'étonnent de se trouver dupes.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 23, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11498",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "L’émancipation consiste à pratiquer le respect par conviction et préméditation.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6056",
+    "excerpt": true
   },
   {
     "text": "Répète-toi sans cesse que la manière dont les choses se passent actuellement est aussi la manière dont elles se passaient jadis, dont elles se passeront plus tard.",
@@ -4914,12 +4994,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On perd quelquefois des personnes qu'on regrette plus qu'on n'en est affligé; et d'autres dont on est affligé, et qu'on ne regrette guère.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 355",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2140",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "La liberté est le gouvernement de soi-même d’après la loi intérieure.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6056",
+    "excerpt": true
   },
   {
     "text": "Suivre en toutes choses les conseils de la raison, c’est tout à la fois se garantir la paix et se faciliter tous ses mouvements; c’est à la fois brillant et solide.",
@@ -4961,13 +5042,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "L'amitié peut subsister entre des gens de différents sexes, exempte même de toute grossièreté.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 2, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4209",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Devenir un homme, c’est trouver tous les jours, dans les hommes et les choses, plus de motifs de les prendre au sérieux.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6072",
+    "excerpt": true
   },
   {
     "text": "La connaissance parfaite des hommes doit mener, ou à s'affranchir de leur joug, ou à les dominer par la puissance.",
@@ -5073,21 +5154,22 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Les places avec leurs prérogatives, leurs droits, etc., forment ces divers compartimens, ces différentes niches.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 4, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11379",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Qui, mieux qu’un ami de notre âge, exposé aux mêmes difficultés, peut nous comprendre, supporter nos questions, endurer nos objections?",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6102",
+    "excerpt": true
   },
   {
-    "text": "Il n'est pas si dangereux de faire du mal à la plupart des hommes que de leur faire trop de bien.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 238",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1518",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Écrivez quelques livres de moins, messieurs, et jetez d’autant plus de bonnes paroles vivantes sur les sillons si reconnaissants des jeunes esprits!",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6190",
+    "excerpt": true
   },
   {
     "text": "On t’apprend qu’un tel dit du mal de toi; soit: mais on ne t’apprend pas que tu en sois blessé.",
@@ -5121,29 +5203,31 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Nous ne trouvons guère de gens de bon sens, que ceux qui sont de notre avis.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 347",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2102",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Que l’idéal reste intact, et l’espérance de sortir un jour vainqueur demeure entière.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6462",
+    "excerpt": true
   },
   {
-    "text": "De nos jours, ceux qui aiment la nature sont accusés d'être romanesques.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 78",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10877",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "A plus forte raison pourrions-nous avancer, si au lieu d’être divisés nous marchions la main dans la main.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6811",
+    "excerpt": true
   },
   {
-    "text": "L'envie ne promet aucun genre de jouissances, même de celles qui amènent du malheur à leur suite.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre vi., paragraphe 3, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2841",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Nous savons parler, crier même; mais nous ne savons pas écouter l’adversaire.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6851",
+    "excerpt": true
   },
   {
     "text": "On est quelquefois un sot avec de l'esprit, mais on ne l'est jamais avec du jugement.",
@@ -5162,13 +5246,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Les médecins et le commun des hommes ne voient pas plus clair les uns que les autres dans les maladies et dans l'intérieur du corps humain.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 48, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10747",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La jeunesse studieuse et la jeunesse populaire auraient beaucoup à apprendre l’une de l’autre.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6909",
+    "excerpt": true
   },
   {
     "text": "Nos actions sont comme les bouts-rimés, que chacun fait rapporter à ce qu'il lui plaît.",
@@ -5189,13 +5273,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On ne doit pas se faire des ennemis de ceux qui, mieux connus, pourraient avoir rang entre nos amis.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 56, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4540",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Se mettre à la place les uns des autres, c’est en effet la condition même de la solidarité.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6992",
+    "excerpt": true
   },
   {
     "text": "Un homme est laid, de petite taille, et a peu d'esprit.",
@@ -5225,12 +5309,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "L'estime vaut mieux que la célébrité; la considération vaut mieux que la renommée, et l'honneur vaut mieux que la gloire.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 43",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11141",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Nous nous sommes déshabitués de voir et de contrôler par nous-mêmes, abandonnant à la presse le soin de nous renseigner.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7106",
+    "excerpt": true
   },
   {
     "text": "Il y a dans quelques hommes une certaine médiocrité d'esprit qui contribue à les rendre sages.",
@@ -5287,13 +5372,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "A peine la moitié de la vie peut-elle être intéressée par l'amour, il reste encore trente ans à parcourir quand l'existence est déjà finie.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iv., paragraphe 16, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2523",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Nous contenter du pain quotidien, du verre d’eau qui ranime et permet de marcher encore, voilà notre lot.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7344",
+    "excerpt": true
   },
   {
     "text": "La plupart des hommes qui vivent dans le monde, y vivent si étourdiment, pensent si peu, qu'ils ne connaissent pas ce monde qu'ils ont toujours sous les yeux.",
@@ -5305,13 +5390,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Ne soyez à la cour, si vous voulez y plaire, Ni fade adulateur, ni parleur trop sincère, Et tâchez quelquefois de répondre en Normand.",
-    "author": "Jean de La Fontaine",
-    "source": "La Cour du Lion (Fables VII.6) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L7222",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Respectez-vous vous-mêmes, jeunes gens qui cherchez et peinez dans le domaine des idées!",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7421",
+    "excerpt": true
   },
   {
     "text": "Il y a des gens dégoûtants avec du mérite, et d'autres qui plaisent avec des défauts.",
@@ -5322,13 +5407,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Les idées du public ne sauraient manquer d'être presque toujours viles et basses.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 13, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12017",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "N’ayez pas peur de commencer avec peu de chose et de l’augmenter lentement et sûrement.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7421",
+    "excerpt": true
   },
   {
     "text": "Notre amour-propre souffre plus impatiemment la condamnation de nos goûts que de nos opinions.",
@@ -5349,12 +5434,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'habileté est à la ruse, ce que la dextérité est à la filouterie.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 68",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11252",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "N’écoutez pas les spéculateurs qui vous parleront de richesses acquises subitement.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7421",
+    "excerpt": true
   },
   {
     "text": "Il y a des gens niais qui se connaissent, et qui emploient habilement leur niaiserie.",
@@ -5418,12 +5504,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Nous gagnerions plus de nous laisser voir tels que nous sommes, que d'essayer de paraître ce que nous ne sommes pas.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 457",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2672",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Aujourd’hui le devoir pressant est de franchir les murs de séparation et de se tendre les mains par-dessus les clôtures.",
+    "author": "Charles Wagner",
+    "category": "Bienveillance",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7435",
+    "excerpt": true
   },
   {
     "text": "Toute jalousie n'est point exempte de quelque sorte d'envie, et souvent même ces deux passions se confondent.",
@@ -5454,12 +5541,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On ne devrait s'étonner que de pouvoir encore s'étonner.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 384",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2293",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le respect de la vie et de soi-même est la meilleure sauvegarde et le meilleur conseiller.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L7627",
+    "excerpt": true
   },
   {
     "text": "La philosophie, dont je crois utile et possible aux âmes passionnées d'adopter les secours, est de la nature la plus relevée.",
@@ -5489,13 +5577,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Il n'en est point qui puisse à cet excès borner la pensée et dépraver la moralité.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre vii., paragraphe 23, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3218",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "L’idéal n’est pas un monde de fantaisie, situé bien loin dans les nuées inaccessibles, et si différent de la réalité qu’il faille à jamais désespérer de l’atteindre.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L4399",
+    "excerpt": true
   },
   {
     "text": "N’apporte jamais dans ce que tu fais ni mauvaise volonté, ni humeur insociable, ni hauteur inabordable, ni préoccupation qui te distraie.",
@@ -5559,13 +5647,13 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Les peines de la carrière de l'ambition commencent dès ses premiers pas, et son terme vaut encore mieux que la route qui doit y conduire.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre ii., paragraphe 7, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L1371",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Que de mauvais travail nous faisons parce que nous ne connaissons pas la force du recueillement ni le secret de tendre longtemps l’arc afin que le coup porte plus loin!",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5239",
+    "excerpt": true
   },
   {
     "text": "Chacun se trompe ici-bas: On voit courir après l'ombre Tant de fous, qu'on n'en sait pas, La plupart du temps, le nombre.",
@@ -5605,37 +5693,40 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a de certaines gens qui veulent si ardemment et si déterminément une certaine chose, que de peur de la manquer, ils n'oublient rien de ce qu'il faut faire pour la manquer.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 61",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4573",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La jeunesse a tout à gagner, pour son éducation générale et pour son bonheur, d’une réforme dans l’emploi de ses loisirs et l’organisation de ses plaisirs.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5639",
+    "excerpt": true
   },
   {
-    "text": "On ne peut vivre, dans la société, après l'âge des passions.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 5, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11397",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Bien plus, c’est chez certains vieillards, admirables et rares, je l’avoue, mais nullement introuvables, que j’ai rencontré la joie sous sa forme la plus pure.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L5903",
+    "excerpt": true
   },
   {
-    "text": "On donne des conseils mais on n'inspire point de conduite.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 378",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2264",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Attendons-nous par conséquent à des heures obscures où la vue se trouble, où le combat oscille, où surviennent les lassitudes et le découragement, les défaillances peut-être.",
+    "author": "Charles Wagner",
+    "category": "Développement personnel",
+    "source": "Jeunesse (extrait)",
+    "sourceId": "wagner-jeunesse",
+    "sourceUrl": "https://github.com/GITenberg/Jeunesse_74404/blob/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt#L6462",
+    "excerpt": true
   },
   {
-    "text": "Il est difficile de juger si un procédé net, sincère et honnête est un effet de probité ou d'habileté.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 170",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1094",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Pour contempler les neiges sous leur véritable aspect et les comprendre dans leur travail comme agents de la nature, il faut les voir en hiver dans la dure saison des froids.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1827",
+    "excerpt": true
   },
   {
     "text": "C'est surtout aux besoins de l'amour-propre qu'il faut appliquer cette maxime: ce sont les plus tyranniques, et qu'on doit le plus combattre.",
@@ -5647,20 +5738,22 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "L'amour commence par l'amour; et l'on ne saurait passer de la plus forte amitié qu'à un amour faible.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 9",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4252",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La véritable école doit être la nature libre, avec ses beaux paysages que l'on contemple, ses lois que l'on étudie sur le vif, mais aussi avec ses obstacles qu'il faut surmonter.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L4837",
+    "excerpt": true
   },
   {
-    "text": "Des fripons ont toujours un peu besoin de leur honneur, à peu près comme les espions de police, qui sont payés moins cher, quand ils voient moins bonne compagnie.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 10",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10482",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Heureusement la terre, toujours en travail de création nouvelle, ne cesse d'agir sous nos yeux et de nous montrer comment elle change peu à peu les rugosités de sa surface.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L759",
+    "excerpt": true
   },
   {
     "text": "La nature se propose toujours un but, et elle ne s’occupe pas moins de la fin des choses que de leur origine et de leur existence.",
@@ -5749,21 +5842,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "On se fait défendre ce dont on ne pouvait se garantir.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 2, chapitre iv., paragraphe 13, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4391",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "L'homme apprend lentement à parler le langage de la liberté; il apprendra aussi à en pratiquer les mœurs.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L4624",
+    "excerpt": true
   },
   {
-    "text": "Il n'y a point d'homme qui se croie en chacune de ses qualités au-dessous de l'homme du monde qu'il estime le plus.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 452",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2645",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Libre désormais, je laissai ma vie se renouveler lentement au gré de la nature.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L128",
+    "excerpt": true
   },
   {
     "text": "Il me semble qu'à égalité d'esprit et de lumières, l'homme né riche ne doit jamais connaître aussi bien que le pauvre, la nature, le cœur humain et la société.",
@@ -5775,21 +5869,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "En tout, le mal vient de ce que les idées ne sont pas fixes et arrêtées: il vaut mieux être moins, et être ce qu'on est incontestablement.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 42, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10702",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Nulle part un plus doux sentiment de paix ne pénétrait mon cœur.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L237",
+    "excerpt": true
   },
   {
-    "text": "La plupart des gens ne jugent des hommes que par la vogue qu'ils ont, ou par leur fortune.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 212",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1323",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Nulle part, même en des montagnes dix fois plus élevées, la nature ne paraît plus grandiose.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L531",
+    "excerpt": true
   },
   {
     "text": "Ne peux-tu pas réaliser en toi-même un certain monde régulièrement ordonné?",
@@ -5835,12 +5930,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Le refus des louanges est un désir d'être loué deux fois.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 149",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L988",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Sous nos yeux mêmes se poursuit le travail de dénudation des roches avec une étonnante activité.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1127",
+    "excerpt": true
   },
   {
     "text": "Que l’obstacle même qui te gêne soit l’occasion pour toi de t’exercer à une autre vertu.",
@@ -5862,13 +5958,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Ce n'est point en assurant aux hommes que tous peuvent triompher de leurs passions, qu'on rend cette victoire plus facile.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, conclusion., paragraphe 11, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L5458",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Le reste de la terre est dans l'ombre, le gris du crépuscule voile les horizons des plaines; l'entrée des gorges est déjà noircie par la nuit.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1484",
+    "excerpt": true
   },
   {
     "text": "C’est la nature qui marque le temps opportun et la limite.",
@@ -5889,12 +5985,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "La civilité est un désir d'en recevoir, et d'être estimé poli.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 260",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1637",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Il est de ces nuages qui se dressent sur l'horizon en forme de véritables montagnes.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1515",
+    "excerpt": true
   },
   {
     "text": "Ce qui rend les douleurs de la honte et de la jalousie si aiguës, c'est que la vanité ne peut servir à les supporter.",
@@ -5923,13 +6020,13 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "On dit quelquefois d'un homme qui vit seul: il n'aime pas la société.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 8, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11990",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "On se trouve comme dans un monde nouveau, à la fois redoutable et fantastique, lorsqu'on parcourt la montagne au milieu du brouillard.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1601",
+    "excerpt": true
   },
   {
     "text": "Il vaut mieux s'exposer à l'ingratitude que de manquer aux misérables.",
@@ -5949,13 +6046,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "L'ordre social qui placerait un tel criminel sur le trône du monde, ne l'apaiserait pas envers les hommes ses esclaves.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre viii., paragraphe 11, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3588",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Jamais je n'avais eu le bonheur de voir un arbre plus fort et mieux campé pour lutter héroïquement contre l'orage.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1608",
+    "excerpt": true
   },
   {
     "text": "Le philosophe qui veut éteindre ses passions, ressemble au chimiste qui voudrait éteindre son feu.",
@@ -5994,13 +6091,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'espérance n'est qu'un charlatan qui nous trompe sans cesse.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 5, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10941",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Les arbres poussent lentement, surtout sur les montagnes; dans les couloirs d'avalanche, ils ne poussent pas du tout.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2222",
+    "excerpt": true
   },
   {
     "text": "On s'effraie des partis violens; mais ils conviennent aux âmes fortes, et les caractères vigoureux se reposent dans l'extrême.",
@@ -6019,28 +6116,31 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "L'opinion est la reine du monde, parce que la sottise est la reine des sots.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 58",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10792",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Parmi ces blocs voyageurs, il en est que des savants ont rendus célèbres par leurs observations et que l'on aime à revoir comme des amis.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2516",
+    "excerpt": true
   },
   {
-    "text": "Il est plus aisé d'être sage pour les autres que de l'être pour soi-même.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 132",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L890",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Au printemps, quand tout renaît dans la nature, c'est une joie de voir le vert des herbes et du feuillage reprendre le dessus sur la blancheur des neiges.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2664",
+    "excerpt": true
   },
   {
-    "text": "Il y a des méchants qui seraient moins dangereux s'ils n'avaient aucune bonté.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 284",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1779",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Sur les pentes de la montagne, les forêts alternent avec les surfaces gazonnées, mais non pas au hasard.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2737",
+    "excerpt": true
   },
   {
     "text": "Tel homme a été craint pour ses talens, haï pour ses vertus, et n'a rassuré que par son caractère. Mais, combien de temps s'est passé avant que justice se fît!",
@@ -6105,12 +6205,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Il est impossible d'aimer une seconde fois ce qu'on a véritablement cessé d'aimer.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 286",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1790",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Bien moins divers dans leurs allures sont les hêtres, qui aiment également à s'associer en forêts, comme les châtaigniers.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2839",
+    "excerpt": true
   },
   {
     "text": "Il est triste d'aimer sans une grande fortune, et qui nous donne les moyens de combler ce que l'on aime, et le rendre si heureux qu'il n'ait plus de souhaits à faire.",
@@ -6148,29 +6249,31 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "On ne donne rien si libéralement que ses conseils.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 110",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L776",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "On dirait que ces arbres ont une volonté tenace, d'autant plus puissante qu'ils sont tous unis dans une même pensée.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2867",
+    "excerpt": true
   },
   {
-    "text": "Ce que j'ai dit s'applique presque également aux deux sexes; il me reste à considérer ce qui nous regarde particulièrement.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iv., paragraphe 14, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2510",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "En gravissant par la forêt vers le sommet de la montagne, on s'aperçoit que les arbres ont de plus en plus à lutter pour maintenir leur existence dans l'atmosphère refroidie.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2867",
+    "excerpt": true
   },
   {
-    "text": "Un projet assez vain serait de vouloir tourner un homme fort sot et fort riche en ridicule; les rieurs sont de son côté.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des biens de fortune, remarque 10",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5762",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Les branches de l'arbre lutteur s'étaient tordues sous l'effort du vent; mais, solides, ramassées sur elles-mêmes, elles pouvaient encore braver l'effort de cent tempêtes.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L2867",
+    "excerpt": true
   },
   {
     "text": "L'homme peut aspirer à la vertu, il ne peut raisonnablement prétendre de trouver la vérité.",
@@ -6191,38 +6294,40 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les idées des hommes sont comme les cartes et autres jeux.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 57, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11199",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Chaque pas que fait le voyageur, après avoir franchi la crête, le met en présence d'une nature nouvelle; il pénètre dans un autre monde où découverte succède à découverte.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L3304",
+    "excerpt": true
   },
   {
-    "text": "Les hommes en un sens ne sont point légers, ou ne le sont que dans les petites choses.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 2, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L9379",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Comme le chasseur, le gravisseur de cimes a cette joie de la conquête après l'effort, mais il a de plus le bonheur de n'avoir risqué que sa propre vie; il a gardé ses mains pures.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L4668",
+    "excerpt": true
   },
   {
-    "text": "L'on n'aime bien qu'une seule fois: c'est la première; les amours qui suivent sont moins involontaires.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 11",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4262",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Heureusement, les montagnes ont toujours les plus douces retraites pour celui qui fuit les chemins frayés par la mode.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L4879",
+    "excerpt": true
   },
   {
-    "text": "Ne pouvoir supporter tous les mauvais caractères dont le monde est plein n'est pas un fort bon caractère: il faut dans le commerce des pièces d'or et de la monnaie.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 37",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5225",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Pour saisir dans son ensemble l'architecture de la montagne, il faut l'étudier, la parcourir dans tous les sens, en gravir chaque saillie, pénétrer dans la moindre gorge.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L221",
+    "excerpt": true
   },
   {
     "text": "C'est une grande misère que de n'avoir pas assez d'esprit pour bien parler, ni assez de jugement pour se taire. Voilà le principe de toute impertinence.",
@@ -6241,12 +6346,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La gloire des grands hommes se doit toujours mesurer aux moyens dont ils se sont servis pour l'acquérir.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 157",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1028",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Il faut être déjà l'intime de la nature pour ne pas se sentir inquiet quand on est le captif du brouillard; le moindre objet prend des proportions immenses, infinies.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1608",
+    "excerpt": true
   },
   {
     "text": "On se persuade que la crainte d'être puni peut empêcher les hommes violents de se porter à de certains excès; ce n'est pas du tout connaître la nature de l'emportement.",
@@ -6295,12 +6401,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "C'est assez pour soi d'un fidèle ami; c'est même beaucoup de l'avoir rencontré: on ne peut en avoir trop pour le service des autres.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 53",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4522",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "M'élevant à chaque pas, je vois se rapetisser les hommes qui passent sur le sentier du fond.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L110",
+    "excerpt": true
   },
   {
     "text": "Quand quelqu’un se trompe, redresse-le avec bienveillance, et montre-lui son erreur.",
@@ -6322,22 +6429,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "C'est hors de soi que sont les seules jouissances indéfinies.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iv., paragraphe 4, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2299",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Pareil à un ruban déroulé dans le velours du gazon, ce sentier jaunâtre montait vers la cabane et semblait s'y arrêter.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L115",
+    "excerpt": true
   },
   {
-    "text": "Il y a un genre d'indulgence pour ses ennemis, qui paraît une sottise plutôt que de la bonté ou de la grandeur d'âme.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 55, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11186",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Un chien puis un berger m'y accueillirent en amis.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L126",
+    "excerpt": true
   },
   {
     "text": "Il est insinuant, flatteur, officieux à l'égard de tous ceux qu'il trouve auprès de la personne à qui il aspire.",
@@ -6368,12 +6475,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "En fait de beaux-arts, et même en beaucoup d'autres choses, on ne sait bien que ce que l'on n'a point appris.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 49",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12956",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Que je gagne un deuxième escarpement, et la montagne paraît encore changer de forme à mes yeux.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L221",
+    "excerpt": true
   },
   {
     "text": "Il faut accorder les bienfaits sans tarder ; chez certains, pourtant, il est plus facile d’obtenir une promesse que son accomplissement.",
@@ -6395,12 +6503,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Les stoïciens sont des espèces d'inspirés, qui portent dans la morale l'exaltation et l'enthousiasme poétiques.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 22",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12205",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "De chaque pointe, de chaque ravin, de chaque versant, le paysage se montre sous un nouveau relief, avec un autre profil.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L221",
+    "excerpt": true
   },
   {
     "text": "Il y a plus d'outils que d'ouvriers, et de ces derniers plus de mauvais que d'excellents; que pensez-vous de celui qui veut scier avec un rabot, et qui prend sa scie pour raboter?",
@@ -6444,12 +6553,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Nous nous plaignons quelquefois légèrement de nos amis pour justifier par avance notre légèreté.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 179",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1150",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "La montagne qui m'abrita longtemps est belle et sereine entre toutes par le calme régulier de ses traits.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L352",
+    "excerpt": true
   },
   {
     "text": "Sans l'exercice de cette vertu, quelle palme nouvelle vous resterait-il encore à cueillir?",
@@ -6461,12 +6571,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Nous sommes plus près d'aimer ceux qui nous haïssent que ceux qui nous aiment plus que nous ne voulons.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 321",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1977",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "C'est par la forme de la vallée et de tout son réseau de vallons qu'on peut le mieux se rendre compte du véritable relief des montagnes qu'elle sépare.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L381",
+    "excerpt": true
   },
   {
     "text": "Que préférerais-tu avoir : une somme d’argent, ou un ami fidèle et honnête ?",
@@ -6555,12 +6666,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "L'imagination ne saurait inventer tant de diverses contrariétés qu'il y en a naturellement dans le coeur de chaque personne.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 478",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2779",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Parfois le pas léger d'une brebis suffit pour mettre en mouvement des myriades de pierres sur tout un flanc de montagne.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L517",
+    "excerpt": true
   },
   {
     "text": "C'est que, dans le moment où l'autre plaçait une jouissance, le second se consolait par une réflexion.",
@@ -6572,13 +6684,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "L'on marche sur les mauvais plaisants, et il pleut par tout pays de cette sorte d'insectes.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 3, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4785",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Les chimistes qui, dans leurs laboratoires, analysent les rochers, nous apprennent quelle est la composition de ces divers cristaux.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L579",
+    "excerpt": true
   },
   {
     "text": "La célébrité est le châtiment du mérite et la punition du talent.",
@@ -6639,12 +6751,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les premiers sujets de chagrin m'ont servi de cuirasse contre les autres.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 35",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12274",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Le métal pur se révèle encore, çà et là, parmi les pierres de la montagne.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L623",
+    "excerpt": true
   },
   {
     "text": "À chaque instant, les mots, les expressions les plus simples, vous apprennent de nouveau ce que vous savez déjà, mais ce qui frappe à chaque fois comme inattendu.",
@@ -6666,12 +6779,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le besoin d'argent a réconcilié la noblesse avec la roture, et a fait évanouir la preuve des quatre quartiers.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De quelques usages, remarque 10",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L13383",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "En outre, un immense travail invisible se fait dans la pierre elle-même.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1162",
+    "excerpt": true
   },
   {
     "text": "Celui qui aime le travail a assez de soi-même.",
@@ -6693,31 +6807,31 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il n'est meilleur ami ni parent que soi-même.",
-    "author": "Jean de La Fontaine",
-    "source": "L'Alouette et ses petits avec le maître d'un champ (Fables IV.22) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L4947",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "La montagne résume en elle toutes les révolutions géologiques.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1188",
+    "excerpt": true
   },
   {
-    "text": "Vos ennemis sont vaincus, ils n'offrent plus aucune résistance, ils ne serviront plus à votre gloire, même par leurs défaites.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, conclusion., paragraphe 24, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L5686",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "L'histoire de la montagne est celle de la planète elle-même; c'est une destruction incessante, un renouvellement sans fin.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1188",
+    "excerpt": true
   },
   {
-    "text": "Les merveilles de l'infini paraissent plus vraisemblables.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre iii., paragraphe 8, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4927",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Au milieu de ces blocs formidables et bizarres, le voyageur se croirait dans un monde à part, où rien ne rappelle la planète connue, à la surface unie ou doucement mouvementée.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1354",
+    "excerpt": true
   },
   {
     "text": "Il y a des faussetés déguisées qui représentent si bien la vérité que ce serait mal juger que de ne s'y pas laisser tromper.",
@@ -6759,46 +6873,49 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La nature ne m'a point dit: ne sois point pauvre; encore moins: sois riche; mais elle me crie: sois indépendant.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre IV, passage 14",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12034",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Comme le visage de l'homme, la face de la nature change de physionomie; à la grimace a succédé le sourire.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1415",
+    "excerpt": true
   },
   {
-    "text": "Le grand jeu de la gloire est difficile à préparer; un tapis vert, des dés y suppléent.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre v., paragraphe 5, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2720",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Nous respirons avec joie, nous buvons le souffle qui passe, nous nous en laissons enivrer.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1472",
+    "excerpt": true
   },
   {
-    "text": "L'envie est détruite par la véritable amitié, et la coquetterie par le véritable amour.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 376",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2254",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "La montagne s'illumine encore une fois, mais d'un éclat plus doux.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1484",
+    "excerpt": true
   },
   {
-    "text": "Le peintre donne une âme à une figure, et le poète prête une figure à un sentiment et à une idée.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 50",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12959",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Relativement à la vie du globe, nuages et montagnes sont également des phénomènes d'un jour.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1515",
+    "excerpt": true
   },
   {
-    "text": "Le commun des hommes va de la colère à l'injure.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 10, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L9662",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Les nues aiment surtout à s'amonceler autour des roches qui se dressent en plein ciel.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’une montagne (extrait)",
+    "sourceId": "reclus-montagne",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-une-Montagne_60850/blob/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt#L1542",
+    "excerpt": true
   },
   {
     "text": "En ce moment, quelle est au vrai la disposition de ton âme?",
@@ -6811,46 +6928,49 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Les poètes se sont exercés sur tous les emblèmes de malheur qu'il fallait attachera l'envie.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre vi., paragraphe 3, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2841",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "La plus haute source et le gazon qui l'entoure, c'est là sur toutes les montagnes, le lieu délicieux par excellence!",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L891",
+    "excerpt": true
   },
   {
-    "text": "Les violences qu'on nous fait nous font souvent moins de peine que celles que nous nous faisons à nous-mêmes.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 363",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2186",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Comme en un cadre, le paysage vaporeux et souriant de lumière apparaît entre les sombres parois, frangées à l'entrée de lierre et de vigne vierge.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L988",
+    "excerpt": true
   },
   {
-    "text": "Peu de philosophie mène à mépriser l'érudition; beaucoup de philosophie mène à l'estimer.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 20",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12815",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Comme des arbres de pierre, les stalactites croissent par couches concentriques durcissant peu à peu.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1150",
+    "excerpt": true
   },
   {
-    "text": "L'ascendant de l'ordre et du beau moral perd tout son effet sur une imagination dépravée.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre viii., paragraphe 16, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3643",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Fortes de la puissance énorme que leur donne le temps, les petites sources qui dissolvent les rocs et subliment les métaux, parviennent aussi quelquefois à secouer les montagnes.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1786",
+    "excerpt": true
   },
   {
-    "text": "Le caprice de notre humeur est encore plus bizarre que celui de la fortune.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 45",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L413",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le voyage de l'eau qui descend de la montagne vers la mer se fait par un circuit de courbes s'entre-croisant à l'infini.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2163",
+    "excerpt": true
   },
   {
     "text": "Sois sobre dans le relâche que tu te donnes.",
@@ -6889,12 +7009,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "De nos jours, les succès de théâtre et de littérature ne sont guère que des ridicules.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 27",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12854",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Même dans la saison où la nature est le plus avare de ses richesses, le ruisseau nous charme par une physionomie nouvelle.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2867",
+    "excerpt": true
   },
   {
     "text": "L'on a vu, il n'y a pas longtemps, un cercle de personnes des deux sexes, liées ensemble par la conversation et par un commerce d'esprit.",
@@ -6931,12 +7052,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "C'est une vengeance douce à celui qui aime beaucoup de faire, par tout son procédé, d'une personne ingrate une très ingrate.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 19",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4306",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Un souffle venu du midi a renouvelé la vie de l'arbre, celle du ruisseau et la nôtre elle-même.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2941",
+    "excerpt": true
   },
   {
     "text": "Les enfants et les sages ont de grandes ressemblances, et le chef-d'oeuvre de la raison est de ramener à ce que fait la nature.",
@@ -6948,12 +7070,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Ce qui nous donne tant d'aigreur contre ceux qui nous font des finesses, c'est qu'ils croient être plus habiles que nous.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 350",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2116",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Au milieu de ce monde des plantes frémit le monde sans fin des animaux.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L3025",
+    "excerpt": true
   },
   {
     "text": "On n'est point un homme d'esprit pour avoir beaucoup d'idées, comme on n'est pas un bon général pour avoir beaucoup de soldats.",
@@ -7028,12 +7151,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Le dédain et le rengorgement dans la société attire précisément le contraire de ce que l'on cherche, si c'est à se faire estimer.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 60",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5400",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Le ruisseau dans son ensemble peut être comparé à un organisme vivant comme celui de l'arbre.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L3641",
+    "excerpt": true
   },
   {
     "text": "Étudier le passé en remontant les siècles, et considérer les révolutions si nombreuses des Empires.",
@@ -7104,12 +7228,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La simplicité affectée est une imposture délicate.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 289",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1809",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "L'histoire d'un ruisseau, même de celui qui naît et se perd dans la mousse, est l'histoire de l'infini.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L84",
+    "excerpt": true
   },
   {
     "text": "On anéantit son propre caractère dans la crainte d'attirer les regards et l'attention; et on se précipite dans la nullité, pour échapper au danger d'être peint.",
@@ -7236,12 +7361,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La plupart des hommes ont comme les plantes des propriétés cachées, que le hasard fait découvrir.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 344",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2087",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Suivons dans son vol par delà les montagnes et les mers l'oiseau qui s'enfuit vers un autre continent.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L404",
+    "excerpt": true
   },
   {
     "text": "Ne rougis pas de recevoir l’aide d’autrui; car ton but, c’est d’accomplir le devoir qui t’incombe, comme un soldat qui monte à l’assaut.",
@@ -7272,22 +7398,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "À la renaissance des lettres, les premiers écrits qu'on a composés ont été pleins de recherche et d'affectation.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 0, introduction., paragraphe 14, phrase 3 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L507",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Quelle joie que celle de voir s'écrouler cette ondée!",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L445",
+    "excerpt": true
   },
   {
-    "text": "Un bienfaiteur délicat doit songer qu'il y a, dans le bienfait, une partie matérielle dont il faut dérober l'idée à celui qui est l'objet de sa bienfaisance.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 7, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12137",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La source elle-même est d'un azur insondable au regard.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L715",
+    "excerpt": true
   },
   {
     "text": "N’exige pas que les événements arrivent comme tu le souhaites ; souhaite-les tels qu’ils arrivent, et ta vie suivra un bon cours.",
@@ -7301,12 +7427,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'homme sans principes est aussi ordinairement un homme sans caractère; car, s'il était né avec du caractère, il aurait senti le besoin de se créer des principes.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 41",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11134",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Différents par la hauteur, les monts le sont aussi par la nature des terrains, le profil, l'aspect général.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L826",
+    "excerpt": true
   },
   {
     "text": "La trace de raisonnement qu'on peut apercevoir à travers le chaos des sensations d'un homme coupable, c'est la crainte des dangers auxquels ses crimes l'exposent.",
@@ -7357,13 +7484,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un sur vingt, dit notre philosophe, je suis content.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 42, phrase 7 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11632",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Quelques pas ont suffi, et l'on est déjà transporté dans un autre monde.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L988",
+    "excerpt": true
   },
   {
     "text": "Le voile de la modestie couvre le mérite, et le masque de l'hypocrisie cache la malignité.",
@@ -7375,12 +7502,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "La véritable éloquence consiste à dire tout ce qu'il faut, et à ne dire que ce qu'il faut.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 250",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1583",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "De temps en temps nous jetons les regards en arrière pour revoir la douce lumière du jour.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L988",
+    "excerpt": true
   },
   {
     "text": "Il y a des gens dont tout le mérite consiste à dire et à faire des sottises utilement, et qui gâteraient tout s'ils changeaient de conduite.",
@@ -7402,12 +7530,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il y a de bons mariages, mais il n'y en a point de délicieux.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 113",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L789",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Les grottes elles-mêmes cessent d'exister par l'action du temps.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1150",
+    "excerpt": true
   },
   {
     "text": "Nul ne mérite d'être loué de bonté, s'il n'a pas la force d'être méchant: toute autre bonté n'est le plus souvent qu'une paresse ou une impuissance de la volonté.",
@@ -7452,22 +7581,22 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Le genre humain, mauvais de sa nature, est devenu plus mauvais par la société.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 16, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12178",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Non loin de la caverne, grand laboratoire de la nature où l'on voit un ruisselet se former goutte à goutte, s'ouvre un vallon tranquille au fond duquel jaillit une autre source.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1200",
+    "excerpt": true
   },
   {
-    "text": "Ce n'est pas non plus de ces idées religieuses, seul espoir de la fin de l'existence, que je veux parler.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 2, chapitre iv., paragraphe 2, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4207",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Au delà tout est noir; le ruisseau souterrain ne se révèle que par son murmure étouffé.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1213",
+    "excerpt": true
   },
   {
     "text": "En renonçant au monde et à la fortune, j'ai trouvé le bonheur, le calme, la santé, même la richesse; et, en dépit du proverbe, je m'aperçois que qui quitte la partie la gagne.",
@@ -7478,21 +7607,22 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Nous pardonnons souvent à ceux qui nous ennuient, mais nous ne pouvons pardonner à ceux que nous ennuyons.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 304",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1887",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Quelles sont les sinuosités de l'eau par delà le détour où le premier reflet de lumière vient la caresser?",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1213",
+    "excerpt": true
   },
   {
-    "text": "Les injustices des pervers Servent souvent d'excuse aux nôtres. Telle est la loi de l'univers: _Si tu veux qu'on t'épargne, épargne aussi les autres.",
-    "author": "Jean de La Fontaine",
-    "source": "L'Oiseleur, l'Autour et l'Alouette (Fables VI.15) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L6408",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "A cause de l'extrême variété des conditions du sol, l'étroit rideau est bien plus riche en espèces diverses d'arbres que des forêts entières recouvrant de vastes territoires.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1530",
+    "excerpt": true
   },
   {
     "text": "Le bonheur, c’est d’avoir un bon génie; c’est de faire le bien.",
@@ -7505,12 +7635,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "À combien d'enfants serait utile la loi qui déciderait que c'est le ventre qui anoblit! mais à combien d'autres serait-elle contraire!",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De quelques usages, remarque 11",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L13388",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "C'est précisément dans ses plus petites retraites que la nature montre le mieux sa grandeur.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1574",
+    "excerpt": true
   },
   {
     "text": "Ce qui paraît le moins en lui, c'est son âme; elle n'agit point, elle ne s'exerce point, elle se repose.",
@@ -7551,21 +7682,22 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'ennui est entré dans le monde par la paresse; elle a beaucoup de part dans la recherche que font les hommes des plaisirs, du jeu, de la société.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 101, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10543",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Plus charmante aussi m'apparaît la fontaine, la plus discrète de toutes, qui jaillit au fond même du ruisseau et que reconnaît seulement l'observateur studieux de la nature.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1603",
+    "excerpt": true
   },
   {
-    "text": "Nous aimons toujours ceux qui nous admirent; et nous n'aimons pas toujours ceux que nous admirons.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 294",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1834",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Les voyageurs nous disent que ces eaux chaudes édifient de véritables châteaux, des citadelles, des remparts de plusieurs kilomètres de longueur.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1742",
+    "excerpt": true
   },
   {
     "text": "Applique bien ton attention à l’objet qui t’occupe, au jugement que tu en portes, à l’acte qui est la suite de ce jugement, et aux paroles qui te servent pour l’exprimer.",
@@ -7587,22 +7719,22 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "Il est encore assez ordinaire de mépriser qui nous méprise.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De l'homme, remarque 131, phrase 5 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L10877",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Des montagnes entières, que le géologue explore avec admiration, ont été bâties par les torrents d'eau chaude jaillissant des profondeurs.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1742",
+    "excerpt": true
   },
   {
-    "text": "L'amitié délicate et vraie ne souffre l'alliage d'aucun autre sentiment.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre V, passage 43, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12307",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "A la surface de la terre, tout naît, vieillit et se renouvelle comme la planète elle-même.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2034",
+    "excerpt": true
   },
   {
     "text": "En société, évite de parler trop souvent et trop longuement de tes actions et des dangers que tu as courus.",
@@ -7627,12 +7759,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il est plus honteux de se défier de ses amis que d'en être trompé.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 84",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L635",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Tôt ou tard, le ruisseau s'écoulera d'un flot égal vers la mer.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2034",
+    "excerpt": true
   },
   {
     "text": "La passion repousse tous les conseils qui ne supposent pas la douloureuse connaissance d'elle-même, et vous dédaigne aisément comme appartenant à une autre nature.",
@@ -7644,12 +7777,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Il n'est pas absolument impossible qu'une personne qui se trouve dans une grande faveur perde un procès.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De quelques usages, remarque 55",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L13826",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "La ligne droite est une pure abstraction de l'esprit, et comme le point mathématique, autre chimère, n'a d'existence que pour les géomètres.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2064",
+    "excerpt": true
   },
   {
     "text": "Il faut de la solitude à ce genre d'occupation, et s'il est vrai que la solitude soit un moyen de jouissance pour le philosophe, c'est lui qui est l'homme heureux.",
@@ -7696,13 +7830,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Lynx envers nos pareils et taupes envers nous, Nous nous pardonnons tout, et rien aux autres hommes: On se voit d'un autre œil qu'on ne voit son prochain.",
-    "author": "Jean de La Fontaine",
-    "source": "La Besace (Fables I.7) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L1260",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Pris dans son ensemble, le ruisseau tout entier se déplace de côté et d'autre comme les gouttes qui le composent.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2110",
+    "excerpt": true
   },
   {
     "text": "Il faut que les moyens soient de la nature de la cause, parce que cette cause, paraissant la vérité même, doit triompher seulement par l'évidence et la force.",
@@ -7714,22 +7848,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Il réfléchit, il rêve; il est de bonne foi; l'objection est spécieuse; il en est ébranlé.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 34, phrase 6 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10629",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Qu'une feuille tombe d'un arbre, qu'un grain de sable se détache de la berge, et sous le poids du faible objet, l'eau se plisse légèrement.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2245",
+    "excerpt": true
   },
   {
-    "text": "Ce qu'il y a de plus difficile à supporter pour un joueur, ce n'est pas d'avoir perdu, mais de cesser de jouer.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre v., paragraphe 7, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2739",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "La vue de toutes ces rides obéissantes à l'impulsion de ma main réveille en moi une sorte de joie tranquille mêlée à je ne sais quelle mélancolie.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2303",
+    "excerpt": true
   },
   {
     "text": "Bien choisir et bien juger ne vont pas toujours ensemble : certains savent quel est le meilleur parti et choisissent pourtant le contraire.",
@@ -7752,13 +7886,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Il m'a dit qu'il ne faut jamais Vendre la peau de l'ours qu'on ne l'ait mis par terre.",
-    "author": "Jean de La Fontaine",
-    "source": "L'Ours et les deux Compagnons (Fables V.20) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L5760",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Pendant de longues heures de promenade nous suivons du regard le fil du courant, et bien rarement la surface du ruisseau change à nos yeux.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2333",
+    "excerpt": true
   },
   {
     "text": "Nous éprouvons colère et peur sans les choisir ; les vertus, elles, impliquent un choix.",
@@ -7801,20 +7935,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Le bien que nous avons reçu de quelqu'un veut que nous respections le mal qu'il nous fait.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 229",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1442",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Le modelé des montagnes et des coteaux, les sinuosités des vallées, les dentelures du rivage et tous les traits du grand visage de la terre se modifient d'année en année.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2483",
+    "excerpt": true
   },
   {
-    "text": "Les gens du monde ne sont pas plutôt attroupés, qu'ils se croient en société.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 16",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11464",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "La masse de verdure, uniforme et grandiose, paraît sans limites: on dirait qu'au-dessous du ciel bleu, la surface entière de la terre n'offre que des arbres et de l'eau.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2514",
+    "excerpt": true
   },
   {
     "text": "Applique-toi à réfléchir souvent à l’étroit enchaînement de toutes les choses de ce monde et à leur corrélation.",
@@ -7886,13 +8022,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Hélas! que sert la bonne chère Quand on n'a pas la liberté?",
-    "author": "Jean de La Fontaine",
-    "source": "Le Cheval s'étant voulu venger du Cerf (Fables IV.13) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L4526",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Après les falaises de roche dure, les rives qui résistent le mieux à la force du courant sont celles que défend une puissante rangée d'arbres.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2671",
+    "excerpt": true
   },
   {
     "text": "La perfection d'une comédie de caractère consisterait à disposer l'intrigue, de façon que cette intrigue ne pût servir à aucune autre pièce.",
@@ -7904,13 +8040,13 @@ export const quotes = [
     "category": "Courage"
   },
   {
-    "text": "Rien de si difficile à faire tomber, qu'une idée triviale ou un proverbe accrédité.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 15, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11459",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Inutile de compulser des bouquins poudreux pour nous convaincre qu'il est doux et bon de suivre le bord des ruisseaux et d'en contempler l'aspect changeant.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2852",
+    "excerpt": true
   },
   {
     "text": "Fixe-toi d’abord une manière d’être et de te conduire que tu puisses garder seul comme en société.",
@@ -7989,13 +8125,13 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "On tire très-souvent vanité des qualités qu'on n'a pas; on voit des hommes se glorifier des facultés spirituelles ou sensibles qui leur manquent.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iii., paragraphe 8, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L1788",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Un sapin solitaire retient la neige sur ses rameaux étalés, grands éventails horizontaux, blancs à la surface, verts en dessous.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2909",
+    "excerpt": true
   },
   {
     "text": "Il faut entrer dans l’esprit des autres, et toujours permettre aux autres d’entrer aussi dans ton esprit.",
@@ -8035,12 +8171,13 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Notre humeur met le prix à tout ce qui nous vient de la fortune.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 47",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L425",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Que l'artiste, aussi bien que le laboureur, ait plaisir à contempler ces eaux descendues des montagnes!",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L3691",
+    "excerpt": true
   },
   {
     "text": "À vaincre sans péril, on triomphe sans gloire.",
@@ -8049,13 +8186,13 @@ export const quotes = [
     "source": "Le Cid"
   },
   {
-    "text": "L'on ne saurait s'empêcher de voir dans certaines familles ce qu'on appelle les caprices du hasard ou les jeux de la fortune.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des biens de fortune, remarque 80, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L6489",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "C'est par ses agents les plus faibles que la nature révèle le mieux sa force.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L4531",
+    "excerpt": true
   },
   {
     "text": "Les faux honnêtes gens sont ceux qui déguisent leurs défauts aux autres et à eux-mêmes. Les vrais honnêtes gens sont ceux qui les connaissent parfaitement et les confessent.",
@@ -8102,13 +8239,13 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Pour sauver son crédit, il faut cacher sa perte.",
-    "author": "Jean de La Fontaine",
-    "source": "La Chauve-Souris, le Buisson, et le Canard (Fables XII.7) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L12965",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Ici, l'antique nature se revoit telle qu'elle existait, il y a des milliers de siècles, avant le séjour de l'homme sur les bords du fleuve et des ruisseaux qui s'y déversent.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L4646",
+    "excerpt": true
   },
   {
     "text": "Le génie et les grands talents manquent souvent, quelquefois aussi les seules occasions: tels peuvent être loués de ce qu'ils ont fait, et tels de ce qu'ils auraient fait.",
@@ -8128,13 +8265,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "On dit à un homme, en voulant récuser son témoignage en faveur d'un autre homme: C'est votre ami.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 13, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10497",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "De toutes parts on est environné de terres en formation et cependant on se trouve déjà comme au milieu de la mer, tant la surface du sol est unie et l'horizon régulier.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L4646",
+    "excerpt": true
   },
   {
     "text": "Chacun à son métier doit toujours s'attacher.",
@@ -8146,13 +8283,13 @@ export const quotes = [
     "category": "Travail"
   },
   {
-    "text": "Il faut, autant qu'on peut, obliger tout le monde: On a souvent besoin d'un plus petit que soi.",
-    "author": "Jean de La Fontaine",
-    "source": "Le Lion et le Rat (Fables II.11) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L2447",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Un petit sentier, que les sillons du laboureur détruisent chaque automne et que le pied des passants ne tarde pas à tracer de nouveau, serpente à côté de la berge du ravin.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1410",
+    "excerpt": true
   },
   {
     "text": "Il faut très peu de fonds pour la politesse dans les manières; il en faut beaucoup pour celle de l'esprit.",
@@ -8190,29 +8327,31 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Il y a des hommes qui ne sont point aimables, mais qui n'empêchent pas les autres de l'être: leur commerce est quelquefois supportable.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 62, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11770",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "L'eau profonde, la mince nappe, la frange d'écume se succèdent en désordre jusqu'au bas de la pente, où le ruisseau reprend son calme et l'égalité de son cours.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L1894",
+    "excerpt": true
   },
   {
-    "text": "Il y a plus de fous que de sages; et dans le sage même, il y a plus de folies que de sagesse.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 61",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11227",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Toutefois il n'est pas nécessaire d'aller chercher des exemples dans l'antiquité romaine pour qu'il nous soit permis de savourer naïvement les jouissances de la nature.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2852",
+    "excerpt": true
   },
   {
-    "text": "Il n'y a guère d'homme si accompli et si nécessaire aux siens, qu'il n'ait de quoi se faire moins regretter.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du mérite personnel, remarque 35",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L3216",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "D'ailleurs, la vue du ruisseau nous restaure et nous renouvelle d'autant mieux que le spectacle lui-même se modifie de saison en saison, de mois en mois, de jour en jour.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2852",
+    "excerpt": true
   },
   {
     "text": "Nous avons plus de paresse dans l'esprit que dans le corps.",
@@ -8232,21 +8371,22 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "Quand on aime, on doute souvent de ce qu'on croit le plus.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 348",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2107",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Grâce au paysage qui change autour de nous, nos idées rajeunissent aussi; la vie ambiante qui nous pénètre nous empêche de nous momifier avant le temps.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2852",
+    "excerpt": true
   },
   {
-    "text": "On aurait tort: y a-t-il de l'infamie à ne pas faire une libéralité, et à conserver pour soi ce qui est à soi?",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De quelques usages, remarque 60, phrase 10 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L13885",
-    "excerpt": true,
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Même certains arbres du bord contribuent à la richesse de la végétation aquatique par d'innombrables radicelles flottantes qui se déploient sur les racines en longues nattes roses.",
+    "author": "Élisée Reclus",
+    "category": "Découverte du monde",
+    "source": "Histoire d’un ruisseau (extrait)",
+    "sourceId": "reclus-ruisseau",
+    "sourceUrl": "https://github.com/GITenberg/Histoire-d-un-ruisseau_61697/blob/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt#L2995",
+    "excerpt": true
   },
   {
     "text": "La raison combat, avec désavantage, contre les affections passionnées.",
@@ -8267,20 +8407,26 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "L'amour et l'amitié s'excluent l'un l'autre.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Du coeur, remarque 7",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L4243",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Si vous voulez faire de l’exercice, partez à la recherche des sources de la vie.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L169",
+    "sourceText": "If you would get exercise, go in search of the springs of life.",
+    "translation": true,
+    "excerpt": true
   },
   {
-    "text": "Rien ne ressemble plus à la vive persuasion que le mauvais entêtement: de là les partis, les cabales, les hérésies.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 1",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L11179",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Il y aura d’autant plus d’air et de soleil dans nos pensées.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L190",
+    "sourceText": "There will be so much the more air and sunshine in our thoughts.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Les belles choses le sont moins hors de leur place; les bienséances mettent la perfection, et la raison met les bienséances.",
@@ -8302,12 +8448,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Quand nos amis nous ont trompés, on ne doit que de l'indifférence aux marques de leur amitié, mais on doit toujours de la sensibilité à leurs malheurs.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 434",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L2555",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "En marchant, nous allons naturellement vers les champs et les bois : que deviendrions-nous si nous ne marchions que dans un jardin ou une allée ?",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L197",
+    "sourceText": "When we walk, we naturally go to the fields and woods: what would become of us, if we walked only in a garden or a mall?",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "L'homme, dans l'état actuel de la société, me paraît plus corrompu par sa raison que par ses passions.",
@@ -8319,13 +8468,15 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "L'avarice est de tous les penchants celui qui fait le mieux ressortir la personnalité.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre v., paragraphe 9, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2756",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Je m’inquiète quand j’ai marché un mille dans les bois avec mon corps, sans y être arrivé en esprit.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L203",
+    "sourceText": "I am alarmed when it happens that I have walked a mile into the woods bodily, without getting there in spirit.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Ne faut-il que délibérer? La cour en conseillers foisonne: Est-il besoin d'exécuter? L'on ne rencontre plus personne.",
@@ -8347,13 +8498,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "L'imagination est la plus indomptable des puissances morales de l'homme; ses désirs et ses incertitudes le tourmentent tour à tour.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 2, chapitre iv., paragraphe 6, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L4237",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Dans ma promenade de l’après-midi, je voudrais oublier mes occupations du matin et mes obligations envers la société.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L205",
+    "sourceText": "In my afternoon walk I would fain forget all my morning occupations and my obligations to society.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Si les bienfaits résidaient dans les choses et non dans l’intention de faire du bien, le plus grand don serait toujours le plus grand bienfait.",
@@ -8367,12 +8520,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un beau-père aime son gendre, aime sa bru. Une belle-mère aime son gendre, n'aime point sa bru. Tout est réciproque.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), De la société et de la conversation, remarque 45",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L5290",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Dans mes promenades, je voudrais retrouver mes sens.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L208",
+    "sourceText": "In my walks I would fain return to my senses.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Un ouvrier se pique d'être ouvrier.",
@@ -8410,12 +8566,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Il n'y a pas d'homme qui puisse être, à lui tout seul, aussi méprisable qu'un corps. Il n'y a point de corps qui puisse être aussi méprisable que le public.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre II, passage 3",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10934",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Les environs offrent de belles promenades ; malgré des années de marche presque quotidienne, parfois plusieurs jours de suite, je ne les ai pas encore épuisées.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L214",
+    "sourceText": "My vicinity affords many good walks; and though for so many years I have walked almost every day, and sometimes for several days together, I have not yet exhausted them.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Ce faste orgueilleux est un imposteur bien dangereux; et le piège est d’autant plus redoutable que les objets paraissent davantage mériter notre recherche.",
@@ -8428,13 +8587,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Tout est dit pour les âmes sensibles, et la personnalité seule peut continuer des entretiens dont l'oeil pénétrant de la délicatesse a vu l'amitié fatiguée.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 2, chapitre ii., paragraphe 8, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L3910",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Deux ou trois heures de marche me conduiront dans un pays aussi étrange que tous ceux que je pourrais espérer voir.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L217",
+    "sourceText": "Two or three hours’ walking will carry me to as strange a country as I expect ever to see.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Tout homme qui se connaît des sentimens élevés, a le droit, pour se faire traiter comme il convient, de partir de son caractère plutôt que de sa position.",
@@ -8445,21 +8606,26 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "L'on ne pense pas toujours constamment d'un même sujet: l'entêtement et le dégoût se suivent de près.",
-    "author": "Jean de La Bruyère",
-    "source": "Les Caractères (éd. 1696), Des jugements, remarque 2",
-    "sourceUrl": "https://github.com/GITenberg/Les-caract-res_17980/blob/6d480e9a37087f554679a27846743659bf21eebe/17980-8.txt#L11184",
-    "sourceId": "bruyere",
-    "category": "Humanité"
+    "text": "Jouir exclusivement d’une chose, c’est généralement s’exclure du véritable plaisir qu’elle procure.",
+    "author": "Henry David Thoreau",
+    "category": "Bienveillance",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L366",
+    "sourceText": "To enjoy a thing exclusively is commonly to exclude yourself from the true enjoyment of it.",
+    "translation": true,
+    "excerpt": true
   },
   {
-    "text": "Sans que le succès soit élevé plus haut, le revers vous fait tomber plus bas, vous enfonce plus avant dans le néant de votre destinée.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre ii., paragraphe 19, phrase 14 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L1623",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Qu’est-ce qui rend parfois si difficile le choix de la direction où nous allons marcher ?",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L370",
+    "sourceText": "What is it that makes it so hard sometimes to determine whither we will walk?",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Ne t’en dis jamais à toi-même sur les choses plus que ne t’en annoncent les premières impressions.",
@@ -8576,12 +8742,15 @@ export const quotes = [
     "category": "Équilibre"
   },
   {
-    "text": "Ce qui paraît générosité n'est souvent qu'une ambition déguisée qui méprise de petits intérêts, pour aller à de plus grands.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 246",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L1562",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "Je crois qu’un subtil magnétisme de la nature, si nous nous y abandonnons sans y penser, nous conduit dans la bonne direction.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L371",
+    "sourceText": "I believe that there is a subtle magnetism in Nature, which, if we unconsciously yield to it, will direct us aright.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Accoutume-toi à écouter sans distraction intérieure ce qu’un autre te dit; et, autant qu’il est possible, entre dans la pensée de la personne qui te parle.",
@@ -8621,13 +8790,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "C'est là l'homme, tel que l'homme doit désirer qu'il soit.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre iv., paragraphe 14, phrase 10 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L5222",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "La direction de notre marche ne nous est pas indifférente.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L372",
+    "sourceText": "It is not indifferent to us which way we walk.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "La vie est bien courte pour celui qui loue et pour celui qui est loué, pour celui qui célèbre un nom illustre et pour celui dont le nom est célébré.",
@@ -8731,12 +8902,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "La philosophie, ainsi que la médecine, a beaucoup de drogues, très-peu de bons remèdes, et presque point de spécifiques.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 17",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10532",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Quel que soit l’endroit où je vis, la ville est d’un côté, la nature sauvage de l’autre ; je quitte toujours davantage la ville pour me retirer dans la nature sauvage.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L402",
+    "sourceText": "Let me live where I will, on this side is the city, on that the wilderness, and ever I am leaving the city more and more, and withdrawing into the wilderness.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Science sans conscience n’est que ruine de l’âme.",
@@ -8784,13 +8958,15 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "Un homme qui n'aurait vécu que trente ans, aurait encore échappé environ mille quatre cents fois à cette épouvantable destruction.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 18, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10535",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Nous rêvons toute la nuit de ces crêtes à l’horizon, même si elles ne sont que vapeur, que les derniers rayons du soleil ont dorées.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L447",
+    "sourceText": "We dream all night of those mountain ridges in the horizon, though they may be of vapor only, which were last gilded by his rays.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Les hommes, pour lesquels il n'existe que des unités, des moments, des occasions, doivent rarement se refuser aux biens partiels qu'ils peuvent répandre.",
@@ -8802,20 +8978,26 @@ export const quotes = [
     "category": "Temps"
   },
   {
-    "text": "Les gens de lettres aiment ceux qu'ils amusent, comme les voyageurs aiment ceux qu'ils étonnent.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre VII, passage 15",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L12783",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Dans la nature, il y a une place pour la clématite sauvage autant que pour le chou.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L813",
+    "sourceText": "Nature has a place for the wild clematis as well as for the cabbage.",
+    "translation": true,
+    "excerpt": true
   },
   {
-    "text": "La constance des sages n'est que l'art de renfermer leur agitation dans le coeur.",
-    "author": "François de La Rochefoucauld",
-    "source": "Réflexions ou sentences et maximes morales, maxime 20",
-    "sourceUrl": "https://github.com/GITenberg/R-flexions-ou-sentences-et-maximes-morales_14913/blob/4f4faaabba0d13a61dd0f303214c14e367abb398/14913-8.txt#L273",
-    "sourceId": "roche",
-    "category": "Humanité"
+    "text": "En somme, toutes les bonnes choses sont sauvages et libres.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L830",
+    "sourceText": "In short, all good things are wild and free.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Certaines choses dépendent de nous, d’autres non.",
@@ -8829,22 +9011,26 @@ export const quotes = [
     "excerpt": true
   },
   {
-    "text": "C'est à peu près ce que nos philosophes ont fait, et avaient de meilleur à faire.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre PREMIER, passage 24, phrase 4 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L10577",
-    "excerpt": true,
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Comme nous savons peu apprécier la beauté du paysage !",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L1036",
+    "sourceText": "How little appreciation of the beauty of the landscape there is among us!",
+    "translation": true,
+    "excerpt": true
   },
   {
-    "text": "Il reste des devoirs, il reste des enfants, il reste aux mères ce sentiment sublime dont la jouissance est dans ce qu'il donne, et l'espoir dans ses bienfaits.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 1, chapitre iv., paragraphe 22, phrase 2 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L2634",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "La nature est une personnalité si vaste et si universelle que nous n’avons jamais vu un seul de ses traits.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L1047",
+    "sourceText": "Nature is a personality so vast and universal that we have never seen one of her features.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Il faut de plus grandes vertus pour soutenir la bonne fortune que la mauvaise.",
@@ -8917,12 +9103,15 @@ export const quotes = [
     "category": "Apprentissage"
   },
   {
-    "text": "La société est composée de deux grandes classes: ceux qui ont plus de dînés que d'appétit, et ceux qui ont plus d'appétit que de dînés.",
-    "author": "Sébastien-Roch Nicolas de Chamfort",
-    "source": "Maximes et pensées (Œuvres complètes, tome I, éd. 1824), chapitre III, passage 18",
-    "sourceUrl": "https://github.com/GITenberg/Oeuvres-Compl-tes-de-Chamfort--Tome-1-5-vie-et-les--crits-de-l-auteur_42377/blob/56d3f8d98a175684b19d5dbf329844714b72df9d/42377-0.txt#L11472",
-    "sourceId": "chamfort",
-    "category": "Humanité"
+    "text": "Nos pensées ailées sont devenues de la volaille.",
+    "author": "Henry David Thoreau",
+    "category": "Développement personnel",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L1103",
+    "sourceText": "Our winged thoughts are turned to poultry.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "L'agitation de l'âme est un besoin trompeur auquel la plupart des hommes se livrent, sans penser à ce qui succède à cette agitation.",
@@ -8958,13 +9147,15 @@ export const quotes = [
     "source": "Ecce Homo, sous-titre"
   },
   {
-    "text": "Il n'est au pouvoir d'aucun événement de rien retrancher au plaisir que nous a valu la bonté.",
-    "author": "Germaine de Staël",
-    "source": "De l’influence des passions sur le bonheur des individus et des nations, section 3, chapitre iv., paragraphe 9, phrase 1 (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/De-l-influence-des-passions-sur-le-bonheur-des-individus-et-des-nations_19232/blob/5cc498217c49685089870b953869a32f6921f220/19232-8.txt#L5150",
-    "excerpt": true,
-    "sourceId": "stael",
-    "category": "Humanité"
+    "text": "Surtout, nous ne pouvons nous permettre de ne pas vivre dans le présent.",
+    "author": "Henry David Thoreau",
+    "category": "Développement personnel",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L1132",
+    "sourceText": "Above all, we cannot afford not to live in the present.",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "Les froideurs et les relâchements dans l'amitié ont leurs causes. En amour, il n'y a guerre d'autre raison de ne s'aimer plus que de s'être trop aimés.",
@@ -8983,13 +9174,15 @@ export const quotes = [
     "category": "Lucidité"
   },
   {
-    "text": "La peine d'acquérir, le soin de conserver, Otent le prix à l'or, qu'on croit si nécessaire.",
-    "author": "Jean de La Fontaine",
-    "source": "L'Enfouisseur et son Compère (Fables X.4) (extrait)",
-    "sourceUrl": "https://github.com/GITenberg/Fables_56327/blob/f725faef5efa34f76bb74842020877375bb0fb64/56327-0.txt#L11107",
-    "excerpt": true,
-    "sourceId": "fontaine",
-    "category": "Humanité"
+    "text": "Il faudrait partir, même pour la plus courte promenade, dans un esprit d’aventure qui ne s’éteint jamais.",
+    "author": "Henry David Thoreau",
+    "category": "Découverte du monde",
+    "source": "Walking (Marcher), extrait ; traduction française pour Habits depuis le texte anglais",
+    "sourceId": "thoreau-walking",
+    "sourceUrl": "https://github.com/GITenberg/Walking_1022/blob/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt#L75",
+    "sourceText": "We should go forth on the shortest walk, perchance, in the spirit of undying adventure",
+    "translation": true,
+    "excerpt": true
   },
   {
     "text": "L'importance sans mérite obtient des égards sans estime.",

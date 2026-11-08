@@ -1,4 +1,5 @@
 import { quotes } from './quote-library.js';
+import { quoteLink } from '../public/quote-links.js';
 import { quoteSettings } from '../public/quotes-settings.js';
 
 export function quoteForDay(date,slot) {
@@ -18,7 +19,7 @@ export function dueQuotes(device,now) {
     preferences.times.forEach((scheduled,slot)=>{
       if(scheduled!==time)return;
       const quote=quoteForDay(date,slot),event=`quote:${date}:${slot}`;
-      due.set(event,{title:'Quotes',body:quote.author?`${quote.text} — ${quote.author}`:quote.text,tag:`quote-${slot}`,event,url:'/#quotes'});
+      due.set(event,{title:'Quotes',body:quote.author?`${quote.text} — ${quote.author}`:quote.text,tag:`quote-${slot}`,event,url:quoteLink(quote)});
     });
   }
   return [...due.values()];

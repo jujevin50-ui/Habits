@@ -554,3 +554,198 @@ By Seneca
 
 Edited by Aubrey Stewart
 
+
+
+DÉVELOPPEMENT PERSONNEL, BIENVEILLANCE ET DÉCOUVERTE
+
+Charles Wagner
+https://raw.githubusercontent.com/GITenberg/La-vie-simple_44323/fbd2500881d791b3d7dd47e107d1863916e2b426/44323-8.txt
+The Project Gutenberg EBook of La vie simple, by Charles Wagner
+
+This eBook is for the use of anyone anywhere at no cost and with
+almost no restrictions whatsoever.  You may copy it, give it away or
+re-use it under the terms of the Project Gutenberg License included
+with this eBook or online at www.gutenberg.org
+
+
+Title: La vie simple
+
+Author: Charles Wagner
+
+Release Date: December 1, 2013 [EBook #44323]
+
+Language: French
+
+Character set encoding: ISO-8859-1
+
+*** START OF THIS PROJECT GUTENBERG EBOOK LA VIE SIMPLE ***
+
+
+
+
+Produced by Laurent Vogel (This file was produced from
+images generously made available by The Internet
+Archive/American Libraries.)
+
+
+
+
+
+
+
+
+
+
+Charles Wagner
+https://raw.githubusercontent.com/GITenberg/Jeunesse_74404/d00ec02cf838d00588d81ecb5558ae37a9ed064f/74404-0.txt
+
+*** START OF THE PROJECT GUTENBERG EBOOK 74404 ***
+
+
+
+
+
+
+  C. WAGNER
+
+  JEUNESSE
+  Ouvrage couronné par l’Académie française
+
+  VINGT-SEPTIÈME ÉDITION
+
+
+  PARIS
+  LIBRAIRIE FISCHBACHER
+  (SOCIÉTÉ ANONYME)
+  33, RUE DE SEINE, 33
+
+  Tous droits réservés
+
+
+
+
+DU MÊME AUTEUR:
+
+
+  L’Ami. Dialogues intérieurs.--3e édit. 1 vol. in-12           3 fr. 50
+  Justice. Huit discours.--7e édit. 1 vol. in-12                3 fr. 50
+  Jeunesse.--27e édition. 1 vol. in-12                          3 fr. 50
+    (Ouvrage couronné par l’Académie française).
+  Vaillance.--18e édit. 1 vol. in-12                            3 fr. 50
+  La Vie simple.--6e édit. 1 vol. in-12                         3 fr. 50
+
+Élisée Reclus
+https://raw.githubusercontent.com/GITenberg/Histoire-d-une-Montagne_60850/393b9f01b13476f539ff931246c79302e1cbad09/60850-0.txt
+The Project Gutenberg EBook of Histoire d'une Montagne, by Élisée Reclus
+
+This eBook is for the use of anyone anywhere in the United States and
+most other parts of the world at no cost and with almost no restrictions
+whatsoever.  You may copy it, give it away or re-use it under the terms
+of the Project Gutenberg License included with this eBook or online at
+www.gutenberg.org.  If you are not located in the United States, you'll
+have to check the laws of the country where you are located before using
+this ebook.
+
+
+
+Title: Histoire d'une Montagne
+
+Author: Élisée Reclus
+
+Release Date: December 5, 2019 [EBook #60850]
+
+Language: French
+
+Character set encoding: UTF-8
+
+*** START OF THIS PROJECT GUTENBERG EBOOK HISTOIRE D'UNE MONTAGNE ***
+
+
+
+
+Produced by Laurent Vogel and the Online Distributed
+Proofreading Team at http://www.pgdp.net (This file was
+produced from images generously made available by the
+Bibliothèque nationale de France (BnF/Gallica) at
+http://gallica.bnf.fr)
+
+
+
+
+Élisée Reclus
+https://raw.githubusercontent.com/GITenberg/Histoire-d-un-ruisseau_61697/97e62b1fade2dcddbe25c275528bafde716cddd5/61697-8.txt
+The Project Gutenberg EBook of Histoire d'un ruisseau, by Élisée Reclus
+
+This eBook is for the use of anyone anywhere in the United States and
+most other parts of the world at no cost and with almost no restrictions
+whatsoever.  You may copy it, give it away or re-use it under the terms
+of the Project Gutenberg License included with this eBook or online at
+www.gutenberg.org.  If you are not located in the United States, you'll
+have to check the laws of the country where you are located before using
+this ebook.
+
+
+
+Title: Histoire d'un ruisseau
+
+Author: Élisée Reclus
+
+Release Date: March 29, 2020 [EBook #61697]
+
+Language: French
+
+Character set encoding: ISO-8859-1
+
+*** START OF THIS PROJECT GUTENBERG EBOOK HISTOIRE D'UN RUISSEAU ***
+
+
+
+
+Produced by Laurent Vogel and the Online Distributed
+Proofreading Team at https://www.pgdp.net (This file was
+produced from images generously made available by The
+Internet Archive/Canadian Libraries)
+
+
+
+
+
+Henry David Thoreau
+https://raw.githubusercontent.com/GITenberg/Walking_1022/4e760c7fb85adf282861a98cb9a28b2886ed7212/1022-0.txt
+
+The Project Gutenberg EBook of Walking, by Henry David Thoreau
+
+This eBook is for the use of anyone anywhere at no cost and with almost
+no restrictions whatsoever. You may copy it, give it away or re-use
+it under the terms of the Project Gutenberg License included with this
+eBook or online at www.gutenberg.org
+
+
+Title: Walking
+
+Author: Henry David Thoreau
+
+Release Date: August 7, 2008 [EBook #1022]
+Last Updated: July 22, 2017
+
+Language: English
+
+Character set encoding: UTF-8
+
+*** START OF THIS PROJECT GUTENBERG EBOOK WALKING ***
+
+
+
+
+Produced by Q Myers, and David Widger
+
+
+
+
+
+
+
+WALKING
+
+
+Les extraits anglais de Walking sont traduits en français pour Habits ; les passages anglais restent conservés dans le catalogue.

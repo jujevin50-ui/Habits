@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {quotes} from '../server/quote-library.js';
+import {quoteFromHash} from '../public/quote-links.js';
 import {dueQuotes,quoteForDay} from '../server/quotes.js';
 import {quoteSettings,validQuoteSettings,DEFAULT_QUOTE_TIMES} from '../public/quotes-settings.js';
 import {createHandlers} from '../server/notifications.js';
@@ -33,7 +34,7 @@ test('new classics link to frozen source editions and remain textually distinct'
   const editions=JSON.parse(readFileSync(new URL('../public/quote-sources/editions.json',import.meta.url),'utf8'));
   const imported=quotes.filter(q=>q.sourceId);
   assert.equal(imported.length,980);
-  assert.equal(new Set(quotes.filter(q=>q.author).map(q=>q.author)).size,21);
+  assert.equal(new Set(quotes.filter(q=>q.author).map(q=>q.author)).size,24);
   for(const q of imported){
     const edition=editions[q.sourceId];assert.ok(edition);assert.equal(q.author,edition.author);
     assert.match(edition.commit,/^[a-f0-9]{40}$/);assert.match(edition.sha256,/^[a-f0-9]{64}$/);
@@ -69,7 +70,7 @@ test('default and custom schedules respect local winter and summer times',()=>{
   const device={quotes:enabled,timezone:'Europe/Paris'};
   assert.equal(dueQuotes(device,new Date('2026-11-04T06:59:00Z')).length,0);
   for(const hour of ['07','12','20'])assert.equal(dueQuotes(device,new Date(`2026-11-04T${hour}:00:00Z`)).length,1);
-  assert.equal(dueQuotes(device,new Date('2026-07-01T06:00:00Z')).length,1);assert.equal(dueQuotes(device,new Date('2026-11-04T07:00:00Z'))[0].url,'/#quotes');
+  assert.equal(dueQuotes(device,new Date('2026-07-01T06:00:00Z')).length,1);const reminder=dueQuotes(device,new Date('2026-11-04T07:00:00Z'))[0];const delivered=quoteFromHash(reminder.url.slice(1),quotes);assert.equal(reminder.body,`${delivered.text} — ${delivered.author}`);
   assert.equal(dueQuotes({...device,quotes:{enabled:true,times:['09:15','14:30','22:00']}},new Date('2026-11-04T08:15:00Z')).length,1);
   assert.equal(dueQuotes({...device,quotes:{...enabled,enabled:false}},new Date('2026-11-04T07:00:00Z')).length,0);
 });

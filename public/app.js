@@ -1,4 +1,5 @@
 import {quotes} from './quote-library.js';
+import {quoteFromHash} from './quote-links.js';
 import {quoteSettings,validQuoteSettings} from './quotes-settings.js';
 import {localReminderValue,nextTaskReminder} from './task-reminders.js';
 import {createTaskSync} from './task-sync.js';
@@ -91,9 +92,9 @@ function statsPage(){
  ${selectedDate!==key()?`<p class="help history-selected-day">Validation du ${new Date(selectedDate+'T12:00:00').toLocaleDateString('fr-FR')}</p>`:''}<div class="cards habit-list ${state.settings.view==='compact'?'compact':''}">${matching.map(h=>habitCard(h,true)).join('')||`<div class="empty"><h2>${archive?'Aucune archive':'Aucune habitude'}</h2></div>`}</div></div>`;
 }
 let quoteSaving=false;
-let readerQuoteIndex=-1;
-function nextReaderQuote(){let previous=readerQuoteIndex;if(previous<0){try{const saved=localStorage.getItem('habits-quote-cursor');if(saved!==null&&/^\d+$/.test(saved)&&Number(saved)<quotes.length)previous=Number(saved);}catch{}if(previous<0)previous=crypto.getRandomValues(new Uint32Array(1))[0]%quotes.length;}readerQuoteIndex=(previous+137)%quotes.length;try{localStorage.setItem('habits-quote-cursor',String(readerQuoteIndex));}catch{}}
-function quotesPage(){if(readerQuoteIndex<0)nextReaderQuote();const quote=quotes[readerQuoteIndex];return `<header class="habits-header"><h1>Quotes</h1></header><section class="quote-reader"><div id="quote-reader-content" aria-live="polite" aria-atomic="true"><span class="quote-topic">${esc(quote.category)}</span><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>${esc(quote.text)}</p><footer>${quote.author?`<cite>${esc(quote.author)}</cite>`:'Phrase originale'}${quote.source?`<details class="quote-reference"><summary>Source</summary><p>${esc(quote.source)}</p>${quote.sourceUrl?`<a href="${esc(quote.sourceUrl)}" target="_blank" rel="noopener noreferrer">Lire l’œuvre</a>`:''}</details>`:''}</footer></blockquote></div><button class="primary" id="next-quote">Une autre citation <span aria-hidden="true">↻</span></button></section>`;}
+let readerQuoteIndex=-1,receivedQuote=null;
+function nextReaderQuote(){receivedQuote=null;if(location.hash.startsWith('#quotes?'))history.replaceState(null,'','/#quotes');let previous=readerQuoteIndex;if(previous<0){try{const saved=localStorage.getItem('habits-quote-cursor');if(saved!==null&&/^\d+$/.test(saved)&&Number(saved)<quotes.length)previous=Number(saved);}catch{}if(previous<0)previous=crypto.getRandomValues(new Uint32Array(1))[0]%quotes.length;}readerQuoteIndex=(previous+137)%quotes.length;try{localStorage.setItem('habits-quote-cursor',String(readerQuoteIndex));}catch{}}
+function quotesPage(){if(readerQuoteIndex<0)nextReaderQuote();const quote=receivedQuote||quotes[readerQuoteIndex];return `<header class="habits-header"><h1>Quotes</h1></header><section class="quote-reader"><div id="quote-reader-content" aria-live="polite" aria-atomic="true"><span class="quote-topic">${esc(quote.category)}</span><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>${esc(quote.text)}</p><footer>${quote.author?`<cite>${esc(quote.author)}</cite>`:'Phrase originale'}${quote.source?`<details class="quote-reference"><summary>Source</summary><p>${esc(quote.source)}</p>${quote.sourceUrl?`<a href="${esc(quote.sourceUrl)}" target="_blank" rel="noopener noreferrer">Lire l’œuvre</a>`:''}</details>`:''}</footer></blockquote></div><button class="primary" id="next-quote">Une autre citation <span aria-hidden="true">↻</span></button></section>`;}
 function quotesSection(){const preferences=quoteSettings(state.settings.quotes);return `<section class="quotes-section"><div class="settings-toggle"><div><h2>Quotes</h2><p>3 citations courtes par jour, sur cet appareil.</p></div><label class="quote-switch"><input id="quotes-enabled" type="checkbox" role="switch" aria-label="Activer les citations" ${preferences.enabled?'checked':''} ${quoteSaving?'disabled':''}><span aria-hidden="true"></span></label></div><form id="quotes-form"><div class="quote-times">${preferences.times.map((time,i)=>`<label>Rappel ${i+1}<input type="time" name="quoteTime${i}" value="${time}" required aria-label="Horaire citation ${i+1}" ${quoteSaving?'disabled':''}></label>`).join('')}</div><button class="secondary" type="submit" ${quoteSaving?'disabled':''}>Enregistrer les horaires</button></form>${preferences.enabled&&!localStorage.getItem('push-enabled')?'<p class="help">Active les notifications pour recevoir les citations.</p>':''}</section>`;}
 async function updateQuotes(preferences){
  if(quoteSaving)return;const previous=quoteSettings(state.settings.quotes);quoteSaving=true;state.settings.quotes=preferences;document.querySelectorAll('#quotes-enabled,#quotes-form input,#quotes-form button').forEach(el=>{el.disabled=true;});let error;
@@ -133,7 +134,15 @@ function taskReminderData(){return state.tasks.filter(t=>t.reminderAt).map(t=>({
 function reminderData(){return state.habits.filter(h=>!h.archived).map(h=>({id:h.id,name:h.name,days:h.days,reminders:h.reminders,completedToday:complete(h,key())?key():null}));}
 async function syncPush(){if(!localStorage.getItem('push-enabled'))return;const reg=await navigator.serviceWorker.ready,sub=await reg.pushManager.getSubscription();if(sub)await api('sync',{subscription:sub.toJSON(),habits:reminderData(),tasks:taskReminderData(),taskToken:taskSync.token,quotes:quoteSettings(state.settings.quotes),timezone:Intl.DateTimeFormat().resolvedOptions().timeZone});}
 const taskSync=createTaskSync({getState:()=>state,onChange:data=>{state.tasks=data.tasks;state.folders=data.folders;if(Array.isArray(data.habits))state.habits=data.habits;localStorage.setItem('habits-v1',JSON.stringify(state));render();syncPush().catch(()=>{});},onStatus:value=>{const el=$('#task-sync-status');if(el)el.textContent=value;}});
-const appPages=['habits','tasks','stats','quotes','settings'];window.addEventListener('hashchange',()=>{const next=appPages.includes(location.hash.slice(1))?location.hash.slice(1):'habits';if(next==='quotes'&&page!=='quotes')nextReaderQuote();page=next;render();});page=appPages.includes(location.hash.slice(1))?location.hash.slice(1):'habits';if(page==='quotes')nextReaderQuote();
+const appPages=['habits','tasks','stats','quotes','settings'];
+function openRoute(){
+ const route=location.hash.slice(1).split('?')[0],next=appPages.includes(route)?route:'habits',delivered=next==='quotes'?quoteFromHash(location.hash,quotes):null;
+ if(delivered){receivedQuote=delivered;const index=quotes.indexOf(delivered);readerQuoteIndex=index<0?0:index;}
+ else if(next==='quotes'&&(page!=='quotes'||readerQuoteIndex<0))nextReaderQuote();
+ else if(next!=='quotes')receivedQuote=null;
+ page=next;
+}
+window.addEventListener('hashchange',()=>{openRoute();render();});openRoute();
 if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>toast('Mode hors ligne indisponible.'));render();
 
 window.addEventListener('online',()=>syncPush().catch(()=>{}));
