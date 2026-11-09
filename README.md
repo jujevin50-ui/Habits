@@ -6,7 +6,11 @@ Prototype de PWA personnelle pour les habitudes et les tâches, en français.
 
 L’onglet **Accueil** présente les habitudes prévues pour le jour sélectionné sous forme de lignes compactes, avec validation et progression quotidienne. Le choix de date reste visible et un bouton permet de revenir à aujourd’hui. Les habitudes non prévues ce jour sont regroupées sous « Autres habitudes ».
 
-L’ancienne présentation détaillée se trouve dans **Statistiques** : grilles de suivi, vue mensuelle, liste, filtres par catégorie, archives et édition des jours passés. Chaque carte conserve ses séries et ses objectifs ; son volet **Bilan** donne accès au taux de réussite, à la meilleure série et au graphique des validations mensuelles. Le choix d’affichage de l’historique est conservé sans modifier la présentation simplifiée de l’accueil.
+Quand une validation fait passer toutes les habitudes prévues **aujourd’hui** à l’état terminé, une célébration avec confettis occupe tout l’écran pendant environ cinq secondes. Le bouton **Continuer** ou Échap la ferme immédiatement. Elle se déclenche une seule fois par jour et par appareil ; un rechargement, une synchronisation, une modification de date passée ou une simple modification des habitudes ne la déclenchent pas. Le réglage système de réduction des animations affiche une version statique.
+
+**Statistiques** s’ouvre sur **Progression** : graphique quotidien de réussite de 0 à 100 %, périodes de 7, 30 ou 90 jours et taux par habitude. Le taux global est le nombre de validations réussies divisé par le nombre d’occurrences prévues sur la période, pour les habitudes actives de la catégorie sélectionnée. Les jours sans habitude prévue sont exclus ; aujourd’hui est inclus, même si sa progression est encore partielle. Un détail par jour donne les nombres et pourcentages sous forme de tableau.
+
+La seconde vue, **Heatmaps**, contient les grilles de suivi, la vue mensuelle, la liste, les filtres par catégorie, les archives et l’édition des jours passés. Chaque carte conserve ses séries et ses objectifs ; son volet **Bilan** donne accès au taux de réussite historique, à la meilleure série et au graphique des validations mensuelles. Le choix d’affichage de cet historique est conservé ; la vue Progression reste la première à l’ouverture d’une nouvelle session.
 
 ## Tâches
 

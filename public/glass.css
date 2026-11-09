@@ -240,3 +240,64 @@ body.light .tasks-workspace .task-check input:checked::after{border-color:white}
  .history-month{max-width:none;flex-basis:100%}
  .habit-report-metrics strong{font-size:19px}
 }
+
+/* Percentage dashboard and a separate history view. */
+.stats-view-switch{display:flex;gap:4px;padding:5px;margin:24px 0 20px;border:1px solid var(--glass-edge);border-radius:25px;background:var(--glass-fill)}
+.stats-view-switch button{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;min-width:0;min-height:46px;border-radius:20px;color:var(--muted);font-size:13px}
+.stats-view-switch svg{width:19px;height:19px}
+.stats-view-switch .active{color:var(--accent);background:#ffffff0c;box-shadow:inset 0 1px 0 #ffffff14}
+.stats-period{display:flex;gap:7px;margin-bottom:18px}
+.stats-period button{min-height:44px;padding:10px 17px;border-radius:18px;border:1px solid var(--line);color:var(--muted);font-size:12px}
+.stats-period .active{color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+.progress-panel{padding:24px 20px 16px;border:1px solid var(--glass-edge);border-radius:30px;background:var(--glass-fill);box-shadow:var(--glass-shadow)}
+.progress-panel-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:20px}
+.progress-panel-heading p{margin:0 0 8px;font-size:12px}
+.progress-score{font-size:54px;font-weight:700;line-height:1;letter-spacing:-3px;color:var(--accent)}
+.progress-score span{font-size:24px;margin-left:4px;letter-spacing:-1px}
+.progress-total{text-align:right;font-size:17px;font-variant-numeric:tabular-nums}
+.progress-total small{display:block;color:var(--muted);font-size:11px;margin-top:6px}
+.progress-chart{display:block;width:100%;height:auto;min-height:150px;max-height:300px;overflow:visible}
+.progress-chart text{fill:var(--muted);font:14px -apple-system,BlinkMacSystemFont,sans-serif}
+.chart-grid{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
+.chart-line{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.chart-point{fill:var(--accent);stroke:var(--glass-solid);stroke-width:1;vector-effect:non-scaling-stroke}
+.chart-note{font-size:11px;color:var(--muted);line-height:1.6;margin:12px 0 0}
+.progress-highlights{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.progress-highlights>div{background:var(--glass-fill);border:1px solid var(--glass-edge);border-radius:24px;padding:20px}
+.progress-highlights strong{display:block;font-size:27px;letter-spacing:-1px}
+.progress-highlights span{display:block;color:var(--muted);font-size:12px;margin-top:6px}
+.habit-rates{margin-top:28px}.habit-rates h2{font-size:18px}
+.habit-rate{margin:12px 0;padding:18px;border:1px solid var(--glass-edge);border-radius:24px;background:var(--glass-fill)}
+.habit-rate-title{display:flex;align-items:center;gap:10px;font-size:14px}
+.habit-rate-title svg{color:var(--c);width:20px;height:20px}
+.habit-rate-title>span{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.5}
+.habit-rate-title strong{flex-shrink:0;font-size:15px;font-variant-numeric:tabular-nums;color:var(--c)}
+.habit-rate-track{height:5px;border-radius:5px;background:#ffffff13;margin:15px 0 8px;overflow:hidden}
+.habit-rate-track i{display:block;height:100%;background:var(--c);border-radius:5px}
+.habit-rate>small{color:var(--muted);font-size:11px}
+.progress-data summary{cursor:pointer;color:var(--muted);min-height:44px;padding:13px 0;font-size:12px}
+.progress-data table{width:100%;border-collapse:collapse;text-align:left;font-size:12px;font-variant-numeric:tabular-nums}
+.progress-data th,.progress-data td{padding:12px 4px;border-bottom:1px solid var(--line)}
+.progress-data thead{color:var(--muted)}.progress-data tbody th{font-weight:400}
+body.light .stats-view-switch .active{background:#ffffffc0}
+body.light .habit-rate-track{background:#24456215}
+@media(max-width:360px){.progress-panel{padding:20px 12px 14px}.progress-highlights>div{padding:17px}.stats-period button{flex:1;padding-inline:10px}}
+
+/* Full-screen, dismissible completion celebration. */
+#day-celebration{position:fixed;inset:0;top:0;left:0;margin:0;padding:0;border:0;border-radius:0;width:100vw;max-width:none;height:100dvh;max-height:none;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#174d3f88,transparent 60%),#050908f5;color:#f5fff9;box-shadow:none;-webkit-backdrop-filter:blur(28px);backdrop-filter:blur(28px)}
+#day-celebration::backdrop{background:#000b}
+.celebration-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100%;padding:calc(28px + var(--safe-top)) calc(24px + var(--safe-right)) calc(28px + var(--safe-bottom)) calc(24px + var(--safe-left));text-align:center;animation:celebration-arrive .55s ease-out both}
+.celebration-check{display:grid;place-items:center;width:88px;height:88px;border:1px solid #61e1bd66;border-radius:50%;background:#61e1bd13;box-shadow:0 0 75px #61e1bd18;color:#83efd0;margin-bottom:26px}
+.celebration-check svg{width:47px;height:47px;stroke-width:2}
+.celebration-percent{font-size:clamp(72px,20vw,120px);font-weight:750;letter-spacing:-7px;line-height:1;color:#9cf6db}
+.celebration-percent>span{font-size:.45em;letter-spacing:-2px;margin-left:5px}
+#day-celebration h2{font-size:clamp(28px,7vw,42px);letter-spacing:-1.3px;margin:24px 0 9px}
+#day-celebration p{font-size:14px;color:#c2d8d0;line-height:1.7;max-width:280px;margin:0 0 32px}
+#day-celebration .primary{min-width:170px;min-height:52px;padding:14px 25px;background:linear-gradient(150deg,#a3f3dc,#61e1bd);color:#0c3127}
+.celebration-particles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.celebration-particles i{position:absolute;top:-30px;left:var(--x);width:7px;height:13px;border-radius:3px;background:var(--confetti);opacity:0;animation:celebration-fall var(--duration) var(--delay) cubic-bezier(.15,.55,.5,1) both;will-change:transform}
+.celebration-particles i:nth-child(3n){border-radius:50%;width:8px;height:8px}
+@keyframes celebration-fall{0%{opacity:0;transform:translate3d(0,-30px,0) rotate(var(--turn))}10%{opacity:.95}85%{opacity:.9}100%{opacity:0;transform:translate3d(var(--drift),110dvh,0) rotate(calc(var(--turn) + 680deg))}}
+@keyframes celebration-arrive{from{opacity:0;transform:scale(.88) translateY(18px)}to{opacity:1;transform:none}}
+@media(max-height:500px){.celebration-content{padding-top:16px;padding-bottom:16px}.celebration-check{width:50px;height:50px;margin-bottom:12px}.celebration-check svg{width:30px;height:30px}.celebration-percent{font-size:64px}#day-celebration h2{font-size:26px;margin-top:12px}#day-celebration p{margin-bottom:14px}#day-celebration .primary{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.celebration-particles{display:none}.celebration-content{animation:none}}
