@@ -18,7 +18,7 @@ function fixture(send=async()=>{}){
 }
 
 test('quotes are opt-in and have three valid distinct default hours',()=>{
-  assert.deepEqual(quoteSettings(),{enabled:false,times:['08:00','13:00','21:00']});
+  assert.deepEqual(quoteSettings(),{enabled:[false,false,false],times:['08:00','13:00','21:00']});
   assert.equal(validQuoteSettings(enabled),true);
   for(const value of [{enabled:true,times:['08:00','08:00','21:00']},{enabled:true,times:['08:00','13:00']},{enabled:true,times:['25:00','13:00','21:00']},{enabled:'yes',times:DEFAULT_QUOTE_TIMES}])assert.equal(validQuoteSettings(value),false);
 });
@@ -93,9 +93,31 @@ test('cron sends exactly three a day, deduplicates concurrent runs and reschedul
 
 test('disabling quotes stops them without deleting the device; legacy sync preserves preference',async()=>{
   const sent=[],f=fixture(async(s,p)=>sent.push(p));await f.sync(enabled);await f.sync();
-  assert.equal(Object.values(f.devices)[0].quotes.enabled,true);
+  assert.deepEqual(Object.values(f.devices)[0].quotes.enabled,[true,true,true]);
   await f.sync({...enabled,enabled:false});await f.call('cron');assert.equal(sent.length,0);assert.equal(Object.keys(f.devices).length,1);
   assert.equal((await f.sync({enabled:true,times:['08:00','08:00','21:00']})).code,400);
+});
+
+test('each reminder can be switched independently without moving the other slots',async()=>{
+  const sent=[],f=fixture(async(_,payload)=>sent.push(JSON.parse(payload).tag));
+  const times=[...DEFAULT_QUOTE_TIMES];
+  assert.equal((await f.sync({enabled:[true,false,true],times})).code,200);
+  await f.call('cron');
+  f.tick('2026-11-04T12:00:00Z');
+  await f.call('cron');
+  f.tick('2026-11-04T20:00:00Z');
+  await f.call('cron');
+  assert.deepEqual(sent,['quote-0','quote-2']);
+
+  assert.equal((await f.sync({enabled:[false,true,false],times})).code,200);
+  await f.sync();
+  for(const hour of ['07','12','20']){
+    f.tick(`2026-11-05T${hour}:00:00Z`);
+    await f.call('cron');
+  }
+  assert.deepEqual(sent,['quote-0','quote-2','quote-1']);
+  assert.equal((await f.sync({enabled:[true,false],times})).code,400);
+  assert.equal((await f.sync({enabled:[true,'false',true],times})).code,400);
 });
 
 test('temporary push errors retry the same quote inside the catch-up window',async()=>{
