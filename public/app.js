@@ -80,7 +80,7 @@ function starterButton(starter){
 function starterCatalog(){
  const sections=['Bien-être','Mouvement','Concentration'].map(group=>`
   <section><h3>${group}</h3><div class="starter-grid">${starterHabits.filter(h=>h.category===group).map(starterButton).join('')}</div></section>`);
- dialog(`<div class="starter-catalog">${dialogHead('Modèles d’habitudes')}${sections.join('')}</div>`);
+ dialog(`<div class="starter-catalog">${dialogHead('Modèles d’habitudes')}<button type="button" class="secondary" id="custom-habit">Créer sur mesure</button>${sections.join('')}</div>`);
 }
 function addStarter(starter){
  if(!starter||hasStarter(starter))return;
@@ -91,14 +91,10 @@ function addStarter(starter){
  category='Toutes';
  const modal=$('#modal');
  save();
- if(modal.open){
-   const button=modal.querySelector(`[data-starter="${starterHabits.indexOf(starter)}"]`);
-   const next=[...modal.querySelectorAll('[data-starter]:enabled')].find(el=>el!==button);
-   button.outerHTML=starterButton(starter);
-   (next||modal.querySelector('[data-close]')).focus({preventScroll:true});
- }else{
-   (document.querySelector('.starter-button')||$('#starter-catalog')).focus({preventScroll:true});
- }
+ const button=modal.querySelector(`[data-starter="${starterHabits.indexOf(starter)}"]`);
+ const next=[...modal.querySelectorAll('[data-starter]:enabled')].find(el=>el!==button);
+ button.outerHTML=starterButton(starter);
+ (next||modal.querySelector('[data-close]')).focus();
  toast(`${starter.name} · ajoutée`);
 }
 const longDate=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long'});
@@ -140,21 +136,15 @@ function habitsPage(){
  const matching=habits.filter(h=>category==='Toutes'||h.category===category);
  const planned=matching.filter(h=>scheduled(h,selectedDate));
  const other=matching.filter(h=>!scheduled(h,selectedDate));
- const suggestions=starterHabits.filter(h=>!hasStarter(h)).slice(0,6);
  const date=longDate.format(new Date(selectedDate+'T12:00:00'));
  const routine=`<section class="home-routine" aria-labelledby="routine-title">
   <div class="home-section-heading"><h2 id="routine-title">Ma routine</h2><span>${planned.length} prévue${planned.length===1?'':'s'}</span></div>
   ${categories?`<div class="toolbar">${categories}</div>`:''}
   <div class="cards habit-list home-habit-list">${planned.map(h=>habitCard(h)).join('')||`
    <div class="empty routine-empty"><span class="routine-icon">${icon('target')}</span>
-    <h3>${habits.length?'Aucune habitude prévue':'Crée ta première routine'}</h3>
-    ${habits.length?'':'<p>Ajoute une habitude à partir d’un modèle ou personnalise la tienne.</p><button class="secondary" id="first-habit">Créer une habitude</button>'}
+    <h3>${habits.length?'Aucune habitude prévue':'Aucune habitude'}</h3>
    </div>`}</div>
   ${other.length?`<details class="other-habits"><summary>Autres habitudes <span>${other.length}</span></summary><div class="cards habit-list home-habit-list">${other.map(h=>habitCard(h)).join('')}</div></details>`:''}
- </section>`;
- const starters=`<section class="home-starters" aria-labelledby="starters-title">
-  <div class="home-section-heading"><h2 id="starters-title">Modèles d’habitudes</h2><button id="starter-catalog" class="starter-all">Tout voir ${icon('right')}</button></div>
-  ${suggestions.length?`<div class="starter-grid">${suggestions.map(starterButton).join('')}</div>`:''}
  </section>`;
  return `<div class="home-habits">
   <header class="habits-header home-header">
@@ -162,19 +152,26 @@ function habitsPage(){
    <button class="primary home-add" id="new-habit" aria-label="Nouvelle habitude">${icon('plus')}<span>Nouvelle habitude</span></button>
   </header>
   ${dayOverview(habits,dailyProgress(habits,selectedDate))}
-  <div class="home-columns">${habits.length?routine+starters:starters+routine}</div>
+  ${routine}
  </div>`;
 }
 function folderOptions(selected='',excluded=new Set()){return orderedFolders(state.folders).filter(f=>!excluded.has(f.id)).map(f=>`<option value="${esc(f.id)}" ${f.id===selected?'selected':''}>${esc(f.id?folderPath(state.folders,f.id):'Sans dossier')}</option>`).join('');}
 function taskDueLabel(due){return !due?'Sans date':due===key()?'Aujourd’hui':due===shift(key(),1)?'Demain':new Date(due+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',...(due.slice(0,4)!==key().slice(0,4)?{year:'numeric'}:{})});}
 function taskCard(t,showFolder=false){
  const overdue=!t.done&&t.due&&t.due<key(),subtasks=t.subtasks||[];
- return `<article class="task ${t.done?'done':''} ${overdue?'task-overdue':''}" data-task-card="${esc(t.id)}">
+ const folder=showFolder&&taskFolder(t);
+ const metadata=[
+  t.due&&(overdue||t.done)?`<span class="task-due ${overdue?'overdue':''}">${taskDueLabel(t.due)}</span>`:'',
+  folder?`<span class="task-folder-label">${esc(folderPath(state.folders,folder))}</span>`:'',
+  t.reminderAt&&!t.done?`<span class="task-reminder" title="Rappel">${icon('bell')}<span class="sr-only">Rappel </span>${new Date(t.reminderAt).toLocaleString('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</span>`:'',
+  t.priority==='Haute'?'<span class="task-priority">Priorité haute</span>':'',
+  t.repeat==='daily'?'<span>Chaque jour</span>':'',
+ ].filter(Boolean);
+ return `<article class="task ${t.done?'done':''}" data-task-card="${esc(t.id)}">
  <label class="task-check"><input type="checkbox" data-task="${esc(t.id)}" aria-label="${t.done?'Rouvrir':'Terminer'} ${esc(t.name)}" ${t.done?'checked':''}></label>
- <div class="task-body"><button class="task-name" data-taskedit="${esc(t.id)}">${esc(t.name)}</button>
- <div class="task-meta">${t.due?`<span class="task-due ${overdue?'overdue':''}">${icon('calendar')}${taskDueLabel(t.due)}${overdue?' · En retard':''}</span>`:''}${showFolder?`<span class="task-folder-label">${icon('folder')}${esc(folderPath(state.folders,taskFolder(t)))}</span>`:''}${t.reminderAt&&!t.done?`<span class="task-reminder" title="Rappel">${icon('bell')}${new Date(t.reminderAt).toLocaleString('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</span>`:''}${t.priority==='Haute'?'<span class="task-priority">Priorité haute</span>':''}${t.repeat==='daily'?'<span>Chaque jour</span>':''}</div>
- ${subtasks.length?`<details class="task-subtasks" data-task-disclosure="${esc(t.id)}" ${taskDisclosures.has(t.id)?'open':''}><summary><span class="subtask-progress" style="--completed:${subtasks.filter(sub=>sub.done).length/subtasks.length*100}%"></span>${subtasks.filter(sub=>sub.done).length}/${subtasks.length} sous-tâches</summary>${subtasks.map((sub,i)=>`<label class="${sub.done?'subtask-done':''}"><input type="checkbox" data-sub="${esc(t.id)}" data-index="${i}" ${sub.done?'checked':''}>${esc(sub.name)}</label>`).join('')}</details>`:''}</div>
- <button class="task-edit" data-taskedit="${esc(t.id)}" aria-label="Modifier ${esc(t.name)}">${icon('more')}</button></article>`;
+ <div class="task-body"><button class="task-name" data-taskedit="${esc(t.id)}" aria-label="Modifier ${esc(t.name)}">${esc(t.name)}</button>
+ ${metadata.length?`<div class="task-meta">${metadata.join('')}</div>`:''}
+ ${subtasks.length?`<details class="task-subtasks" data-task-disclosure="${esc(t.id)}" ${taskDisclosures.has(t.id)?'open':''}><summary>${subtasks.filter(sub=>sub.done).length}/${subtasks.length} sous-tâches</summary>${subtasks.map((sub,i)=>`<label class="${sub.done?'subtask-done':''}"><input type="checkbox" data-sub="${esc(t.id)}" data-index="${i}" ${sub.done?'checked':''}>${esc(sub.name)}</label>`).join('')}</details>`:''}</div></article>`;
 }
 function scopedTasks(){return state.settings.taskView==='all'?state.tasks:state.tasks.filter(t=>taskFolder(t)===(state.settings.taskFolder||''));}
 function visibleTasks(){return filterTasks(scopedTasks(),{query:taskQuery,filter:taskFilter,today:key(),folders:state.folders});}
@@ -184,10 +181,10 @@ function taskList(tasks,agenda=false){
  for(const task of active){const group=task.due&&task.due<key()?'overdue':task.due||'undated';if(!groups.has(group))groups.set(group,[]);groups.get(group).push(task);}
  for(const [group,items]of groups){
   const label=group==='overdue'?'En retard':group==='undated'?'Sans échéance':taskDueLabel(group);
-  html+=`<section class="task-date-group"><h3 class="agenda-date ${group==='overdue'?'overdue':''}">${label}<span>${items.length}</span></h3>${items.map(t=>taskCard(t,agenda)).join('')}</section>`;
+  html+=`<section class="task-date-group"><h3 class="agenda-date ${group==='overdue'?'overdue':''}">${label}</h3><div class="task-lines">${items.map(t=>taskCard(t,agenda)).join('')}</div></section>`;
  }
- if(!active.length)html=done.length&&taskQuery?'':taskQuery||taskFilter!=='all'?`<div class="empty task-empty"><span class="task-empty-icon">${icon('search')}</span><h2>Aucun résultat</h2><button class="secondary" id="clear-task-filters">Tout afficher</button></div>`:`<div class="empty task-empty"><span class="task-empty-icon">${icon(done.length?'check':'list')}</span><h2>${done.length?'Tout est terminé':'Aucune tâche'}</h2><button class="secondary" id="first-task">Ajouter une tâche</button></div>`;
- if(done.length)html+=`<details class="completed-tasks" data-task-disclosure="completed" data-search-open="${!!taskQuery}" ${taskQuery||taskDisclosures.has('completed')?'open':''}><summary>Terminées <span>${done.length}</span></summary>${done.map(t=>taskCard(t,agenda)).join('')}</details>`;
+ if(!active.length)html=done.length&&taskQuery?'':taskQuery||taskFilter!=='all'?`<div class="empty task-empty"><h2>Aucun résultat</h2><button class="secondary" id="clear-task-filters">Tout afficher</button></div>`:`<div class="empty task-empty"><h2>${done.length?'Tout est terminé':'Aucune tâche'}</h2><button class="secondary" id="first-task">Ajouter une tâche</button></div>`;
+ if(done.length)html+=`<details class="completed-tasks" data-task-disclosure="completed" data-search-open="${!!taskQuery}" ${taskQuery||taskDisclosures.has('completed')?'open':''}><summary>Terminées <span>${done.length}</span></summary><div class="task-lines">${done.map(t=>taskCard(t,agenda)).join('')}</div></details>`;
  return html;
 }
 function taskFolderPicker(){
@@ -235,10 +232,11 @@ function dialog(html){
  const modal=$('#modal');
  modal.innerHTML=html;
  modal.setAttribute('aria-labelledby','modal-title');
- modal.showModal();
+ if(modal.open)modal.querySelector('[data-close]').focus();
+ else modal.showModal();
 }
 const dialogHead=t=>`<div class="dialog-head"><h2 id="modal-title">${t}</h2><button type="button" data-close aria-label="Fermer">×</button></div>`;
-function habitForm(id){const h=state.habits.find(h=>h.id===id)||{name:'',icon:'heart',color:'#30cfa0',category:'Personnel',type:'boolean',goal:1,unit:'fois',days:[0,1,2,3,4,5,6],reminders:[]};dialog(`<form id="habit-form" data-id="${esc(id||'')}">${dialogHead(id?'Modifier l’habitude':'Nouvelle habitude')}<label>Nom</label><input name="name" required maxlength="80" value="${esc(h.name)}" placeholder="Lire quelques pages"><label>Description</label><input name="description" maxlength="150" value="${esc(h.description||'')}" placeholder="Facultatif"><label>Icône</label><div class="icon-picker">${['heart','activity','book','pen','laptop','drop','sun','moon','target','flame'].map(i=>`<button type="button" data-pick-icon="${i}" class="${h.icon===i?'active':''}" aria-label="Icône ${i}">${icon(i)}</button>`).join('')}</div><label>Couleurs</label><div class="color-picker">${['#30cfa0','#f47794','#28c9bb','#6aabef','#bd91f4','#f4b46e','#e3d36c','#e7edf0'].map(c=>`<button type="button" data-pick-color="${c}" style="--swatch:${c}" aria-label="Couleur ${c}"></button>`).join('')}</div><div class="row"><div><label>Symbole ou emoji personnalisé</label><input name="icon" maxlength="12" value="${esc(h.icon)}"></div><div><label>Couleur</label><input name="color" type="color" value="${h.color}"></div></div><label>Catégorie</label><input name="category" maxlength="40" value="${esc(h.category)}"><label>Type</label><select name="type">${[['boolean','Oui / Non'],['count','Compteur'],['measure','Mesure'],['quit','Arrêter une habitude (jour sans écart)']].map(([v,t])=>`<option value="${v}" ${h.type===v?'selected':''}>${t}</option>`).join('')}</select><div class="row"><div><label>Objectif quotidien</label><input type="number" name="goal" min="0.01" max="1000000" step="any" required value="${h.goal}"></div><div><label>Unité</label><input name="unit" maxlength="20" value="${esc(h.unit)}"></div></div><label>Jours prévus</label><div class="days">${[1,2,3,4,5,6,0].map(d=>`<button type="button" data-day="${d}" class="${h.days.includes(d)?'active':''}">${days[d]}</button>`).join('')}</div><label>Rappels (jusqu’à 3)</label><div class="row reminder-inputs">${[0,1,2].map(i=>`<input type="time" name="reminder${i}" aria-label="Rappel ${i+1}" value="${h.reminders[i]||''}">`).join('')}</div><p class="help">Les rappels ne seront envoyés qu’après activation dans Réglages.</p><div class="actions">${id?`<button type="button" class="secondary" data-archive="${id}">${h.archived?'Restaurer':'Archiver'}</button>`:''}${id&&h.archived?`<button type="button" class="danger" data-delete-habit="${esc(id)}">Supprimer</button>`:''}<button class="primary" type="submit">Enregistrer</button></div></form>`);}
+function habitForm(id){const h=state.habits.find(h=>h.id===id)||{name:'',icon:'heart',color:'#30cfa0',category:'Personnel',type:'boolean',goal:1,unit:'fois',days:[0,1,2,3,4,5,6],reminders:[]};dialog(`<form id="habit-form" data-id="${esc(id||'')}">${dialogHead(id?'Modifier l’habitude':'Nouvelle habitude')}${id?'':'<button class="secondary" id="starter-catalog" type="button">Choisir un modèle</button>'}<label>Nom</label><input name="name" required maxlength="80" value="${esc(h.name)}" placeholder="Lire quelques pages"><label>Description</label><input name="description" maxlength="150" value="${esc(h.description||'')}" placeholder="Facultatif"><label>Icône</label><div class="icon-picker">${['heart','activity','book','pen','laptop','drop','sun','moon','target','flame'].map(i=>`<button type="button" data-pick-icon="${i}" class="${h.icon===i?'active':''}" aria-label="Icône ${i}">${icon(i)}</button>`).join('')}</div><label>Couleurs</label><div class="color-picker">${['#30cfa0','#f47794','#28c9bb','#6aabef','#bd91f4','#f4b46e','#e3d36c','#e7edf0'].map(c=>`<button type="button" data-pick-color="${c}" style="--swatch:${c}" aria-label="Couleur ${c}"></button>`).join('')}</div><div class="row"><div><label>Symbole ou emoji personnalisé</label><input name="icon" maxlength="12" value="${esc(h.icon)}"></div><div><label>Couleur</label><input name="color" type="color" value="${h.color}"></div></div><label>Catégorie</label><input name="category" maxlength="40" value="${esc(h.category)}"><label>Type</label><select name="type">${[['boolean','Oui / Non'],['count','Compteur'],['measure','Mesure'],['quit','Arrêter une habitude (jour sans écart)']].map(([v,t])=>`<option value="${v}" ${h.type===v?'selected':''}>${t}</option>`).join('')}</select><div class="row"><div><label>Objectif quotidien</label><input type="number" name="goal" min="0.01" max="1000000" step="any" required value="${h.goal}"></div><div><label>Unité</label><input name="unit" maxlength="20" value="${esc(h.unit)}"></div></div><label>Jours prévus</label><div class="days">${[1,2,3,4,5,6,0].map(d=>`<button type="button" data-day="${d}" class="${h.days.includes(d)?'active':''}">${days[d]}</button>`).join('')}</div><label>Rappels (jusqu’à 3)</label><div class="row reminder-inputs">${[0,1,2].map(i=>`<input type="time" name="reminder${i}" aria-label="Rappel ${i+1}" value="${h.reminders[i]||''}">`).join('')}</div><p class="help">Les rappels ne seront envoyés qu’après activation dans Réglages.</p><div class="actions">${id?`<button type="button" class="secondary" data-archive="${id}">${h.archived?'Restaurer':'Archiver'}</button>`:''}${id&&h.archived?`<button type="button" class="danger" data-delete-habit="${esc(id)}">Supprimer</button>`:''}<button class="primary" type="submit">Enregistrer</button></div></form>`);}
 function logForm(id,date){const h=state.habits.find(h=>h.id===id),log=h.logs[date]||{value:0,note:''};dialog(`<form id="log-form" data-id="${esc(id)}" data-date="${date}">${dialogHead(icon(h.icon)+' '+esc(h.name))}<label>Jour</label><input id="log-date" type="date" min="2000-01-01" value="${date}" required><p class="help">Objectif : ${h.goal} ${esc(h.unit)}</p><label>Valeur ${h.type==='quit'?'(1 = journée sans écart)':''}</label><input name="value" type="number" min="0" max="1000000" step="any" required value="${log.value}"><label>Note du jour</label><textarea name="note" maxlength="2000" rows="3">${esc(log.note)}</textarea><div class="actions"><button type="button" class="secondary" data-edit="${esc(id)}">Modifier l’habitude</button><button class="primary">Enregistrer</button></div></form>`);}
 function taskForm(id){const t=state.tasks.find(t=>t.id===id)||{name:'',priority:'Normale',due:'',repeat:'none',subtasks:[],folderId:state.settings.taskView==='all'?'':state.settings.taskFolder||''};dialog(`<form id="task-form" data-id="${esc(id||'')}">${dialogHead(id?'Modifier la tâche':'Nouvelle tâche')}<label for="task-name">Nom</label><input id="task-name" name="name" required maxlength="150" value="${esc(t.name)}"><label for="task-folderId">Dossier</label><select id="task-folderId" name="folderId">${folderOptions(taskFolder(t))}</select><label for="task-due">Échéance</label><input type="date" id="task-due" name="due" value="${esc(t.due)}"><label for="task-reminderAt">Rappel</label><input type="datetime-local" id="task-reminderAt" name="reminderAt" value="${localReminderValue(t.reminderAt)}">${!localStorage.getItem('push-enabled')?'<p class="help">Active les notifications sur l’appareil qui doit recevoir le rappel.</p>':''}<details class="task-advanced" ${t.priority==='Haute'||t.priority==='Basse'||t.repeat==='daily'||t.subtasks.length?'open':''}><summary>Priorité, récurrence et sous-tâches</summary><div class="row"><div><label for="task-priority">Priorité</label><select id="task-priority" name="priority">${['Basse','Normale','Haute'].map(p=>`<option ${p===t.priority?'selected':''}>${p}</option>`).join('')}</select></div><div><label for="task-repeat">Récurrence</label><select id="task-repeat" name="repeat"><option value="none">Aucune</option><option value="daily" ${t.repeat==='daily'?'selected':''}>Quotidienne</option></select></div></div><label for="task-subtasks">Sous-tâches (une par ligne)</label><textarea id="task-subtasks" name="subtasks" rows="4">${esc(t.subtasks.map(s=>s.name).join('\n'))}</textarea></details><div class="actions">${id?`<button type="button" class="danger" data-delete-task="${esc(id)}">Supprimer</button>`:''}<button class="primary">Enregistrer</button></div></form>`);}
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;try{
@@ -250,7 +248,7 @@ if(d.homeDate){
  document.querySelector(`[data-home-date="${selectedDate}"]`)?.focus({preventScroll:true});
  return;
 }
-if(d.statsView){statsMode=d.statsView;render();}if(d.statsDays){statsDays=Number(d.statsDays);render();}if(d.pickIcon){const f=b.closest('form');f.elements.icon.value=d.pickIcon;f.querySelectorAll('[data-pick-icon]').forEach(x=>x.classList.toggle('active',x===b));}if(d.pickColor){b.closest('form').elements.color.value=d.pickColor;}if(d.page){page=d.page;location.hash=page;render();}if(b.id==='new-habit'||b.id==='first-habit')habitForm();if(d.edit){$('#modal').close();habitForm(d.edit);}if(d.detail)logForm(d.detail,selectedDate);if(d.close!==undefined)$('#modal').close();if(d.day)b.classList.toggle('active');if(d.cat){category=d.cat;render();}if(d.view){state.settings.view=d.view;save();}if(b.id==='habit-today'){selectedDate=key();render();}if(b.id==='archives'){archive=!archive;category='Toutes';render();}
+if(d.statsView){statsMode=d.statsView;render();}if(d.statsDays){statsDays=Number(d.statsDays);render();}if(d.pickIcon){const f=b.closest('form');f.elements.icon.value=d.pickIcon;f.querySelectorAll('[data-pick-icon]').forEach(x=>x.classList.toggle('active',x===b));}if(d.pickColor){b.closest('form').elements.color.value=d.pickColor;}if(d.page){page=d.page;location.hash=page;render();}if(b.id==='new-habit'||b.id==='custom-habit')habitForm();if(d.edit){$('#modal').close();habitForm(d.edit);}if(d.detail)logForm(d.detail,selectedDate);if(d.close!==undefined)$('#modal').close();if(d.day)b.classList.toggle('active');if(d.cat){category=d.cat;render();}if(d.view){state.settings.view=d.view;save();}if(b.id==='habit-today'){selectedDate=key();render();}if(b.id==='archives'){archive=!archive;category='Toutes';render();}
 if(d.check){const h=state.habits.find(h=>h.id===d.check);if(h.type!=='measure'&&selectedDate<h.created)h.created=selectedDate;if(h.type==='measure')logForm(h.id,selectedDate);else if(h.type==='count'){h.logs[selectedDate]={value:complete(h,selectedDate)?0:Math.min(h.goal,(h.logs[selectedDate]?.value||0)+1),note:h.logs[selectedDate]?.note||''};save({celebrate:selectedDate===key()});}else{h.logs[selectedDate]={value:complete(h,selectedDate)?0:1,note:h.logs[selectedDate]?.note||''};save({celebrate:selectedDate===key()});}}
 if(d.deleteHabit){const h=state.habits.find(h=>h.id===d.deleteHabit);if(h?.archived&&confirm('Supprimer définitivement « '+h.name+' » et tout son historique ? La suppression sera synchronisée sur les appareils associés.')){state.habits=state.habits.filter(h=>h.id!==d.deleteHabit);$('#modal').close();save();toast('Habitude supprimée.');}}if(d.log)logForm(d.log,d.date);if(d.archive){state.habits.find(h=>h.id===d.archive).archived=!state.habits.find(h=>h.id===d.archive).archived;$('#modal').close();save();}
 if(b.id==='quick-task-options-toggle'){taskQuickOptions=!taskQuickOptions;$('#quick-task-options').hidden=!taskQuickOptions;b.setAttribute('aria-expanded',String(taskQuickOptions));}if(d.taskFilter){taskFilter=d.taskFilter;save();}if(b.id==='clear-task-filters'){taskFilter='all';taskQuery='';render();}if(b.id==='task-folder-picker')taskFolderPicker();if(d.pickFolder!==undefined){state.settings.taskFolder=d.pickFolder;$('#modal').close();save();}if(d.taskView){state.settings.taskView=d.taskView;save();}if(d.taskFolder!==undefined){state.settings.taskFolder=d.taskFolder;save();}if(d.folderStep)changeFolder(Number(d.folderStep));if(b.id==='new-folder')folderForm();if(d.folderEdit)folderForm(d.folderEdit);if(d.deleteFolder){const folder=state.folders.find(f=>f.id===d.deleteFolder);if(folder&&confirm('Supprimer ce dossier ? Ses tâches et sous-dossiers seront déplacés vers '+folderPath(state.folders,folder.parentId||'')+'.')){state.settings.taskFolder=removeFolder(state,d.deleteFolder);$('#modal').close();save();}}if(b.id==='new-task'||b.id==='first-task')taskForm();if(d.taskedit)taskForm(d.taskedit);if(d.deleteTask&&confirm('Supprimer cette tâche ?')){state.tasks=state.tasks.filter(t=>t.id!==d.deleteTask);$('#modal').close();save();}

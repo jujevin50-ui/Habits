@@ -138,44 +138,50 @@ body .stats-view-switch .active, body .days button.active {
 .task-search{display:flex;align-items:center;gap:8px;flex:0 1 230px;min-width:0;border:1px solid var(--line);border-radius:16px;padding-inline:12px;background:#ffffff03}
 .task-search svg{width:18px;height:18px;color:var(--muted)}
 .task-search input{border:0!important;background:transparent!important;box-shadow:none!important;border-radius:10px!important;min-height:44px;padding:10px 0!important;font-size:14px;width:100%;min-width:0}
-.tasks-workspace .task-date-group{margin-top:24px}
+.tasks-workspace .task-date-group{margin-top:20px}
 .tasks-workspace .task-date-group:first-child{margin-top:0}
-.tasks-workspace .agenda-date{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 4px 10px;font-size:13px;line-height:1.5;font-weight:600;color:var(--muted);text-transform:none}
-.tasks-workspace .agenda-date span{font-size:11px;font-variant-numeric:tabular-nums;font-weight:400;opacity:.8}
+.tasks-workspace .agenda-date{margin:0 4px 7px;font-size:13px;line-height:1.5;font-weight:600;color:var(--muted);text-transform:none}
 .tasks-workspace .agenda-date.overdue{color:#f28a9d}
-.tasks-workspace .task{align-items:flex-start;padding:12px 10px;margin:8px 0;border-radius:22px;gap:8px;background:var(--panel);box-shadow:none;border-color:var(--line)}
-.tasks-workspace .task-overdue{border-color:#f28a9d35}
+.task-lines{
+  background:var(--glass);
+  border:1px solid var(--glass-edge);
+  border-radius:16px;
+}
+body .tasks-workspace .task-lines .task{
+  align-items:flex-start;
+  padding:0 12px 0 2px;
+  margin:0;
+  gap:4px;
+  border:0;
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+body .tasks-workspace .task-lines .task + .task{border-top:1px solid var(--line)}
 .tasks-workspace .task-check{width:44px;flex-basis:44px;min-height:44px}
-.tasks-workspace .task-check input{width:23px;height:23px;cursor:pointer}
-.tasks-workspace .task-name{display:block;padding:10px 0 6px;min-height:44px;width:100%;text-align:left;font-size:15px;font-weight:560;line-height:1.5;overflow-wrap:anywhere}
-.tasks-workspace .task-meta{margin-top:0;gap:5px 10px;font-size:11px;line-height:1.6}
-.tasks-workspace .task-meta:empty{display:none}
-.tasks-workspace .task-due{display:inline-flex;align-items:center;gap:5px;color:var(--muted)}
+.tasks-workspace .task-check input{width:20px;height:20px;cursor:pointer}
+.tasks-workspace .task-name{display:block;padding:9px 0;min-height:44px;width:100%;text-align:left;font-size:15px;font-weight:550;line-height:1.45;overflow-wrap:anywhere}
+.tasks-workspace .task-name:hover{color:var(--accent)}
+.tasks-workspace .task-meta{margin:-5px 0 9px;gap:2px 12px;font-size:12px;line-height:1.4}
+.tasks-workspace .task-due,.tasks-workspace .task-folder-label{color:var(--muted)}
 .tasks-workspace .task-due.overdue{color:#f28a9d}
 .tasks-workspace .task-meta svg{width:13px;height:13px;flex-shrink:0}
-.tasks-workspace .task-folder-label{color:var(--muted)}
-.tasks-workspace .task-edit{display:grid;place-items:center;width:44px;min-width:44px;height:44px;padding:10px;border-radius:14px}
-.task-edit svg{stroke-width:3;width:21px;height:21px}
-.tasks-workspace .task-subtasks{margin-top:5px}
-.tasks-workspace .task-subtasks summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 0;font-size:12px;list-style:none}
+.tasks-workspace .task-subtasks{margin:0}
+.tasks-workspace .task-subtasks summary{display:flex;align-items:center;gap:8px;min-height:44px;padding:7px 0;font-size:12px;list-style:none}
 .task-subtasks summary::-webkit-details-marker{display:none}
-.tasks-workspace .task-subtasks summary::after{content:'⌄';font-size:17px;margin-left:auto;padding-right:6px}
+.tasks-workspace .task-subtasks summary::after{content:'⌄';font-size:17px}
 .tasks-workspace .task-subtasks[open] summary::after{content:'⌃'}
-.subtask-progress{width:28px;height:4px;border-radius:4px;background:linear-gradient(to right,var(--accent) var(--completed),#ffffff20 var(--completed));flex-shrink:0}
 .tasks-workspace .task-subtasks label{font-size:13px;min-height:44px;margin:0;padding:7px 0;color:inherit}
 .task-subtasks .subtask-done{color:var(--muted)!important;text-decoration:line-through}
 .tasks-workspace .completed-tasks{margin-top:24px}
 .tasks-workspace .completed-tasks>summary{min-height:44px;padding:12px 4px;font-size:13px}
 .tasks-workspace .task-empty{border-style:solid;padding:28px 18px;background:transparent;box-shadow:none}
-.task-empty-icon{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 14px;border-radius:18px;color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent)}
 .tasks-workspace .task-empty h2{font-size:16px;margin:0 0 16px}
 .tasks-workspace .task-empty button{min-height:44px;padding:10px 18px}
-body.light .quick-task,body.light .tasks-workspace .task{background:var(--panel)}
+body.light .quick-task{background:var(--panel)}
 body.light .task-filters button.active{background:#15755e0d}
 body.light .tasks-workspace .agenda-date.overdue,body.light .tasks-workspace .task-due.overdue,body.light .task-priority{color:#b43550}
-body.light .tasks-workspace .task-overdue{border-color:#b4355035}
 body.light .task-search,body.light .folder-tab-count{background:#24456205}
-body.light .subtask-progress{background:linear-gradient(to right,var(--accent) var(--completed),#24456220 var(--completed))}
 nav button svg{transition:color .18s,transform .18s}
 @media(max-width:650px), (pointer:coarse) and (max-width:1000px) and (max-height:500px){
  .tasks-workspace .task-new{padding:10px 13px;min-height:44px}
@@ -188,7 +194,6 @@ nav button svg{transition:color .18s,transform .18s}
  .tasks-workspace .task-search input,.quick-task-options :is(input,select){font-size:16px}
  .tasks-workspace .folder-title{flex:1 1 120px}
  .tasks-workspace .folder-navigation{margin-left:auto}
- .tasks-workspace .task{padding:10px 6px;gap:5px}
  .tasks-workspace .task-name{font-size:15px}
  .tasks-workspace .folder-tabs button{max-width:190px}
  nav button svg{width:24px;height:24px}
@@ -359,7 +364,7 @@ main {
 .brand-icon svg { width: 20px; height: 20px; }
 
 .app-bar nav, .home-habits .routine-empty, .home-habits .habit-simple,
-.home-starters .starter-grid, .progress-panel, .settings section,
+.progress-panel, .settings section,
 body .quick-task, body.light .quick-task {
   background: var(--glass);
   border: 1px solid var(--glass-edge);
@@ -525,13 +530,7 @@ body .overview-date input#selected-date {
 .week-day[aria-pressed=true].week-complete i { background: #217951; }
 .week-day:focus-visible, .week-today:focus-visible { outline-color: #fff; outline-offset: -2px; }
 
-.home-columns {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  align-items: start;
-  gap: 24px;
-  margin-top: 29px;
-}
+.home-routine { margin-top: 24px; }
 .home-section-heading {
   display: flex;
   justify-content: space-between;
@@ -559,7 +558,7 @@ body.light .home-habits .habit-simple .habit-icon { color: color-mix(in srgb, va
   display: grid;
   justify-items: center;
   align-content: center;
-  min-height: 214px;
+  min-height: 106px;
   padding: 22px 14px;
   border-radius: 25px;
 }
@@ -576,21 +575,8 @@ body.light .home-habits .habit-simple .habit-icon { color: color-mix(in srgb, va
 .routine-icon svg { width: 25px; height: 25px; }
 .routine-empty h3 { color: #f5f5f7; }
 body.light .routine-empty h3 { color: #221d39; }
-.routine-empty p { max-width: 27ch; margin: 7px 0 14px; }
-.starter-all {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  min-height: 44px;
-  color: var(--accent);
-  white-space: nowrap;
-  padding: 3px 0 3px 6px;
-  font-size: 13px;
-  font-weight: 650;
-}
-.starter-all svg, .starter-action svg { width: 15px; height: 15px; }
+.starter-action svg { width: 15px; height: 15px; }
 .starter-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 7px; }
-.home-starters .starter-grid { padding: 8px; border-radius: 25px; }
 .starter-button {
   display: grid;
   grid-template-columns: auto minmax(0,1fr) auto;
@@ -633,13 +619,6 @@ body.light .starter-icon { color: var(--c); background: color-mix(in srgb,var(--
   .app-bar nav button:not(.active):hover, .starter-button:enabled:hover { background: var(--selection); }
   .week-day:not([aria-pressed=true]):enabled:hover { background: #ffffff31; }
 }
-@media (max-width:1100px) {
-  .home-starters .starter-grid { grid-template-columns: 1fr; }
-}
-@media (max-width:760px) {
-  .home-columns { grid-template-columns: minmax(0,1fr); gap: 18px; margin-top: 19px; }
-  .home-starters .starter-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-}
 @media (max-width:650px), (pointer:coarse) and (max-width:1000px) and (max-height:500px) {
   main {
     padding: calc(16px + var(--safe-top)) max(14px, var(--safe-right)) calc(102px + var(--safe-bottom)) max(14px, var(--safe-left));
@@ -676,15 +655,12 @@ body.light .starter-icon { color: var(--c); background: color-mix(in srgb,var(--
   .starter-catalog .starter-grid { grid-template-columns: 1fr; }
   #toast { bottom: calc(88px + var(--safe-bottom)); }
 }
-@media (max-width:370px) {
-  .home-starters .starter-grid { grid-template-columns: 1fr; }
-}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
-  .app-bar nav, .home-habits .habit-simple, .home-habits .routine-empty, .home-starters .starter-grid,
+  .app-bar nav, .home-habits .habit-simple, .home-habits .routine-empty,
   .progress-panel, .settings section, body .quick-task, body.light .quick-task { background: var(--panel); }
 }
 @media (prefers-reduced-transparency:reduce), (prefers-contrast:more) {
-  .app-bar nav, .home-habits .habit-simple, .home-habits .routine-empty, .home-starters .starter-grid,
+  .app-bar nav, .home-habits .habit-simple, .home-habits .routine-empty,
   .progress-panel, .settings section, body .quick-task, body.light .quick-task {
     background: var(--panel);
     -webkit-backdrop-filter: none;
@@ -692,6 +668,7 @@ body.light .starter-icon { color: var(--c); background: color-mix(in srgb,var(--
     border-color: var(--muted);
   }
   .day-overview, .week-panel { background: #312365; }
+  .task-lines { background: var(--panel); border-color: var(--muted); }
   .day-overview::before, .day-overview::after { display: none; }
   .app-bar nav button.active { background: var(--selection); }
 }
