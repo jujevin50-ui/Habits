@@ -8,7 +8,9 @@ L’onglet **Habitudes** affiche la progression quotidienne, les sept jours de l
 
 **Nouvelle habitude → Choisir un modèle** donne accès à douze modèles. Un appui ajoute le modèle à la routine. Son objectif, sa fréquence et ses rappels se modifient ensuite comme ceux d’une habitude créée à la main.
 
-Quand une validation fait passer toutes les habitudes prévues **aujourd’hui** à l’état terminé, une célébration avec confettis occupe tout l’écran pendant environ cinq secondes. Le bouton **Continuer** ou Échap la ferme immédiatement. Elle se déclenche une seule fois par jour et par appareil ; un rechargement, une synchronisation, une modification de date passée ou une simple modification des habitudes ne la déclenchent pas. Le réglage système de réduction des animations affiche une version statique.
+Un balayage horizontal dans le contenu passe à l’onglet voisin. Les zones qui défilent horizontalement, comme les grilles d’historique, gardent leur défilement.
+
+Quand une validation fait passer toutes les habitudes prévues **aujourd’hui** à l’état terminé, un anneau animé se remplit, affiche 100 % et libère des éclats de lumière. La célébration occupe tout l’écran pendant environ cinq secondes. Le bouton **Continuer** ou Échap la ferme immédiatement. Elle se déclenche une seule fois par jour et par appareil ; un rechargement, une synchronisation, une modification de date passée ou une simple modification des habitudes ne la déclenchent pas. Le réglage système de réduction des animations affiche une version statique.
 
 **Statistiques** s’ouvre sur **Progression** : graphique quotidien de réussite de 0 à 100 %, périodes de 7, 30 ou 90 jours et taux par habitude. Le taux global est le nombre de validations réussies divisé par le nombre d’occurrences prévues sur la période, pour les habitudes actives de la catégorie sélectionnée. Les jours sans habitude prévue sont exclus ; aujourd’hui est inclus, même si sa progression est encore partielle. Un détail par jour donne les nombres et pourcentages sous forme de tableau.
 
@@ -20,7 +22,7 @@ L’onglet **Tâches** affiche la saisie rapide et la liste regroupée par éch�
 
 La saisie rapide ajoute une tâche depuis la liste ; son bouton calendrier déplie le choix du dossier et de l’échéance. La recherche retrouve les noms, sous-tâches et chemins de dossiers sans distinction d’accents ; les filtres **Toutes**, **Aujourd’hui** et **En retard** s’appliquent au dossier courant ou à toutes les tâches selon la vue. Les filtres de date ne montrent que les tâches à faire. Un appui sur le titre ouvre la modification complète, avec les rappels ; les réglages de priorité, récurrence et sous-tâches sont regroupés dans une section dépliable. Cocher une sous-tâche conserve son groupe ouvert.
 
-Le sélecteur affiche le chemin complet de chaque dossier et permet de repasser à **Toutes les tâches**. Dans un dossier, un balayage horizontal passe au dossier voisin. Le choix de vue et de dossier est conservé sur l’appareil. Tâches et dossiers sont synchronisés et inclus dans les exports JSON. Les anciennes tâches apparaissent dans « Sans dossier ». Supprimer un dossier déplace ses tâches et ses sous-dossiers vers son parent, sans les supprimer.
+Le sélecteur affiche le chemin complet de chaque dossier et permet de repasser à **Toutes les tâches**. Un balayage sur le nom du dossier passe au dossier voisin. Le choix de vue et de dossier est conservé sur l’appareil. Tâches et dossiers sont synchronisés et inclus dans les exports JSON. Les anciennes tâches apparaissent dans « Sans dossier ». Supprimer un dossier déplace ses tâches et ses sous-dossiers vers son parent, sans les supprimer.
 
 ## Rappels des tâches et historique des habitudes
 

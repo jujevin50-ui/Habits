@@ -5,6 +5,8 @@ import {taskFolder,folderPath,folderDescendants,orderedFolders,sortTasks,filterT
 import {key,shift,scheduled,complete,streak,stats,validData} from './model.js';
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let state;try{state=JSON.parse(localStorage.getItem('habits-v1'));if(!validData(state))throw Error();}catch{state={version:1,habits:[],tasks:[],settings:{view:'cards',theme:'light'}};}state.settings||={};state.folders||=[];
+const appPages=['habits','tasks','stats','settings'];
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
 let page='habits',category='Toutes',archive=false,selectedDate=key(),month=key().slice(0,7),toastTimer;
 let taskQuery='',taskFilter='all',taskQuickOptions=false,taskToolsOpen=false;
 const taskDisclosures=new Set();
@@ -15,16 +17,57 @@ function isDayComplete(){const day=dailyProgress(state.habits,key());return day.
 function save({celebrate=false}={}){
  const today=key(),wasComplete=completionDate===today&&dayWasComplete,completed=isDayComplete();completionDate=today;dayWasComplete=completed;
  taskSync.schedule();try{localStorage.setItem('habits-v1',JSON.stringify(state));}catch{toast('Stockage plein : exporte tes données avant de continuer.');}
- render();if(celebrate&&!wasComplete&&completed)celebrateDay(today);syncPush().catch(()=>toast('Données enregistrées ici. Synchronisation des rappels à réessayer.'));
+ const check=document.activeElement?.dataset.check;
+ render();
+ if(celebrate&&!wasComplete&&completed){
+   celebrateDay(today,check?$('[data-check="'+CSS.escape(check)+'"]'):document.activeElement);
+ }
+ syncPush().catch(()=>toast('Données enregistrées ici. Synchronisation des rappels à réessayer.'));
 }
-function celebrateDay(day){
+function celebrateDay(day, previous){
+ if($('#day-celebration'))return;
  try{if(localStorage.getItem('habits-celebrated-day')===day)return;localStorage.setItem('habits-celebrated-day',day);}catch{}
- if(document.querySelector('#day-celebration'))return;
- const previous=document.activeElement,overlay=document.createElement('dialog');overlay.id='day-celebration';overlay.className='day-celebration';overlay.setAttribute('aria-labelledby','celebration-title');
- overlay.innerHTML=`<div class="celebration-particles" aria-hidden="true">${Array.from({length:56},(_,i)=>`<i style="--x:${(i*47)%100}%;--drift:${(i%2?1:-1)*(30+i%80)}px;--delay:${i%9*.09}s;--duration:${2.6+i%7*.2}s;--turn:${(i*37)%360}deg;--confetti:${['#61e1bd','#b8f277','#b9d8ff','#f6d983','#e7b8ec'][i%5]}"></i>`).join('')}</div><div class="celebration-content"><div class="celebration-check" aria-hidden="true">${icon('check')}</div><span class="celebration-percent">100<span>%</span></span><h2 id="celebration-title">Tout est fait.</h2><p>Toutes tes habitudes du jour sont validées.</p><button class="primary" id="close-celebration" autofocus>Continuer</button></div>`;
- document.body.append(overlay);const previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
- const timer=setTimeout(()=>overlay.close(),5500);overlay.addEventListener('close',()=>{clearTimeout(timer);overlay.remove();document.body.style.overflow=previousOverflow;if(previous?.isConnected)previous.focus({preventScroll:true});},{once:true});
- overlay.querySelector('#close-celebration').addEventListener('click',()=>overlay.close());overlay.showModal();
+ const overlay=document.createElement('dialog');
+ overlay.id='day-celebration';
+ overlay.setAttribute('aria-labelledby','celebration-title');
+ const palette=['#cbb6ff','#a3f5ef','#fff0b6','#ffc9ed'];
+ const sparks=Array.from({length:20},(_,index)=>{
+   const angle=2*Math.PI*index/20;
+   const distance=111+(index%4)*19;
+   const x=Math.round(Math.cos(angle)*distance),y=Math.round(Math.sin(angle)*distance);
+   return `<i style="--spark-x:${x}px;--spark-y:${y}px;--spark-color:${palette[index%4]};--spark-delay:${index%3*45}ms"></i>`;
+ }).join('');
+ overlay.innerHTML=`<div class="celebration-content">
+  <div class="celebration-dial">
+   <div class="celebration-sparks" aria-hidden="true">${sparks}</div>
+   <svg class="celebration-ring" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><linearGradient id="completion-gradient" x2="1" y2="1" gradientUnits="objectBoundingBox">
+     <stop stop-color="#e0c3ff"/><stop offset="1" stop-color="#a5f5ef"/>
+    </linearGradient></defs>
+    <circle class="celebration-track" cx="100" cy="100" r="89"/>
+    <circle class="celebration-stroke" cx="100" cy="100" r="89" pathLength="100" transform="rotate(-90 100 100)"/>
+   </svg>
+   <strong class="celebration-percent">100<span>%</span></strong>
+  </div>
+  <span class="celebration-check" aria-hidden="true">${icon('check')}</span>
+  <h2 id="celebration-title">Objectif atteint</h2>
+  <p>Toutes tes habitudes du jour sont validées.</p>
+  <button class="primary" id="close-celebration" autofocus>Continuer</button>
+ </div>`;
+ document.body.append(overlay);
+ const previousOverflow=document.body.style.overflow;
+ document.body.style.overflow='hidden';
+ const timer=setTimeout(()=>overlay.close(),5500);
+ overlay.addEventListener('close',()=>{
+   clearTimeout(timer);
+   overlay.remove();
+   document.body.style.overflow=previousOverflow;
+   const focus=previous?.isConnected&&previous!==document.body?previous:$('#main h1');
+   if(focus?.matches('h1'))focus.tabIndex=-1;
+   focus?.focus({preventScroll:true});
+ },{once:true});
+ $('#close-celebration').addEventListener('click',()=>overlay.close());
+ overlay.showModal();
 }
 
 function heading(title,sub='',action=''){return `<header class="habits-header"><h1>${title}</h1>${action}</header>`;}
@@ -279,7 +322,17 @@ function statsPage(){
 }
 function settingsPage(){return heading('Réglages')+`<div class="settings"><section><h2>Appareils</h2><p id="task-sync-status">${esc(taskSync.status)}</p><div class="row"><button class="primary" id="pair-tasks">Associer un appareil</button><button class="secondary" id="join-tasks">Saisir un code</button>${taskSync.enabled?'<button class="secondary" id="refresh-tasks">Synchroniser</button>':''}</div>${taskSync.enabled?'<button class="sync-disconnect" id="disconnect-tasks">Dissocier cet appareil</button>':''}</section><section><h2>Apparence</h2><label for="theme">Thème</label><select id="theme"><option value="dark" ${state.settings.theme==='dark'?'selected':''}>Sombre</option><option value="light" ${state.settings.theme==='light'?'selected':''}>Clair</option></select></section><section><h2>Notifications</h2><p>Sur iPhone, installe l’app sur l’écran d’accueil avant d’activer les notifications.</p><p class="help" id="push-status">${localStorage.getItem('push-enabled')?'Activées':'Désactivées'}</p><div class="row"><button class="primary" id="enable-push">Activer les notifications</button><button class="secondary" id="test-push">Tester</button><button class="secondary" id="disable-push">Désactiver</button></div></section><section><h2>Sauvegarde & transfert</h2><p>L’import remplace les données actuelles. Habitudes et tâches synchronisées entre appareils associés.</p><div class="row"><button class="secondary" id="export">↓ Exporter en JSON</button><button class="secondary" id="import">↑ Importer</button></div><input type="file" id="import-file" accept="application/json" hidden></section></div>`;}
 function rememberTaskDisclosures(){document.querySelectorAll('[data-task-disclosure]').forEach(el=>{if(el.dataset.searchOpen==='true')return;if(el.open)taskDisclosures.add(el.dataset.taskDisclosure);else taskDisclosures.delete(el.dataset.taskDisclosure);});}
-function render(){rememberTaskDisclosures();document.body.classList.toggle('light',state.settings.theme==='light');document.querySelector('meta[name=theme-color]').content=state.settings.theme==='light'?'#edeef8':'#131325';document.querySelector('meta[name=apple-mobile-web-app-status-bar-style]').content=state.settings.theme==='light'?'default':'black-translucent';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===page);if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});$('#main').innerHTML=({habits:habitsPage,tasks:tasksPage,stats:statsPage,settings:settingsPage}[page])();}
+function render(){
+ const previousRing=$('.home-habits .day-ring');
+ const previousProgress=previousRing&&getComputedStyle(previousRing).getPropertyValue('--progress');
+ const previousDay=$('.home-habits #selected-date')?.defaultValue;
+ rememberTaskDisclosures();document.body.classList.toggle('light',state.settings.theme==='light');document.querySelector('meta[name=theme-color]').content=state.settings.theme==='light'?'#edeef8':'#131325';document.querySelector('meta[name=apple-mobile-web-app-status-bar-style]').content=state.settings.theme==='light'?'default':'black-translucent';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===page);if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});$('#main').innerHTML=({habits:habitsPage,tasks:tasksPage,stats:statsPage,settings:settingsPage}[page])();
+ const ring=$('.home-habits .day-ring');
+ if(previousProgress&&ring&&selectedDate===previousDay&&!reducedMotion.matches){
+   const to=ring.style.getPropertyValue('--progress');
+   if(previousProgress!==to)ring.animate([{'--progress':previousProgress},{'--progress':to}],{duration:420,easing:'cubic-bezier(.2,.75,.23,1)'});
+ }
+}
 function dialog(html){
  const modal=$('#modal');
  modal.innerHTML=html;
@@ -300,7 +353,7 @@ if(d.homeDate){
  document.querySelector(`[data-home-date="${selectedDate}"]`)?.focus({preventScroll:true});
  return;
 }
-if(d.statsView){statsMode=d.statsView;render();}if(d.statsDays){statsDays=Number(d.statsDays);render();}if(d.pickIcon){const f=b.closest('form');f.elements.icon.value=d.pickIcon;f.querySelectorAll('[data-pick-icon]').forEach(x=>x.classList.toggle('active',x===b));}if(d.pickColor){b.closest('form').elements.color.value=d.pickColor;}if(d.page){page=d.page;location.hash=page;render();}if(b.id==='new-habit'||b.id==='custom-habit')habitForm();if(d.edit){$('#modal').close();habitForm(d.edit);}if(d.detail)logForm(d.detail,selectedDate);if(d.close!==undefined)$('#modal').close();if(d.day)b.classList.toggle('active');if(d.cat){category=d.cat;render();}if(d.view){state.settings.view=d.view;save();}if(b.id==='habit-today'){selectedDate=key();render();}if(b.id==='archives'){archive=!archive;category='Toutes';render();}
+if(d.statsView){statsMode=d.statsView;render();}if(d.statsDays){statsDays=Number(d.statsDays);render();}if(d.pickIcon){const f=b.closest('form');f.elements.icon.value=d.pickIcon;f.querySelectorAll('[data-pick-icon]').forEach(x=>x.classList.toggle('active',x===b));}if(d.pickColor){b.closest('form').elements.color.value=d.pickColor;}if(d.page)navigate(d.page);if(b.id==='new-habit'||b.id==='custom-habit')habitForm();if(d.edit){$('#modal').close();habitForm(d.edit);}if(d.detail)logForm(d.detail,selectedDate);if(d.close!==undefined)$('#modal').close();if(d.day)b.classList.toggle('active');if(d.cat){category=d.cat;render();}if(d.view){state.settings.view=d.view;save();}if(b.id==='habit-today'){selectedDate=key();render();}if(b.id==='archives'){archive=!archive;category='Toutes';render();}
 if(d.check){const h=state.habits.find(h=>h.id===d.check);if(h.type!=='measure'&&selectedDate<h.created)h.created=selectedDate;if(h.type==='measure')logForm(h.id,selectedDate);else if(h.type==='count'){h.logs[selectedDate]={value:complete(h,selectedDate)?0:Math.min(h.goal,(h.logs[selectedDate]?.value||0)+1),note:h.logs[selectedDate]?.note||''};save({celebrate:selectedDate===key()});}else{h.logs[selectedDate]={value:complete(h,selectedDate)?0:1,note:h.logs[selectedDate]?.note||''};save({celebrate:selectedDate===key()});}}
 if(d.deleteHabit){const h=state.habits.find(h=>h.id===d.deleteHabit);if(h?.archived&&confirm('Supprimer définitivement « '+h.name+' » et tout son historique ? La suppression sera synchronisée sur les appareils associés.')){state.habits=state.habits.filter(h=>h.id!==d.deleteHabit);$('#modal').close();save();toast('Habitude supprimée.');}}if(d.log)logForm(d.log,d.date);if(d.archive){state.habits.find(h=>h.id===d.archive).archived=!state.habits.find(h=>h.id===d.archive).archived;$('#modal').close();save();}
 if(b.id==='task-tools-toggle'){
@@ -356,12 +409,35 @@ function taskReminderData(){return state.tasks.filter(t=>t.reminderAt).map(t=>({
 function reminderData(){return state.habits.filter(h=>!h.archived).map(h=>({id:h.id,name:h.name,days:h.days,reminders:h.reminders,completedToday:complete(h,key())?key():null}));}
 async function syncPush(){if(!localStorage.getItem('push-enabled'))return;const reg=await navigator.serviceWorker.ready,sub=await reg.pushManager.getSubscription();if(sub)await api('sync',{subscription:sub.toJSON(),habits:reminderData(),tasks:taskReminderData(),taskToken:taskSync.token,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone});}
 const taskSync=createTaskSync({getState:()=>state,onChange:data=>{state.tasks=data.tasks;state.folders=data.folders;if(Array.isArray(data.habits))state.habits=data.habits;localStorage.setItem('habits-v1',JSON.stringify(state));completionDate=key();dayWasComplete=isDayComplete();render();syncPush().catch(()=>{});},onStatus:value=>{const el=$('#task-sync-status');if(el)el.textContent=value;}});
-const appPages=['habits','tasks','stats','settings'];
-function openRoute(){
+function routeFromHash(){
  const route=location.hash.slice(1).split('?')[0];
- page=appPages.includes(route)?route:'habits';
+ return appPages.includes(route)?route:'habits';
 }
-window.addEventListener('hashchange',()=>{openRoute();render();});openRoute();
+let pageAnimation;
+function showPage(next){
+ if(next===page)return;
+ const direction=Math.sign(appPages.indexOf(next)-appPages.indexOf(page));
+ pageAnimation?.cancel();
+ page=next;
+ render();
+ window.scrollTo(0,0);
+ if(reducedMotion.matches)return;
+ const main=$('#main');
+ pageAnimation=main.animate([
+   {opacity:.38,transform:`translateX(${direction*34}px)`},
+   {opacity:1,transform:'translateX(0)'},
+ ],{duration:330,easing:'cubic-bezier(.2,.75,.23,1)'});
+ document.querySelector('nav button.active svg')?.animate([
+   {transform:'scale(.86)'},{transform:'scale(1.12)',offset:.55},{transform:'scale(1)'},
+ ],{duration:270,easing:'ease-out'});
+}
+function navigate(next){
+ if(next===page||!appPages.includes(next))return;
+ location.hash=next;
+ showPage(next);
+}
+page=routeFromHash();
+window.addEventListener('hashchange',()=>showPage(routeFromHash()));
 if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>toast('Mode hors ligne indisponible.'));render();
 
 window.addEventListener('online',()=>syncPush().catch(()=>{}));
@@ -369,10 +445,63 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 sessionStorage.removeItem('push-token');
 syncPush().catch(()=>{});
 
-let folderGesture=null;
-document.addEventListener('pointerdown',e=>{if(page!=='tasks'||state.settings.taskView!=='folders'||e.pointerType==='mouse'||!e.target.closest('#task-board')||e.target.closest('input,button,a,select,textarea,summary'))return;folderGesture={id:e.pointerId,x:e.clientX,y:e.clientY,time:Date.now()};});
-document.addEventListener('pointercancel',()=>{folderGesture=null;});
-document.addEventListener('pointerup',e=>{const start=folderGesture;folderGesture=null;if(!start||e.pointerId!==start.id||page!=='tasks'||state.settings.taskView!=='folders')return;const dx=e.clientX-start.x,dy=e.clientY-start.y;if(Date.now()-start.time<800&&Math.abs(dx)>60&&Math.abs(dy)<50&&Math.abs(dx)>Math.abs(dy)*1.5)changeFolder(dx<0?1:-1);});
+const main=$('#main');
+let swipe=null,suppressSwipeClick=false;
+function endSwipe(settle=true){
+ const offset=main.style.getPropertyValue('--swipe-offset');
+ swipe=null;
+ main.classList.remove('swipe-drag');
+ main.style.removeProperty('--swipe-offset');
+ if(settle&&offset&&!reducedMotion.matches){
+   pageAnimation=main.animate([
+     {transform:`translateX(${offset})`},{transform:'translateX(0)'},
+   ],{duration:190,easing:'cubic-bezier(.2,.75,.23,1)'});
+ }
+}
+document.addEventListener('pointerdown',e=>{
+ suppressSwipeClick=false;
+ if(swipe){endSwipe();return;}
+ if(e.pointerType==='mouse'||!e.isPrimary||!main.contains(e.target)||$('dialog[open]'))return;
+ if(e.clientX<24||e.clientX>window.innerWidth-24)return;
+ if(e.target.closest('input,textarea,select,[contenteditable],.heat-wrap,.progress-data,.display-options'))return;
+ swipe={id:e.pointerId,x:e.clientX,y:e.clientY,page,locked:false,
+   folder:page==='tasks'&&state.settings.taskView==='folders'&&Boolean(e.target.closest('.task-scope'))};
+});
+document.addEventListener('pointermove',e=>{
+ if(swipe?.id!==e.pointerId)return;
+ const dx=e.clientX-swipe.x,dy=e.clientY-swipe.y;
+ if(!swipe.locked){
+   if(Math.abs(dy)>12&&Math.abs(dy)>=Math.abs(dx)){endSwipe();return;}
+   if(Math.abs(dx)<12||Math.abs(dx)<Math.abs(dy)*1.5)return;
+   swipe.locked=true;
+   if(!swipe.folder&&!reducedMotion.matches){
+     pageAnimation?.cancel();
+     main.classList.add('swipe-drag');
+   }
+ }
+ if(main.classList.contains('swipe-drag')){
+   main.style.setProperty('--swipe-offset',`${Math.max(-42,Math.min(42,dx*.28))}px`);
+ }
+});
+document.addEventListener('pointercancel',e=>{if(swipe?.id===e.pointerId)endSwipe();});
+document.addEventListener('pointerup',e=>{
+ if(swipe?.id!==e.pointerId)return;
+ const start=swipe;
+ const dx=e.clientX-start.x,dy=e.clientY-start.y;
+ const confirmed=page===start.page&&Math.abs(dx)>=58&&Math.abs(dx)>=Math.abs(dy)*1.5;
+ const step=dx<0?1:-1;
+ const next=confirmed&&!start.folder?appPages[appPages.indexOf(page)+step]:null;
+ suppressSwipeClick=start.locked||confirmed;
+ endSwipe(!next);
+ if(next)navigate(next);
+ else if(confirmed&&start.folder)changeFolder(step);
+});
+document.addEventListener('click',e=>{
+ if(!suppressSwipeClick||!e.detail)return;
+ suppressSwipeClick=false;
+ e.preventDefault();
+ e.stopImmediatePropagation();
+},true);
 document.addEventListener('keydown',e=>{if(e.target.id==='task-board'&&state.settings.taskView==='folders'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();changeFolder(e.key==='ArrowRight'?1:-1);}});
 
 window.addEventListener('online',()=>taskSync.run().catch(()=>{}));

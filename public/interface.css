@@ -257,24 +257,114 @@ body.light .tasks-workspace .task-check input:checked::after{border-color:white}
 body.light .habit-rate-track{background:#24456215}
 @media(max-width:360px){.progress-panel{padding:20px 12px 14px}.progress-highlights>div{padding:17px}.stats-period button{flex:1;padding-inline:10px}}
 
-/* Full-screen, dismissible completion celebration. */
-#day-celebration{position:fixed;inset:0;top:0;left:0;margin:0;padding:0;border:0;border-radius:0;width:100vw;max-width:none;height:100dvh;max-height:none;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#174d3f88,transparent 60%),#050908f5;color:#f5fff9;box-shadow:none;-webkit-backdrop-filter:blur(28px);backdrop-filter:blur(28px)}
-#day-celebration::backdrop{background:#000b}
-.celebration-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100%;padding:calc(28px + var(--safe-top)) calc(24px + var(--safe-right)) calc(28px + var(--safe-bottom)) calc(24px + var(--safe-left));text-align:center;animation:celebration-arrive .55s ease-out both}
-.celebration-check{display:grid;place-items:center;width:88px;height:88px;border:1px solid #61e1bd66;border-radius:50%;background:#61e1bd13;box-shadow:0 0 75px #61e1bd18;color:#83efd0;margin-bottom:26px}
-.celebration-check svg{width:47px;height:47px;stroke-width:2}
-.celebration-percent{font-size:clamp(72px,20vw,120px);font-weight:750;letter-spacing:-7px;line-height:1;color:#9cf6db}
-.celebration-percent>span{font-size:.45em;letter-spacing:-2px;margin-left:5px}
-#day-celebration h2{font-size:clamp(28px,7vw,42px);letter-spacing:-1.3px;margin:24px 0 9px}
-#day-celebration p{font-size:14px;color:#c2d8d0;line-height:1.7;max-width:280px;margin:0 0 32px}
-#day-celebration .primary{min-width:170px;min-height:52px;padding:14px 25px;background:linear-gradient(150deg,#a3f3dc,#61e1bd);color:#0c3127}
-.celebration-particles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.celebration-particles i{position:absolute;top:-30px;left:var(--x);width:7px;height:13px;border-radius:3px;background:var(--confetti);opacity:0;animation:celebration-fall var(--duration) var(--delay) cubic-bezier(.15,.55,.5,1) both;will-change:transform}
-.celebration-particles i:nth-child(3n){border-radius:50%;width:8px;height:8px}
-@keyframes celebration-fall{0%{opacity:0;transform:translate3d(0,-30px,0) rotate(var(--turn))}10%{opacity:.95}85%{opacity:.9}100%{opacity:0;transform:translate3d(var(--drift),110dvh,0) rotate(calc(var(--turn) + 680deg))}}
-@keyframes celebration-arrive{from{opacity:0;transform:scale(.88) translateY(18px)}to{opacity:1;transform:none}}
-@media(max-height:500px){.celebration-content{padding-top:16px;padding-bottom:16px}.celebration-check{width:50px;height:50px;margin-bottom:12px}.celebration-check svg{width:30px;height:30px}.celebration-percent{font-size:64px}#day-celebration h2{font-size:26px;margin-top:12px}#day-celebration p{margin-bottom:14px}#day-celebration .primary{min-height:44px}}
-@media(prefers-reduced-motion:reduce){.celebration-particles{display:none}.celebration-content{animation:none}}
+/* The dial fills first, then releases a short burst of light. */
+#day-celebration {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: auto;
+  color: #fff;
+  background: radial-gradient(ellipse at 32% 26%, #5c39a188, transparent 60%),
+              radial-gradient(ellipse at 72% 68%, #18587079, transparent 58%), #141126;
+}
+#day-celebration::backdrop { background: #100a20; }
+.celebration-content {
+  position: relative;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(18px + var(--safe-top)) calc(16px + var(--safe-right)) calc(18px + var(--safe-bottom)) calc(16px + var(--safe-left));
+  text-align: center;
+  overflow: clip;
+}
+.celebration-dial {
+  width: min(54vw, 230px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  position: relative;
+  isolation: isolate;
+  border-radius: 50%;
+  border: 1px solid #ffffff66;
+  background: radial-gradient(circle at 30% 18%, #ffffff45, #ad91e223 60%, #20143d66);
+  box-shadow: inset 0 1px 2px #ffffff89, inset 0 -3px 12px #17122c60, 0 18px 60px #0b072f75;
+}
+.celebration-ring { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke-width: 5; }
+.celebration-track { stroke: #ffffff25; }
+.celebration-stroke {
+  stroke: url(#completion-gradient);
+  stroke-dasharray: 100;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 5px #d5b8ff90);
+}
+.celebration-percent { font-size: clamp(42px,13vw,78px); letter-spacing: -.09em; line-height: 1; }
+.celebration-percent > span { margin-left: 4px; font-size: .45em; letter-spacing: -.05em; }
+.celebration-check {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-top: 18px;
+  border-radius: 50%;
+  border: 1px solid #ffffff60;
+  background: #a5f5ef22;
+  color: #c8ffed;
+}
+.celebration-check svg { width: 24px; height: 24px; }
+#day-celebration h2 { margin: 9px 0 6px; font-size: clamp(25px,6vw,40px); letter-spacing: -.045em; }
+#day-celebration p { margin: 0 0 18px; color: #e8dbfa; font-size: 14px; }
+#day-celebration .primary { min-width: 148px; padding: 11px 24px; border-radius: 22px; background: #f0e6ff; color: #322459; }
+.celebration-sparks { position: absolute; inset: 0; pointer-events: none; }
+.celebration-sparks i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  opacity: 0;
+  background: var(--spark-color);
+  box-shadow: 0 0 8px var(--spark-color);
+}
+.celebration-sparks i:nth-child(3n) { width: 5px; height: 14px; border-radius: 4px; }
+@media(max-height:470px) {
+  .celebration-dial { width: min(38dvh, 165px); }
+  .celebration-percent { font-size: clamp(32px,11dvh,57px); }
+  .celebration-check { margin-top: 11px; width: 30px; height: 30px; }
+  #day-celebration p { margin-bottom: 11px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  #day-celebration[open] { animation: surface-fade 230ms ease-out; }
+  .celebration-dial { animation: dial-arrival 750ms cubic-bezier(.2,.78,.3,1) both; }
+  .celebration-stroke { animation: dial-fill 890ms 140ms cubic-bezier(.24,.68,.26,1) both; }
+  .celebration-percent { animation: dial-number 530ms 620ms cubic-bezier(.22,.8,.26,1) both; }
+  .celebration-check { animation: dial-number 420ms 950ms cubic-bezier(.22,.8,.26,1) both; }
+  .celebration-sparks i { animation: dial-spark 1.3s calc(940ms + var(--spark-delay)) cubic-bezier(.15,.65,.3,1) both; }
+}
+@keyframes dial-arrival {
+  from { opacity: 0; transform: scale(.74); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes dial-fill { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes dial-number {
+  0% { opacity: 0; transform: scale(.72); }
+  72% { opacity: 1; transform: scale(1.08); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes dial-spark {
+  0% { opacity: 0; transform: translate(0,0) scale(.5); }
+  22% { opacity: 1; }
+  100% { opacity: 0; transform: translate(var(--spark-x),var(--spark-y)) rotate(100deg) scale(.72); }
+}
 
 /* Translucent navigation and content surfaces sit above the same tinted canvas. */
 body {
@@ -639,3 +729,38 @@ body.light .starter-icon { color: var(--c); background: color-mix(in srgb,var(--
   .day-overview::before, .day-overview::after { display: none; }
   .app-bar nav button.active { background: var(--selection); }
 }
+
+/* Swipe gestures preserve scrolling and pinch zoom. */
+html { overflow-x: clip; }
+#main { min-height: calc(100dvh - 80px); touch-action: pan-y pinch-zoom; }
+@media(max-width:650px), (pointer:coarse) and (max-width:1000px) and (max-height:500px) {
+  #main { min-height: 100dvh; }
+}
+#main :is(.heat-wrap, .progress-data) { touch-action: pan-x pan-y pinch-zoom; }
+@property --progress {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #main.swipe-drag { translate: var(--swipe-offset, 0px) 0; }
+  .app-bar nav button, .primary, .secondary, .task-control, .habit-icon, .check, .chip {
+    transition: background-color 170ms ease, color 170ms ease, border-color 170ms ease, transform 170ms ease;
+  }
+  :is(.app-bar nav button,.primary,.secondary,.task-control,.habit-icon,.check,.week-day,.chip,.starter-button):enabled:active {
+    transform: scale(.95);
+  }
+  #modal[open], .task-tools:not([hidden]), .quick-task-options:not([hidden]), .display-options[open] > .display-menu {
+    animation: surface-arrive 220ms cubic-bezier(.2,.75,.23,1) both;
+  }
+  #modal::backdrop, #toast { animation: surface-fade 190ms ease-out both; }
+  :is(.task-subtasks,.completed-tasks,.other-habits)[open] > :not(summary) {
+    animation: surface-fade 180ms ease-out both;
+  }
+}
+@keyframes surface-arrive {
+  from { opacity: 0; transform: translateY(7px) scale(.992); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes surface-fade { from { opacity: 0; } to { opacity: 1; } }
