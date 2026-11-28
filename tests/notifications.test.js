@@ -51,6 +51,23 @@ test('sync, scheduled send and overlapping cron calls do not duplicate a reminde
   await Promise.all([f.call('cron',{}),f.call('cron',{})]);
   assert.equal(sent.length,1);assert.equal(sent[0].body,'Lire');
 });
+test('legacy quote schedules no longer deliver notifications', async () => {
+  const sent = [];
+  const f = fixture(async (_, payload) => sent.push(JSON.parse(payload).body));
+  const quotes = { enabled: [true, false, false], times: ['10:00', '13:00', '21:00'] };
+  await f.sync();
+  const [deviceId] = Object.keys(f.hash);
+  f.hash[deviceId].quotes = quotes;
+
+  assert.equal((await f.call('cron', {})).data.sent, 1);
+  assert.deepEqual(sent, ['Lire']);
+
+  const result = await f.call('push', {
+    action: 'sync', subscription, habits: [habit], timezone: 'Europe/Paris', quotes
+  });
+  assert.equal(result.code, 200);
+  assert.equal(Object.hasOwn(f.hash[deviceId], 'quotes'), false);
+});
 test('expired subscriptions are removed and temporary send failures can retry',async()=>{
   const expired=fixture(async()=>{throw {statusCode:410};});await expired.sync();
   assert.equal((await expired.call('cron',{})).code,200);assert.equal(Object.keys(expired.hash).length,0);
