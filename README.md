@@ -4,7 +4,9 @@ Prototype de PWA personnelle pour les habitudes et les tâches, en français.
 
 ## Accueil et statistiques
 
-L’onglet **Accueil** présente les habitudes prévues pour le jour sélectionné sous forme de lignes compactes, avec validation et progression quotidienne. Le choix de date reste visible et un bouton permet de revenir à aujourd’hui. Les habitudes non prévues ce jour sont regroupées sous « Autres habitudes ».
+L’onglet **Habitudes** affiche la progression quotidienne, les sept jours de la semaine et les habitudes prévues pour le jour sélectionné. Le calendrier permet d’atteindre une autre date, puis **Aujourd’hui** ramène au jour courant. Les habitudes non prévues ce jour sont regroupées sous « Autres habitudes ».
+
+La section **Modèles d’habitudes** propose six choix sur l’accueil et douze dans **Tout voir**. Un appui ajoute le modèle à la routine. Son objectif, sa fréquence et ses rappels se modifient ensuite comme ceux d’une habitude créée à la main.
 
 Quand une validation fait passer toutes les habitudes prévues **aujourd’hui** à l’état terminé, une célébration avec confettis occupe tout l’écran pendant environ cinq secondes. Le bouton **Continuer** ou Échap la ferme immédiatement. Elle se déclenche une seule fois par jour et par appareil ; un rechargement, une synchronisation, une modification de date passée ou une simple modification des habitudes ne la déclenchent pas. Le réglage système de réduction des animations affiche une version statique.
 

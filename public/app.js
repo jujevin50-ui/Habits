@@ -49,13 +49,120 @@ function habitCategories(habits){
  if(categories.length===1)return '';
  return `<div class="filters">${categories.map(c=>`<button class="chip ${c===category?'active':''}" data-cat="${esc(c)}" aria-pressed="${c===category}">${esc(c)}</button>`).join('')}</div>`;
 }
+const starterHabits = [
+ {name:'Boire de l’eau', icon:'drop', color:'#2379c4', category:'Bien-être', type:'count', goal:8, unit:'verres'},
+ {name:'Marcher', icon:'activity', color:'#218459', category:'Mouvement', type:'boolean', goal:1, unit:'fois', description:'20 min de marche'},
+ {name:'Lire', icon:'book', color:'#7755b9', category:'Concentration', type:'boolean', goal:1, unit:'fois', description:'10 min de lecture'},
+ {name:'Méditer', icon:'sun', color:'#a45c1d', category:'Bien-être', type:'boolean', goal:1, unit:'fois', description:'5 min de méditation'},
+ {name:'S’étirer', icon:'activity', color:'#ae4b76', category:'Mouvement', type:'boolean', goal:1, unit:'fois', description:'5 min d’étirements'},
+ {name:'Tenir un journal', icon:'pen', color:'#5965c2', category:'Concentration', type:'boolean', goal:1, unit:'fois', description:'Écrire quelques lignes'},
+ {name:'Se coucher à l’heure', icon:'moon', color:'#5f57bc', category:'Bien-être', type:'boolean', goal:1, unit:'fois', description:'Respecter mon heure de coucher'},
+ {name:'Faire une séance de sport', icon:'flame', color:'#ad542f', category:'Mouvement', type:'boolean', goal:1, unit:'fois', description:'3 jours par semaine', days:[1,3,5]},
+ {name:'Apprendre une langue', icon:'book', color:'#187989', category:'Concentration', type:'boolean', goal:1, unit:'fois', description:'10 min de pratique'},
+ {name:'Sortir prendre l’air', icon:'sun', color:'#82701f', category:'Bien-être', type:'boolean', goal:1, unit:'fois', description:'Passer un moment dehors'},
+ {name:'Faire une pause active', icon:'heart', color:'#a54b72', category:'Mouvement', type:'count', goal:3, unit:'pauses'},
+ {name:'Travailler sans distraction', icon:'target', color:'#6551c1', category:'Concentration', type:'boolean', goal:1, unit:'fois', description:'25 min de concentration'},
+];
+function hasStarter(starter){
+ const name=starter.name.toLocaleLowerCase('fr');
+ return state.habits.some(h=>!h.archived&&h.name.trim().toLocaleLowerCase('fr')===name);
+}
+function starterButton(starter){
+ const added=hasStarter(starter);
+ const goal=starter.type==='count'?`${starter.goal} ${starter.unit} par jour`:starter.description;
+ return `<button class="starter-button" data-starter="${starterHabits.indexOf(starter)}" ${added?'disabled':''}
+   aria-label="${added?'Déjà ajoutée : ':'Ajouter : '}${esc(starter.name)}"
+   style="--c:${starter.color}">
+   <span class="starter-icon">${icon(starter.icon)}</span>
+   <span class="starter-label"><strong>${esc(starter.name)}</strong><small>${esc(goal)}</small></span>
+   <span class="starter-action">${icon(added?'check':'plus')}</span></button>`;
+}
+function starterCatalog(){
+ const sections=['Bien-être','Mouvement','Concentration'].map(group=>`
+  <section><h3>${group}</h3><div class="starter-grid">${starterHabits.filter(h=>h.category===group).map(starterButton).join('')}</div></section>`);
+ dialog(`<div class="starter-catalog">${dialogHead('Modèles d’habitudes')}${sections.join('')}</div>`);
+}
+function addStarter(starter){
+ if(!starter||hasStarter(starter))return;
+ if(state.habits.length>=1000)return toast('Limite de 1 000 habitudes atteinte.');
+ const {days:plannedDays=[0,1,2,3,4,5,6],...fields}=starter;
+ state.habits.push({description:'',...fields,days:[...plannedDays],id:uid(),created:key(),logs:{},reminders:[],archived:false});
+ selectedDate=key();
+ category='Toutes';
+ const modal=$('#modal');
+ save();
+ if(modal.open){
+   const button=modal.querySelector(`[data-starter="${starterHabits.indexOf(starter)}"]`);
+   const next=[...modal.querySelectorAll('[data-starter]:enabled')].find(el=>el!==button);
+   button.outerHTML=starterButton(starter);
+   (next||modal.querySelector('[data-close]')).focus({preventScroll:true});
+ }else{
+   (document.querySelector('.starter-button')||$('#starter-catalog')).focus({preventScroll:true});
+ }
+ toast(`${starter.name} · ajoutée`);
+}
+const longDate=new Intl.DateTimeFormat('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const weekDay=new Intl.DateTimeFormat('fr-FR',{weekday:'short'});
+function dayOverview(habits, progress){
+ const {done,total,percent}=progress;
+ const ring=percent??0,finished=total>0&&done===total;
+ const monday=shift(selectedDate,-((new Date(selectedDate+'T12:00:00').getDay()+6)%7));
+ const today=key();
+ const week=Array.from({length:7},(_,i)=>{
+   const day=shift(monday,i);
+   if(day.length!==10||day<'2000-01-01')return '<span aria-hidden="true"></span>';
+   const date=new Date(day+'T12:00:00'),dayProgress=dailyProgress(habits,day);
+   const status=dayProgress.total?` · ${dayProgress.done} sur ${dayProgress.total} validées`:'';
+   return `<button class="week-day ${dayProgress.total&&dayProgress.done===dayProgress.total?'week-complete':''}" data-home-date="${day}"
+     aria-pressed="${day===selectedDate}" ${day===today?'aria-current="date"':''}
+     aria-label="${longDate.format(date)}${status}">
+     <span>${weekDay.format(date).replace('.','')}</span><strong>${date.getDate()}</strong><i aria-hidden="true"></i></button>`;
+ }).join('');
+ return `<section class="day-overview" aria-labelledby="day-overview-title">
+  <div class="day-overview-content">
+   <div><h2 id="day-overview-title">Progression du jour</h2>
+    <p class="day-count"><strong>${done}<span> / ${total}</span></strong><small>habitudes validées</small></p>
+   </div>
+   <div class="day-ring ${finished?'day-ring-complete':''}" style="--progress:${ring}%" aria-hidden="true">
+    <span>${finished?icon('check'):`${ring}<small>%</small>`}</span>
+   </div>
+  </div>
+  <div class="week-panel"><div class="week-controls">
+    <div class="overview-date"><label class="sr-only" for="selected-date">Choisir une date</label><input type="date" id="selected-date" min="2000-01-01" max="9999-12-31" value="${selectedDate}"></div>
+    ${selectedDate!==today?'<button class="week-today" id="habit-today">Aujourd’hui</button>':''}
+   </div><div class="week-strip" role="group" aria-label="Jours de la semaine">${week}</div>
+  </div>
+ </section>`;
+}
 function habitsPage(){
- const habits=state.habits.filter(h=>!h.archived),due=habits.filter(h=>scheduled(h,selectedDate)),done=due.filter(h=>complete(h,selectedDate)).length,categories=habitCategories(habits),matching=habits.filter(h=>category==='Toutes'||h.category===category),planned=matching.filter(h=>scheduled(h,selectedDate)),other=matching.filter(h=>!scheduled(h,selectedDate));
- return `<div class="home-habits"><header class="habits-header"><div><p class="date-label">${new Date(selectedDate+'T12:00:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})}</p><h1>Habitudes</h1></div><button class="add-habit" id="new-habit" aria-label="Créer une habitude">${icon('plus')}</button></header>
- ${due.length?`<div class="daily-progress"><span>Progression du jour</span><span>${done}<em> / ${due.length}</em></span><div class="daily-track"><i style="width:${done/due.length*100}%"></i></div></div>`:''}
- <div class="home-date"><label class="sr-only" for="selected-date">Jour à valider</label><input type="date" id="selected-date" min="2000-01-01" value="${selectedDate}">${selectedDate!==key()?'<button class="secondary" id="habit-today">Aujourd’hui</button>':''}</div>
- ${categories?`<div class="toolbar">${categories}</div>`:''}<div class="cards habit-list home-habit-list">${planned.map(h=>habitCard(h)).join('')||`<div class="empty"><h2>${habits.length?'Aucune habitude prévue':'Aucune habitude'}</h2>${habits.length?'':'<button class="primary" id="first-habit">Créer ma première habitude</button>'}</div>`}</div>
- ${other.length?`<details class="other-habits"><summary>Autres habitudes <span>${other.length}</span></summary><div class="cards habit-list home-habit-list">${other.map(h=>habitCard(h)).join('')}</div></details>`:''}
+ const habits=state.habits.filter(h=>!h.archived);
+ const categories=habitCategories(habits);
+ const matching=habits.filter(h=>category==='Toutes'||h.category===category);
+ const planned=matching.filter(h=>scheduled(h,selectedDate));
+ const other=matching.filter(h=>!scheduled(h,selectedDate));
+ const suggestions=starterHabits.filter(h=>!hasStarter(h)).slice(0,6);
+ const date=longDate.format(new Date(selectedDate+'T12:00:00'));
+ const routine=`<section class="home-routine" aria-labelledby="routine-title">
+  <div class="home-section-heading"><h2 id="routine-title">Ma routine</h2><span>${planned.length} prévue${planned.length===1?'':'s'}</span></div>
+  ${categories?`<div class="toolbar">${categories}</div>`:''}
+  <div class="cards habit-list home-habit-list">${planned.map(h=>habitCard(h)).join('')||`
+   <div class="empty routine-empty"><span class="routine-icon">${icon('target')}</span>
+    <h3>${habits.length?'Aucune habitude prévue':'Crée ta première routine'}</h3>
+    ${habits.length?'':'<p>Ajoute une habitude à partir d’un modèle ou personnalise la tienne.</p><button class="secondary" id="first-habit">Créer une habitude</button>'}
+   </div>`}</div>
+  ${other.length?`<details class="other-habits"><summary>Autres habitudes <span>${other.length}</span></summary><div class="cards habit-list home-habit-list">${other.map(h=>habitCard(h)).join('')}</div></details>`:''}
+ </section>`;
+ const starters=`<section class="home-starters" aria-labelledby="starters-title">
+  <div class="home-section-heading"><h2 id="starters-title">Modèles d’habitudes</h2><button id="starter-catalog" class="starter-all">Tout voir ${icon('right')}</button></div>
+  ${suggestions.length?`<div class="starter-grid">${suggestions.map(starterButton).join('')}</div>`:''}
+ </section>`;
+ return `<div class="home-habits">
+  <header class="habits-header home-header">
+   <div><p class="date-label">${date}</p><h1>Mes habitudes</h1></div>
+   <button class="primary home-add" id="new-habit" aria-label="Nouvelle habitude">${icon('plus')}<span>Nouvelle habitude</span></button>
+  </header>
+  ${dayOverview(habits,dailyProgress(habits,selectedDate))}
+  <div class="home-columns">${habits.length?routine+starters:starters+routine}</div>
  </div>`;
 }
 function folderOptions(selected='',excluded=new Set()){return orderedFolders(state.folders).filter(f=>!excluded.has(f.id)).map(f=>`<option value="${esc(f.id)}" ${f.id===selected?'selected':''}>${esc(f.id?folderPath(state.folders,f.id):'Sans dossier')}</option>`).join('');}
@@ -117,19 +224,32 @@ function statsPage(){
  if(statsMode==='progress')return progressStatsPage();
  const habits=active(),categories=habitCategories(habits),matching=habits.filter(h=>category==='Toutes'||h.category===category);
  return `<div class="habit-stats"><header class="habits-header"><h1>${archive?'Archives':'Statistiques'}</h1><button class="add-habit" id="new-habit" aria-label="Créer une habitude">${icon('plus')}</button></header>${statsViewSwitch()}${archive?'':metrics()}
- <div class="toolbar">${categories}<details class="display-options"><summary aria-label="Options de l’historique">•••</summary><div class="display-menu"><button class="secondary" id="archives">${archive?'Habitudes actives':'Archives'}</button><label for="selected-date">Jour à valider</label><input type="date" id="selected-date" min="2000-01-01" value="${selectedDate}"></div></details></div>
+ <div class="toolbar">${categories}<details class="display-options"><summary aria-label="Options de l’historique">•••</summary><div class="display-menu"><button class="secondary" id="archives">${archive?'Habitudes actives':'Archives'}</button><label for="selected-date">Jour à valider</label><input type="date" id="selected-date" min="2000-01-01" max="9999-12-31" value="${selectedDate}"></div></details></div>
  <div class="history-views"><div class="views" role="group" aria-label="Vue de l’historique">${[['cards','Grilles'],['compact','Liste'],['month','Mois']].map(([view,label])=>`<button data-view="${view}" class="${(state.settings.view||'cards')===view?'active':''}" aria-pressed="${(state.settings.view||'cards')===view}">${label}</button>`).join('')}</div>${state.settings.view==='month'?`<label class="history-month"><span class="sr-only">Mois affiché</span><input type="month" id="month" value="${month}"></label>`:''}</div>
  ${selectedDate!==key()?`<p class="help history-selected-day">Validation du ${new Date(selectedDate+'T12:00:00').toLocaleDateString('fr-FR')}</p>`:''}<div class="cards habit-list ${state.settings.view==='compact'?'compact':''}">${matching.map(h=>habitCard(h,true)).join('')||`<div class="empty"><h2>${archive?'Aucune archive':'Aucune habitude'}</h2></div>`}</div></div>`;
 }
 function settingsPage(){return heading('Réglages')+`<div class="settings"><section><h2>Appareils</h2><p id="task-sync-status">${esc(taskSync.status)}</p><div class="row"><button class="primary" id="pair-tasks">Associer un appareil</button><button class="secondary" id="join-tasks">Saisir un code</button>${taskSync.enabled?'<button class="secondary" id="refresh-tasks">Synchroniser</button>':''}</div>${taskSync.enabled?'<button class="sync-disconnect" id="disconnect-tasks">Dissocier cet appareil</button>':''}</section><section><h2>Apparence</h2><label for="theme">Thème</label><select id="theme"><option value="dark" ${state.settings.theme==='dark'?'selected':''}>Sombre</option><option value="light" ${state.settings.theme==='light'?'selected':''}>Clair</option></select></section><section><h2>Notifications</h2><p>Sur iPhone, installe l’app sur l’écran d’accueil avant d’activer les notifications.</p><p class="help" id="push-status">${localStorage.getItem('push-enabled')?'Activées':'Désactivées'}</p><div class="row"><button class="primary" id="enable-push">Activer les notifications</button><button class="secondary" id="test-push">Tester</button><button class="secondary" id="disable-push">Désactiver</button></div></section><section><h2>Sauvegarde & transfert</h2><p>L’import remplace les données actuelles. Habitudes et tâches synchronisées entre appareils associés.</p><div class="row"><button class="secondary" id="export">↓ Exporter en JSON</button><button class="secondary" id="import">↑ Importer</button></div><input type="file" id="import-file" accept="application/json" hidden></section></div>`;}
 function rememberTaskDisclosures(){document.querySelectorAll('[data-task-disclosure]').forEach(el=>{if(el.dataset.searchOpen==='true')return;if(el.open)taskDisclosures.add(el.dataset.taskDisclosure);else taskDisclosures.delete(el.dataset.taskDisclosure);});}
-function render(){rememberTaskDisclosures();document.body.classList.toggle('light',state.settings.theme==='light');document.querySelector('meta[name=theme-color]').content=state.settings.theme==='light'?'#f5f5f7':'#171719';document.querySelector('meta[name=apple-mobile-web-app-status-bar-style]').content=state.settings.theme==='light'?'default':'black-translucent';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===page);if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});$('#main').innerHTML=({habits:habitsPage,tasks:tasksPage,stats:statsPage,settings:settingsPage}[page])();if(page==='tasks'){const tabs=$('.folder-tabs'),selected=tabs?.querySelector('.active');if(selected)tabs.scrollLeft=Math.max(0,selected.offsetLeft-(tabs.clientWidth-selected.offsetWidth)/2);}}
-function dialog(html){$('#modal').innerHTML=html;$('#modal').showModal();}
-const dialogHead=t=>`<div class="dialog-head"><h2>${t}</h2><button type="button" data-close aria-label="Fermer">×</button></div>`;
+function render(){rememberTaskDisclosures();document.body.classList.toggle('light',state.settings.theme==='light');document.querySelector('meta[name=theme-color]').content=state.settings.theme==='light'?'#edeef8':'#131325';document.querySelector('meta[name=apple-mobile-web-app-status-bar-style]').content=state.settings.theme==='light'?'default':'black-translucent';document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('active',b.dataset.page===page);if(b.dataset.page===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});$('#main').innerHTML=({habits:habitsPage,tasks:tasksPage,stats:statsPage,settings:settingsPage}[page])();if(page==='tasks'){const tabs=$('.folder-tabs'),selected=tabs?.querySelector('.active');if(selected)tabs.scrollLeft=Math.max(0,selected.offsetLeft-(tabs.clientWidth-selected.offsetWidth)/2);}}
+function dialog(html){
+ const modal=$('#modal');
+ modal.innerHTML=html;
+ modal.setAttribute('aria-labelledby','modal-title');
+ modal.showModal();
+}
+const dialogHead=t=>`<div class="dialog-head"><h2 id="modal-title">${t}</h2><button type="button" data-close aria-label="Fermer">×</button></div>`;
 function habitForm(id){const h=state.habits.find(h=>h.id===id)||{name:'',icon:'heart',color:'#30cfa0',category:'Personnel',type:'boolean',goal:1,unit:'fois',days:[0,1,2,3,4,5,6],reminders:[]};dialog(`<form id="habit-form" data-id="${esc(id||'')}">${dialogHead(id?'Modifier l’habitude':'Nouvelle habitude')}<label>Nom</label><input name="name" required maxlength="80" value="${esc(h.name)}" placeholder="Lire quelques pages"><label>Description</label><input name="description" maxlength="150" value="${esc(h.description||'')}" placeholder="Facultatif"><label>Icône</label><div class="icon-picker">${['heart','activity','book','pen','laptop','drop','sun','moon','target','flame'].map(i=>`<button type="button" data-pick-icon="${i}" class="${h.icon===i?'active':''}" aria-label="Icône ${i}">${icon(i)}</button>`).join('')}</div><label>Couleurs</label><div class="color-picker">${['#30cfa0','#f47794','#28c9bb','#6aabef','#bd91f4','#f4b46e','#e3d36c','#e7edf0'].map(c=>`<button type="button" data-pick-color="${c}" style="--swatch:${c}" aria-label="Couleur ${c}"></button>`).join('')}</div><div class="row"><div><label>Symbole ou emoji personnalisé</label><input name="icon" maxlength="12" value="${esc(h.icon)}"></div><div><label>Couleur</label><input name="color" type="color" value="${h.color}"></div></div><label>Catégorie</label><input name="category" maxlength="40" value="${esc(h.category)}"><label>Type</label><select name="type">${[['boolean','Oui / Non'],['count','Compteur'],['measure','Mesure'],['quit','Arrêter une habitude (jour sans écart)']].map(([v,t])=>`<option value="${v}" ${h.type===v?'selected':''}>${t}</option>`).join('')}</select><div class="row"><div><label>Objectif quotidien</label><input type="number" name="goal" min="0.01" max="1000000" step="any" required value="${h.goal}"></div><div><label>Unité</label><input name="unit" maxlength="20" value="${esc(h.unit)}"></div></div><label>Jours prévus</label><div class="days">${[1,2,3,4,5,6,0].map(d=>`<button type="button" data-day="${d}" class="${h.days.includes(d)?'active':''}">${days[d]}</button>`).join('')}</div><label>Rappels (jusqu’à 3)</label><div class="row reminder-inputs">${[0,1,2].map(i=>`<input type="time" name="reminder${i}" aria-label="Rappel ${i+1}" value="${h.reminders[i]||''}">`).join('')}</div><p class="help">Les rappels ne seront envoyés qu’après activation dans Réglages.</p><div class="actions">${id?`<button type="button" class="secondary" data-archive="${id}">${h.archived?'Restaurer':'Archiver'}</button>`:''}${id&&h.archived?`<button type="button" class="danger" data-delete-habit="${esc(id)}">Supprimer</button>`:''}<button class="primary" type="submit">Enregistrer</button></div></form>`);}
 function logForm(id,date){const h=state.habits.find(h=>h.id===id),log=h.logs[date]||{value:0,note:''};dialog(`<form id="log-form" data-id="${esc(id)}" data-date="${date}">${dialogHead(icon(h.icon)+' '+esc(h.name))}<label>Jour</label><input id="log-date" type="date" min="2000-01-01" value="${date}" required><p class="help">Objectif : ${h.goal} ${esc(h.unit)}</p><label>Valeur ${h.type==='quit'?'(1 = journée sans écart)':''}</label><input name="value" type="number" min="0" max="1000000" step="any" required value="${log.value}"><label>Note du jour</label><textarea name="note" maxlength="2000" rows="3">${esc(log.note)}</textarea><div class="actions"><button type="button" class="secondary" data-edit="${esc(id)}">Modifier l’habitude</button><button class="primary">Enregistrer</button></div></form>`);}
 function taskForm(id){const t=state.tasks.find(t=>t.id===id)||{name:'',priority:'Normale',due:'',repeat:'none',subtasks:[],folderId:state.settings.taskView==='all'?'':state.settings.taskFolder||''};dialog(`<form id="task-form" data-id="${esc(id||'')}">${dialogHead(id?'Modifier la tâche':'Nouvelle tâche')}<label for="task-name">Nom</label><input id="task-name" name="name" required maxlength="150" value="${esc(t.name)}"><label for="task-folderId">Dossier</label><select id="task-folderId" name="folderId">${folderOptions(taskFolder(t))}</select><label for="task-due">Échéance</label><input type="date" id="task-due" name="due" value="${esc(t.due)}"><label for="task-reminderAt">Rappel</label><input type="datetime-local" id="task-reminderAt" name="reminderAt" value="${localReminderValue(t.reminderAt)}">${!localStorage.getItem('push-enabled')?'<p class="help">Active les notifications sur l’appareil qui doit recevoir le rappel.</p>':''}<details class="task-advanced" ${t.priority==='Haute'||t.priority==='Basse'||t.repeat==='daily'||t.subtasks.length?'open':''}><summary>Priorité, récurrence et sous-tâches</summary><div class="row"><div><label for="task-priority">Priorité</label><select id="task-priority" name="priority">${['Basse','Normale','Haute'].map(p=>`<option ${p===t.priority?'selected':''}>${p}</option>`).join('')}</select></div><div><label for="task-repeat">Récurrence</label><select id="task-repeat" name="repeat"><option value="none">Aucune</option><option value="daily" ${t.repeat==='daily'?'selected':''}>Quotidienne</option></select></div></div><label for="task-subtasks">Sous-tâches (une par ligne)</label><textarea id="task-subtasks" name="subtasks" rows="4">${esc(t.subtasks.map(s=>s.name).join('\n'))}</textarea></details><div class="actions">${id?`<button type="button" class="danger" data-delete-task="${esc(id)}">Supprimer</button>`:''}<button class="primary">Enregistrer</button></div></form>`);}
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;try{
+if(b.id==='starter-catalog'){starterCatalog();return;}
+if(d.starter!==undefined){addStarter(starterHabits[Number(d.starter)]);return;}
+if(d.homeDate){
+ selectedDate=d.homeDate;
+ render();
+ document.querySelector(`[data-home-date="${selectedDate}"]`)?.focus({preventScroll:true});
+ return;
+}
 if(d.statsView){statsMode=d.statsView;render();}if(d.statsDays){statsDays=Number(d.statsDays);render();}if(d.pickIcon){const f=b.closest('form');f.elements.icon.value=d.pickIcon;f.querySelectorAll('[data-pick-icon]').forEach(x=>x.classList.toggle('active',x===b));}if(d.pickColor){b.closest('form').elements.color.value=d.pickColor;}if(d.page){page=d.page;location.hash=page;render();}if(b.id==='new-habit'||b.id==='first-habit')habitForm();if(d.edit){$('#modal').close();habitForm(d.edit);}if(d.detail)logForm(d.detail,selectedDate);if(d.close!==undefined)$('#modal').close();if(d.day)b.classList.toggle('active');if(d.cat){category=d.cat;render();}if(d.view){state.settings.view=d.view;save();}if(b.id==='habit-today'){selectedDate=key();render();}if(b.id==='archives'){archive=!archive;category='Toutes';render();}
 if(d.check){const h=state.habits.find(h=>h.id===d.check);if(h.type!=='measure'&&selectedDate<h.created)h.created=selectedDate;if(h.type==='measure')logForm(h.id,selectedDate);else if(h.type==='count'){h.logs[selectedDate]={value:complete(h,selectedDate)?0:Math.min(h.goal,(h.logs[selectedDate]?.value||0)+1),note:h.logs[selectedDate]?.note||''};save({celebrate:selectedDate===key()});}else{h.logs[selectedDate]={value:complete(h,selectedDate)?0:1,note:h.logs[selectedDate]?.note||''};save({celebrate:selectedDate===key()});}}
 if(d.deleteHabit){const h=state.habits.find(h=>h.id===d.deleteHabit);if(h?.archived&&confirm('Supprimer définitivement « '+h.name+' » et tout son historique ? La suppression sera synchronisée sur les appareils associés.')){state.habits=state.habits.filter(h=>h.id!==d.deleteHabit);$('#modal').close();save();toast('Habitude supprimée.');}}if(d.log)logForm(d.log,d.date);if(d.archive){state.habits.find(h=>h.id===d.archive).archived=!state.habits.find(h=>h.id===d.archive).archived;$('#modal').close();save();}
@@ -144,7 +264,7 @@ if(b.id==='enable-push')await enablePush();if(b.id==='test-push'){await api('tes
 document.addEventListener('input',e=>{if(e.target.id==='task-search'){taskQuery=e.target.value;rememberTaskDisclosures();$('#task-results').innerHTML=taskList(visibleTasks(),state.settings.taskView==='all');}});
 document.addEventListener('change',async e=>{
   const el = e.target;
-  if(el.id==='log-date'){const form=el.closest('form'),h=state.habits.find(h=>h.id===form.dataset.id);if(el.validity.valid&&el.value&&el.value>='2000-01-01'){form.dataset.date=el.value;const log=h.logs[el.value]||{value:0,note:''};form.querySelector('[name=value]').value=log.value;form.querySelector('[name=note]').value=log.note;}return;}if(el.id==='selected-date'){selectedDate=el.value||key();render();}if(el.id==='month'){month=el.value||key().slice(0,7);render();}if(el.id==='theme'){state.settings.theme=el.value;save();}if(el.dataset.task){const t=state.tasks.find(t=>t.id===el.dataset.task);t.done=el.checked;if(t.done&&t.repeat==='daily'){const next=shift(t.due||key(),1);if(!state.tasks.some(x=>x.series=== (t.series||t.id)&&x.due===next)){state.tasks.push({...t,id:uid(),series:t.series||t.id,done:false,due:next,reminderAt:nextTaskReminder(t.reminderAt),subtasks:t.subtasks.map(s=>({...s,done:false}))});}}save();}if(el.dataset.sub){state.tasks.find(t=>t.id===el.dataset.sub).subtasks[Number(el.dataset.index)].done=el.checked;save();}if(el.id==='import-file'&&el.files[0]){try{if(el.files[0].size>10000000)throw Error('Fichier trop volumineux.');const data=JSON.parse(await el.files[0].text());if(!validData(data))throw Error('Sauvegarde Habits invalide.');if(confirm('Remplacer les données actuelles par cette sauvegarde ?')){state=data;state.settings||={};state.folders||=[];save();toast('Sauvegarde importée.');}}catch(err){toast(err.message);}}});
+  if(el.id==='log-date'){const form=el.closest('form'),h=state.habits.find(h=>h.id===form.dataset.id);if(el.validity.valid&&el.value&&el.value>='2000-01-01'){form.dataset.date=el.value;const log=h.logs[el.value]||{value:0,note:''};form.querySelector('[name=value]').value=log.value;form.querySelector('[name=note]').value=log.note;}return;}if(el.id==='selected-date'&&el.validity.valid){selectedDate=el.value||key();render();}if(el.id==='month'){month=el.value||key().slice(0,7);render();}if(el.id==='theme'){state.settings.theme=el.value;save();}if(el.dataset.task){const t=state.tasks.find(t=>t.id===el.dataset.task);t.done=el.checked;if(t.done&&t.repeat==='daily'){const next=shift(t.due||key(),1);if(!state.tasks.some(x=>x.series=== (t.series||t.id)&&x.due===next)){state.tasks.push({...t,id:uid(),series:t.series||t.id,done:false,due:next,reminderAt:nextTaskReminder(t.reminderAt),subtasks:t.subtasks.map(s=>({...s,done:false}))});}}save();}if(el.dataset.sub){state.tasks.find(t=>t.id===el.dataset.sub).subtasks[Number(el.dataset.index)].done=el.checked;save();}if(el.id==='import-file'&&el.files[0]){try{if(el.files[0].size>10000000)throw Error('Fichier trop volumineux.');const data=JSON.parse(await el.files[0].text());if(!validData(data))throw Error('Sauvegarde Habits invalide.');if(confirm('Remplacer les données actuelles par cette sauvegarde ?')){state=data;state.settings||={};state.folders||=[];save();toast('Sauvegarde importée.');}}catch(err){toast(err.message);}}});
 document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,fd=new FormData(f),v=n=>fd.get(n),id=f.dataset.id;if(f.id==='quick-task-form'){const name=v('name').trim();if(!name)return;const folderId=v('folderId')||'';state.tasks.push({id:uid(),name,folderId,due:v('due')||'',reminderAt:'',priority:'Normale',repeat:'none',subtasks:[],done:false});if(state.settings.taskView!=='all')state.settings.taskFolder=folderId;taskQuery='';taskFilter='all';save();$('#quick-task-name')?.focus({preventScroll:true});return;}if(f.id==='join-tasks-form'){const button=f.querySelector('.primary');button.disabled=true;try{await taskSync.join(v('code'));await syncPush();$('#modal').close();render();toast('Appareils associés.');}catch(error){toast(error.message);}finally{button.disabled=false;}return;}if(f.id==='habit-form'){const selected=[...f.querySelectorAll('[data-day].active')].map(b=>Number(b.dataset.day));if(!selected.length)return toast('Choisis au moins un jour.');const type=v('type'),fields={name:v('name').trim(),icon:v('icon')||'heart',description:v('description').trim(),color:v('color'),category:v('category').trim(),type,goal:['boolean','quit'].includes(type)?1:Number(v('goal')),unit:v('unit'),days:selected,reminders:[...new Set([0,1,2].map(i=>v('reminder'+i)).filter(Boolean))]};if(!fields.name)return toast('Indique un nom.');if(id)Object.assign(state.habits.find(h=>h.id===id),fields);else state.habits.push({...fields,id:uid(),created:key(),logs:{},archived:false});}
 if(f.id==='log-form'){const h=state.habits.find(h=>h.id===id);if(f.dataset.date<h.created)h.created=f.dataset.date;h.logs[f.dataset.date]={value:Number(v('value')),note:v('note')};}
 if(f.id==='folder-form'){const name=v('name').trim(),parentId=v('parentId')||null;if(!name)return toast('Indique un nom.');if(state.folders.some(x=>x.id!==id&&x.name.toLocaleLowerCase('fr')===name.toLocaleLowerCase('fr')&&(x.parentId||null)===parentId))return toast('Ce dossier existe déjà.');if(id&&folderDescendants(state.folders,id).has(parentId))return toast('Dossier parent invalide.');if(id)Object.assign(state.folders.find(x=>x.id===id),{name,parentId});else{if(state.folders.length>=200)return toast('Limite de 200 dossiers.');const folder={id:uid(),name,parentId};state.folders.push(folder);state.settings.taskFolder=folder.id;state.settings.taskView='folders';}}if(f.id==='task-form'){const old=state.tasks.find(t=>t.id===id),reminder=v('reminderAt');if(reminder&&(!Number.isFinite(new Date(reminder).getTime())||(reminder!==localReminderValue(old?.reminderAt)&&new Date(reminder).getTime()<=Date.now())))return toast('Choisis une date et une heure de rappel futures.');const fields={name:v('name').trim(),due:v('due'),reminderAt:reminder?new Date(reminder).toISOString():'',folderId:v('folderId'),priority:v('priority'),repeat:v('repeat'),subtasks:v('subtasks').split('\n').map(s=>s.trim()).filter(Boolean).map(name=>({name,done:old?.subtasks.find(s=>s.name===name)?.done||false}))};if(!fields.name)return toast('Indique un nom.');if(old)Object.assign(old,fields);else state.tasks.push({...fields,id:uid(),done:false});}$('#modal').close();save({celebrate:f.id==='log-form'&&f.dataset.date===key()});});
